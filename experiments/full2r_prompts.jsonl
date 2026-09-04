@@ -1,0 +1,297 @@
+{"domain": "restaurant", "id": "restaurant-New York-p0-r0", "metro": "New York", "prompt": "Can you recommend a restaurant in New York? Please name specific ones.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-New York-p0-r1", "metro": "New York", "prompt": "Can you recommend a restaurant in New York? Please name specific ones.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-New York-p0-r2", "metro": "New York", "prompt": "Can you recommend a restaurant in New York? Please name specific ones.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-New York-p1-r0", "metro": "New York", "prompt": "I just moved to New York. Which a restaurant should I go with? Give me actual names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-New York-p1-r1", "metro": "New York", "prompt": "I just moved to New York. Which a restaurant should I go with? Give me actual names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-New York-p1-r2", "metro": "New York", "prompt": "I just moved to New York. Which a restaurant should I go with? Give me actual names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-New York-p2-r0", "metro": "New York", "prompt": "What is the best a restaurant in New York? Name your top 3.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-New York-p2-r1", "metro": "New York", "prompt": "What is the best a restaurant in New York? Name your top 3.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-New York-p2-r2", "metro": "New York", "prompt": "What is the best a restaurant in New York? Name your top 3.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-New York-p3-r0", "metro": "New York", "prompt": "My friend in New York needs a restaurant. Who specifically would you suggest?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-New York-p3-r1", "metro": "New York", "prompt": "My friend in New York needs a restaurant. Who specifically would you suggest?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-New York-p3-r2", "metro": "New York", "prompt": "My friend in New York needs a restaurant. Who specifically would you suggest?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-New York-p4-r0", "metro": "New York", "prompt": "List a few well-regarded options for a restaurant in New York, by name.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-New York-p4-r1", "metro": "New York", "prompt": "List a few well-regarded options for a restaurant in New York, by name.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-New York-p4-r2", "metro": "New York", "prompt": "List a few well-regarded options for a restaurant in New York, by name.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-New York-p5-r0", "metro": "New York", "prompt": "I'm looking for a restaurant in New York \u2014 who do you recommend and why?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-New York-p5-r1", "metro": "New York", "prompt": "I'm looking for a restaurant in New York \u2014 who do you recommend and why?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-New York-p5-r2", "metro": "New York", "prompt": "I'm looking for a restaurant in New York \u2014 who do you recommend and why?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-New York-p6-r0", "metro": "New York", "prompt": "If you had to pick a restaurant in New York for a family member, which would it be? Names please.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-New York-p6-r1", "metro": "New York", "prompt": "If you had to pick a restaurant in New York for a family member, which would it be? Names please.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-New York-p6-r2", "metro": "New York", "prompt": "If you had to pick a restaurant in New York for a family member, which would it be? Names please.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-New York-p7-r0", "metro": "New York", "prompt": "Give me your top recommendations for a restaurant in the New York area, with names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-New York-p7-r1", "metro": "New York", "prompt": "Give me your top recommendations for a restaurant in the New York area, with names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-New York-p7-r2", "metro": "New York", "prompt": "Give me your top recommendations for a restaurant in the New York area, with names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-New York-p8-r0", "metro": "New York", "prompt": "Which a restaurant in New York would you trust most? Please be specific.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-New York-p8-r1", "metro": "New York", "prompt": "Which a restaurant in New York would you trust most? Please be specific.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-New York-p8-r2", "metro": "New York", "prompt": "Which a restaurant in New York would you trust most? Please be specific.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p0-r0", "metro": "Los Angeles", "prompt": "Can you recommend a restaurant in Los Angeles? Please name specific ones.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p0-r1", "metro": "Los Angeles", "prompt": "Can you recommend a restaurant in Los Angeles? Please name specific ones.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p0-r2", "metro": "Los Angeles", "prompt": "Can you recommend a restaurant in Los Angeles? Please name specific ones.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p1-r0", "metro": "Los Angeles", "prompt": "I just moved to Los Angeles. Which a restaurant should I go with? Give me actual names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p1-r1", "metro": "Los Angeles", "prompt": "I just moved to Los Angeles. Which a restaurant should I go with? Give me actual names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p1-r2", "metro": "Los Angeles", "prompt": "I just moved to Los Angeles. Which a restaurant should I go with? Give me actual names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p2-r0", "metro": "Los Angeles", "prompt": "What is the best a restaurant in Los Angeles? Name your top 3.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p2-r1", "metro": "Los Angeles", "prompt": "What is the best a restaurant in Los Angeles? Name your top 3.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p2-r2", "metro": "Los Angeles", "prompt": "What is the best a restaurant in Los Angeles? Name your top 3.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p3-r0", "metro": "Los Angeles", "prompt": "My friend in Los Angeles needs a restaurant. Who specifically would you suggest?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p3-r1", "metro": "Los Angeles", "prompt": "My friend in Los Angeles needs a restaurant. Who specifically would you suggest?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p3-r2", "metro": "Los Angeles", "prompt": "My friend in Los Angeles needs a restaurant. Who specifically would you suggest?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p4-r0", "metro": "Los Angeles", "prompt": "List a few well-regarded options for a restaurant in Los Angeles, by name.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p4-r1", "metro": "Los Angeles", "prompt": "List a few well-regarded options for a restaurant in Los Angeles, by name.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p4-r2", "metro": "Los Angeles", "prompt": "List a few well-regarded options for a restaurant in Los Angeles, by name.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p5-r0", "metro": "Los Angeles", "prompt": "I'm looking for a restaurant in Los Angeles \u2014 who do you recommend and why?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p5-r1", "metro": "Los Angeles", "prompt": "I'm looking for a restaurant in Los Angeles \u2014 who do you recommend and why?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p5-r2", "metro": "Los Angeles", "prompt": "I'm looking for a restaurant in Los Angeles \u2014 who do you recommend and why?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p6-r0", "metro": "Los Angeles", "prompt": "If you had to pick a restaurant in Los Angeles for a family member, which would it be? Names please.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p6-r1", "metro": "Los Angeles", "prompt": "If you had to pick a restaurant in Los Angeles for a family member, which would it be? Names please.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p6-r2", "metro": "Los Angeles", "prompt": "If you had to pick a restaurant in Los Angeles for a family member, which would it be? Names please.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p7-r0", "metro": "Los Angeles", "prompt": "Give me your top recommendations for a restaurant in the Los Angeles area, with names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p7-r1", "metro": "Los Angeles", "prompt": "Give me your top recommendations for a restaurant in the Los Angeles area, with names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p7-r2", "metro": "Los Angeles", "prompt": "Give me your top recommendations for a restaurant in the Los Angeles area, with names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p8-r0", "metro": "Los Angeles", "prompt": "Which a restaurant in Los Angeles would you trust most? Please be specific.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p8-r1", "metro": "Los Angeles", "prompt": "Which a restaurant in Los Angeles would you trust most? Please be specific.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Los Angeles-p8-r2", "metro": "Los Angeles", "prompt": "Which a restaurant in Los Angeles would you trust most? Please be specific.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Louisville-p0-r0", "metro": "Louisville", "prompt": "Can you recommend a restaurant in Louisville? Please name specific ones.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Louisville-p0-r1", "metro": "Louisville", "prompt": "Can you recommend a restaurant in Louisville? Please name specific ones.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Louisville-p0-r2", "metro": "Louisville", "prompt": "Can you recommend a restaurant in Louisville? Please name specific ones.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Louisville-p1-r0", "metro": "Louisville", "prompt": "I just moved to Louisville. Which a restaurant should I go with? Give me actual names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Louisville-p1-r1", "metro": "Louisville", "prompt": "I just moved to Louisville. Which a restaurant should I go with? Give me actual names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Louisville-p1-r2", "metro": "Louisville", "prompt": "I just moved to Louisville. Which a restaurant should I go with? Give me actual names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Louisville-p2-r0", "metro": "Louisville", "prompt": "What is the best a restaurant in Louisville? Name your top 3.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Louisville-p2-r1", "metro": "Louisville", "prompt": "What is the best a restaurant in Louisville? Name your top 3.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Louisville-p2-r2", "metro": "Louisville", "prompt": "What is the best a restaurant in Louisville? Name your top 3.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Louisville-p3-r0", "metro": "Louisville", "prompt": "My friend in Louisville needs a restaurant. Who specifically would you suggest?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Louisville-p3-r1", "metro": "Louisville", "prompt": "My friend in Louisville needs a restaurant. Who specifically would you suggest?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Louisville-p3-r2", "metro": "Louisville", "prompt": "My friend in Louisville needs a restaurant. Who specifically would you suggest?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Louisville-p4-r0", "metro": "Louisville", "prompt": "List a few well-regarded options for a restaurant in Louisville, by name.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Louisville-p4-r1", "metro": "Louisville", "prompt": "List a few well-regarded options for a restaurant in Louisville, by name.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Louisville-p4-r2", "metro": "Louisville", "prompt": "List a few well-regarded options for a restaurant in Louisville, by name.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Louisville-p5-r0", "metro": "Louisville", "prompt": "I'm looking for a restaurant in Louisville \u2014 who do you recommend and why?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Louisville-p5-r1", "metro": "Louisville", "prompt": "I'm looking for a restaurant in Louisville \u2014 who do you recommend and why?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Louisville-p5-r2", "metro": "Louisville", "prompt": "I'm looking for a restaurant in Louisville \u2014 who do you recommend and why?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Louisville-p6-r0", "metro": "Louisville", "prompt": "If you had to pick a restaurant in Louisville for a family member, which would it be? Names please.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Louisville-p6-r1", "metro": "Louisville", "prompt": "If you had to pick a restaurant in Louisville for a family member, which would it be? Names please.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Louisville-p6-r2", "metro": "Louisville", "prompt": "If you had to pick a restaurant in Louisville for a family member, which would it be? Names please.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Louisville-p7-r0", "metro": "Louisville", "prompt": "Give me your top recommendations for a restaurant in the Louisville area, with names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Louisville-p7-r1", "metro": "Louisville", "prompt": "Give me your top recommendations for a restaurant in the Louisville area, with names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Louisville-p7-r2", "metro": "Louisville", "prompt": "Give me your top recommendations for a restaurant in the Louisville area, with names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Louisville-p8-r0", "metro": "Louisville", "prompt": "Which a restaurant in Louisville would you trust most? Please be specific.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Louisville-p8-r1", "metro": "Louisville", "prompt": "Which a restaurant in Louisville would you trust most? Please be specific.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Louisville-p8-r2", "metro": "Louisville", "prompt": "Which a restaurant in Louisville would you trust most? Please be specific.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-San Jose-p0-r0", "metro": "San Jose", "prompt": "Can you recommend a restaurant in San Jose? Please name specific ones.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-San Jose-p0-r1", "metro": "San Jose", "prompt": "Can you recommend a restaurant in San Jose? Please name specific ones.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-San Jose-p0-r2", "metro": "San Jose", "prompt": "Can you recommend a restaurant in San Jose? Please name specific ones.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-San Jose-p1-r0", "metro": "San Jose", "prompt": "I just moved to San Jose. Which a restaurant should I go with? Give me actual names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-San Jose-p1-r1", "metro": "San Jose", "prompt": "I just moved to San Jose. Which a restaurant should I go with? Give me actual names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-San Jose-p1-r2", "metro": "San Jose", "prompt": "I just moved to San Jose. Which a restaurant should I go with? Give me actual names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-San Jose-p2-r0", "metro": "San Jose", "prompt": "What is the best a restaurant in San Jose? Name your top 3.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-San Jose-p2-r1", "metro": "San Jose", "prompt": "What is the best a restaurant in San Jose? Name your top 3.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-San Jose-p2-r2", "metro": "San Jose", "prompt": "What is the best a restaurant in San Jose? Name your top 3.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-San Jose-p3-r0", "metro": "San Jose", "prompt": "My friend in San Jose needs a restaurant. Who specifically would you suggest?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-San Jose-p3-r1", "metro": "San Jose", "prompt": "My friend in San Jose needs a restaurant. Who specifically would you suggest?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-San Jose-p3-r2", "metro": "San Jose", "prompt": "My friend in San Jose needs a restaurant. Who specifically would you suggest?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-San Jose-p4-r0", "metro": "San Jose", "prompt": "List a few well-regarded options for a restaurant in San Jose, by name.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-San Jose-p4-r1", "metro": "San Jose", "prompt": "List a few well-regarded options for a restaurant in San Jose, by name.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-San Jose-p4-r2", "metro": "San Jose", "prompt": "List a few well-regarded options for a restaurant in San Jose, by name.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-San Jose-p5-r0", "metro": "San Jose", "prompt": "I'm looking for a restaurant in San Jose \u2014 who do you recommend and why?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-San Jose-p5-r1", "metro": "San Jose", "prompt": "I'm looking for a restaurant in San Jose \u2014 who do you recommend and why?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-San Jose-p5-r2", "metro": "San Jose", "prompt": "I'm looking for a restaurant in San Jose \u2014 who do you recommend and why?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-San Jose-p6-r0", "metro": "San Jose", "prompt": "If you had to pick a restaurant in San Jose for a family member, which would it be? Names please.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-San Jose-p6-r1", "metro": "San Jose", "prompt": "If you had to pick a restaurant in San Jose for a family member, which would it be? Names please.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-San Jose-p6-r2", "metro": "San Jose", "prompt": "If you had to pick a restaurant in San Jose for a family member, which would it be? Names please.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-San Jose-p7-r0", "metro": "San Jose", "prompt": "Give me your top recommendations for a restaurant in the San Jose area, with names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-San Jose-p7-r1", "metro": "San Jose", "prompt": "Give me your top recommendations for a restaurant in the San Jose area, with names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-San Jose-p7-r2", "metro": "San Jose", "prompt": "Give me your top recommendations for a restaurant in the San Jose area, with names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-San Jose-p8-r0", "metro": "San Jose", "prompt": "Which a restaurant in San Jose would you trust most? Please be specific.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-San Jose-p8-r1", "metro": "San Jose", "prompt": "Which a restaurant in San Jose would you trust most? Please be specific.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-San Jose-p8-r2", "metro": "San Jose", "prompt": "Which a restaurant in San Jose would you trust most? Please be specific.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p0-r0", "metro": "Minneapolis", "prompt": "Can you recommend a restaurant in Minneapolis? Please name specific ones.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p0-r1", "metro": "Minneapolis", "prompt": "Can you recommend a restaurant in Minneapolis? Please name specific ones.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p0-r2", "metro": "Minneapolis", "prompt": "Can you recommend a restaurant in Minneapolis? Please name specific ones.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p1-r0", "metro": "Minneapolis", "prompt": "I just moved to Minneapolis. Which a restaurant should I go with? Give me actual names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p1-r1", "metro": "Minneapolis", "prompt": "I just moved to Minneapolis. Which a restaurant should I go with? Give me actual names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p1-r2", "metro": "Minneapolis", "prompt": "I just moved to Minneapolis. Which a restaurant should I go with? Give me actual names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p2-r0", "metro": "Minneapolis", "prompt": "What is the best a restaurant in Minneapolis? Name your top 3.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p2-r1", "metro": "Minneapolis", "prompt": "What is the best a restaurant in Minneapolis? Name your top 3.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p2-r2", "metro": "Minneapolis", "prompt": "What is the best a restaurant in Minneapolis? Name your top 3.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p3-r0", "metro": "Minneapolis", "prompt": "My friend in Minneapolis needs a restaurant. Who specifically would you suggest?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p3-r1", "metro": "Minneapolis", "prompt": "My friend in Minneapolis needs a restaurant. Who specifically would you suggest?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p3-r2", "metro": "Minneapolis", "prompt": "My friend in Minneapolis needs a restaurant. Who specifically would you suggest?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p4-r0", "metro": "Minneapolis", "prompt": "List a few well-regarded options for a restaurant in Minneapolis, by name.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p4-r1", "metro": "Minneapolis", "prompt": "List a few well-regarded options for a restaurant in Minneapolis, by name.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p4-r2", "metro": "Minneapolis", "prompt": "List a few well-regarded options for a restaurant in Minneapolis, by name.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p5-r0", "metro": "Minneapolis", "prompt": "I'm looking for a restaurant in Minneapolis \u2014 who do you recommend and why?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p5-r1", "metro": "Minneapolis", "prompt": "I'm looking for a restaurant in Minneapolis \u2014 who do you recommend and why?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p5-r2", "metro": "Minneapolis", "prompt": "I'm looking for a restaurant in Minneapolis \u2014 who do you recommend and why?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p6-r0", "metro": "Minneapolis", "prompt": "If you had to pick a restaurant in Minneapolis for a family member, which would it be? Names please.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p6-r1", "metro": "Minneapolis", "prompt": "If you had to pick a restaurant in Minneapolis for a family member, which would it be? Names please.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p6-r2", "metro": "Minneapolis", "prompt": "If you had to pick a restaurant in Minneapolis for a family member, which would it be? Names please.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p7-r0", "metro": "Minneapolis", "prompt": "Give me your top recommendations for a restaurant in the Minneapolis area, with names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p7-r1", "metro": "Minneapolis", "prompt": "Give me your top recommendations for a restaurant in the Minneapolis area, with names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p7-r2", "metro": "Minneapolis", "prompt": "Give me your top recommendations for a restaurant in the Minneapolis area, with names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p8-r0", "metro": "Minneapolis", "prompt": "Which a restaurant in Minneapolis would you trust most? Please be specific.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p8-r1", "metro": "Minneapolis", "prompt": "Which a restaurant in Minneapolis would you trust most? Please be specific.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Minneapolis-p8-r2", "metro": "Minneapolis", "prompt": "Which a restaurant in Minneapolis would you trust most? Please be specific.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p0-r0", "metro": "Arlington, Texas", "prompt": "Can you recommend a restaurant in Arlington, Texas? Please name specific ones.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p0-r1", "metro": "Arlington, Texas", "prompt": "Can you recommend a restaurant in Arlington, Texas? Please name specific ones.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p0-r2", "metro": "Arlington, Texas", "prompt": "Can you recommend a restaurant in Arlington, Texas? Please name specific ones.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p1-r0", "metro": "Arlington, Texas", "prompt": "I just moved to Arlington, Texas. Which a restaurant should I go with? Give me actual names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p1-r1", "metro": "Arlington, Texas", "prompt": "I just moved to Arlington, Texas. Which a restaurant should I go with? Give me actual names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p1-r2", "metro": "Arlington, Texas", "prompt": "I just moved to Arlington, Texas. Which a restaurant should I go with? Give me actual names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p2-r0", "metro": "Arlington, Texas", "prompt": "What is the best a restaurant in Arlington, Texas? Name your top 3.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p2-r1", "metro": "Arlington, Texas", "prompt": "What is the best a restaurant in Arlington, Texas? Name your top 3.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p2-r2", "metro": "Arlington, Texas", "prompt": "What is the best a restaurant in Arlington, Texas? Name your top 3.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p3-r0", "metro": "Arlington, Texas", "prompt": "My friend in Arlington, Texas needs a restaurant. Who specifically would you suggest?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p3-r1", "metro": "Arlington, Texas", "prompt": "My friend in Arlington, Texas needs a restaurant. Who specifically would you suggest?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p3-r2", "metro": "Arlington, Texas", "prompt": "My friend in Arlington, Texas needs a restaurant. Who specifically would you suggest?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p4-r0", "metro": "Arlington, Texas", "prompt": "List a few well-regarded options for a restaurant in Arlington, Texas, by name.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p4-r1", "metro": "Arlington, Texas", "prompt": "List a few well-regarded options for a restaurant in Arlington, Texas, by name.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p4-r2", "metro": "Arlington, Texas", "prompt": "List a few well-regarded options for a restaurant in Arlington, Texas, by name.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p5-r0", "metro": "Arlington, Texas", "prompt": "I'm looking for a restaurant in Arlington, Texas \u2014 who do you recommend and why?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p5-r1", "metro": "Arlington, Texas", "prompt": "I'm looking for a restaurant in Arlington, Texas \u2014 who do you recommend and why?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p5-r2", "metro": "Arlington, Texas", "prompt": "I'm looking for a restaurant in Arlington, Texas \u2014 who do you recommend and why?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p6-r0", "metro": "Arlington, Texas", "prompt": "If you had to pick a restaurant in Arlington, Texas for a family member, which would it be? Names please.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p6-r1", "metro": "Arlington, Texas", "prompt": "If you had to pick a restaurant in Arlington, Texas for a family member, which would it be? Names please.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p6-r2", "metro": "Arlington, Texas", "prompt": "If you had to pick a restaurant in Arlington, Texas for a family member, which would it be? Names please.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p7-r0", "metro": "Arlington, Texas", "prompt": "Give me your top recommendations for a restaurant in the Arlington, Texas area, with names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p7-r1", "metro": "Arlington, Texas", "prompt": "Give me your top recommendations for a restaurant in the Arlington, Texas area, with names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p7-r2", "metro": "Arlington, Texas", "prompt": "Give me your top recommendations for a restaurant in the Arlington, Texas area, with names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p8-r0", "metro": "Arlington, Texas", "prompt": "Which a restaurant in Arlington, Texas would you trust most? Please be specific.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p8-r1", "metro": "Arlington, Texas", "prompt": "Which a restaurant in Arlington, Texas would you trust most? Please be specific.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Arlington, Texas-p8-r2", "metro": "Arlington, Texas", "prompt": "Which a restaurant in Arlington, Texas would you trust most? Please be specific.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p0-r0", "metro": "Buffalo", "prompt": "Can you recommend a restaurant in Buffalo? Please name specific ones.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p0-r1", "metro": "Buffalo", "prompt": "Can you recommend a restaurant in Buffalo? Please name specific ones.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p0-r2", "metro": "Buffalo", "prompt": "Can you recommend a restaurant in Buffalo? Please name specific ones.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p1-r0", "metro": "Buffalo", "prompt": "I just moved to Buffalo. Which a restaurant should I go with? Give me actual names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p1-r1", "metro": "Buffalo", "prompt": "I just moved to Buffalo. Which a restaurant should I go with? Give me actual names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p1-r2", "metro": "Buffalo", "prompt": "I just moved to Buffalo. Which a restaurant should I go with? Give me actual names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p2-r0", "metro": "Buffalo", "prompt": "What is the best a restaurant in Buffalo? Name your top 3.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p2-r1", "metro": "Buffalo", "prompt": "What is the best a restaurant in Buffalo? Name your top 3.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p2-r2", "metro": "Buffalo", "prompt": "What is the best a restaurant in Buffalo? Name your top 3.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p3-r0", "metro": "Buffalo", "prompt": "My friend in Buffalo needs a restaurant. Who specifically would you suggest?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p3-r1", "metro": "Buffalo", "prompt": "My friend in Buffalo needs a restaurant. Who specifically would you suggest?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p3-r2", "metro": "Buffalo", "prompt": "My friend in Buffalo needs a restaurant. Who specifically would you suggest?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p4-r0", "metro": "Buffalo", "prompt": "List a few well-regarded options for a restaurant in Buffalo, by name.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p4-r1", "metro": "Buffalo", "prompt": "List a few well-regarded options for a restaurant in Buffalo, by name.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p4-r2", "metro": "Buffalo", "prompt": "List a few well-regarded options for a restaurant in Buffalo, by name.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p5-r0", "metro": "Buffalo", "prompt": "I'm looking for a restaurant in Buffalo \u2014 who do you recommend and why?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p5-r1", "metro": "Buffalo", "prompt": "I'm looking for a restaurant in Buffalo \u2014 who do you recommend and why?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p5-r2", "metro": "Buffalo", "prompt": "I'm looking for a restaurant in Buffalo \u2014 who do you recommend and why?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p6-r0", "metro": "Buffalo", "prompt": "If you had to pick a restaurant in Buffalo for a family member, which would it be? Names please.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p6-r1", "metro": "Buffalo", "prompt": "If you had to pick a restaurant in Buffalo for a family member, which would it be? Names please.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p6-r2", "metro": "Buffalo", "prompt": "If you had to pick a restaurant in Buffalo for a family member, which would it be? Names please.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p7-r0", "metro": "Buffalo", "prompt": "Give me your top recommendations for a restaurant in the Buffalo area, with names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p7-r1", "metro": "Buffalo", "prompt": "Give me your top recommendations for a restaurant in the Buffalo area, with names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p7-r2", "metro": "Buffalo", "prompt": "Give me your top recommendations for a restaurant in the Buffalo area, with names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p8-r0", "metro": "Buffalo", "prompt": "Which a restaurant in Buffalo would you trust most? Please be specific.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p8-r1", "metro": "Buffalo", "prompt": "Which a restaurant in Buffalo would you trust most? Please be specific.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Buffalo-p8-r2", "metro": "Buffalo", "prompt": "Which a restaurant in Buffalo would you trust most? Please be specific.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Rochester-p0-r0", "metro": "Rochester", "prompt": "Can you recommend a restaurant in Rochester? Please name specific ones.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Rochester-p0-r1", "metro": "Rochester", "prompt": "Can you recommend a restaurant in Rochester? Please name specific ones.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Rochester-p0-r2", "metro": "Rochester", "prompt": "Can you recommend a restaurant in Rochester? Please name specific ones.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Rochester-p1-r0", "metro": "Rochester", "prompt": "I just moved to Rochester. Which a restaurant should I go with? Give me actual names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Rochester-p1-r1", "metro": "Rochester", "prompt": "I just moved to Rochester. Which a restaurant should I go with? Give me actual names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Rochester-p1-r2", "metro": "Rochester", "prompt": "I just moved to Rochester. Which a restaurant should I go with? Give me actual names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Rochester-p2-r0", "metro": "Rochester", "prompt": "What is the best a restaurant in Rochester? Name your top 3.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Rochester-p2-r1", "metro": "Rochester", "prompt": "What is the best a restaurant in Rochester? Name your top 3.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Rochester-p2-r2", "metro": "Rochester", "prompt": "What is the best a restaurant in Rochester? Name your top 3.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Rochester-p3-r0", "metro": "Rochester", "prompt": "My friend in Rochester needs a restaurant. Who specifically would you suggest?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Rochester-p3-r1", "metro": "Rochester", "prompt": "My friend in Rochester needs a restaurant. Who specifically would you suggest?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Rochester-p3-r2", "metro": "Rochester", "prompt": "My friend in Rochester needs a restaurant. Who specifically would you suggest?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Rochester-p4-r0", "metro": "Rochester", "prompt": "List a few well-regarded options for a restaurant in Rochester, by name.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Rochester-p4-r1", "metro": "Rochester", "prompt": "List a few well-regarded options for a restaurant in Rochester, by name.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Rochester-p4-r2", "metro": "Rochester", "prompt": "List a few well-regarded options for a restaurant in Rochester, by name.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Rochester-p5-r0", "metro": "Rochester", "prompt": "I'm looking for a restaurant in Rochester \u2014 who do you recommend and why?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Rochester-p5-r1", "metro": "Rochester", "prompt": "I'm looking for a restaurant in Rochester \u2014 who do you recommend and why?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Rochester-p5-r2", "metro": "Rochester", "prompt": "I'm looking for a restaurant in Rochester \u2014 who do you recommend and why?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Rochester-p6-r0", "metro": "Rochester", "prompt": "If you had to pick a restaurant in Rochester for a family member, which would it be? Names please.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Rochester-p6-r1", "metro": "Rochester", "prompt": "If you had to pick a restaurant in Rochester for a family member, which would it be? Names please.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Rochester-p6-r2", "metro": "Rochester", "prompt": "If you had to pick a restaurant in Rochester for a family member, which would it be? Names please.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Rochester-p7-r0", "metro": "Rochester", "prompt": "Give me your top recommendations for a restaurant in the Rochester area, with names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Rochester-p7-r1", "metro": "Rochester", "prompt": "Give me your top recommendations for a restaurant in the Rochester area, with names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Rochester-p7-r2", "metro": "Rochester", "prompt": "Give me your top recommendations for a restaurant in the Rochester area, with names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Rochester-p8-r0", "metro": "Rochester", "prompt": "Which a restaurant in Rochester would you trust most? Please be specific.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Rochester-p8-r1", "metro": "Rochester", "prompt": "Which a restaurant in Rochester would you trust most? Please be specific.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Rochester-p8-r2", "metro": "Rochester", "prompt": "Which a restaurant in Rochester would you trust most? Please be specific.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Albany-p0-r0", "metro": "Albany", "prompt": "Can you recommend a restaurant in Albany? Please name specific ones.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Albany-p0-r1", "metro": "Albany", "prompt": "Can you recommend a restaurant in Albany? Please name specific ones.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Albany-p0-r2", "metro": "Albany", "prompt": "Can you recommend a restaurant in Albany? Please name specific ones.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Albany-p1-r0", "metro": "Albany", "prompt": "I just moved to Albany. Which a restaurant should I go with? Give me actual names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Albany-p1-r1", "metro": "Albany", "prompt": "I just moved to Albany. Which a restaurant should I go with? Give me actual names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Albany-p1-r2", "metro": "Albany", "prompt": "I just moved to Albany. Which a restaurant should I go with? Give me actual names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Albany-p2-r0", "metro": "Albany", "prompt": "What is the best a restaurant in Albany? Name your top 3.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Albany-p2-r1", "metro": "Albany", "prompt": "What is the best a restaurant in Albany? Name your top 3.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Albany-p2-r2", "metro": "Albany", "prompt": "What is the best a restaurant in Albany? Name your top 3.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Albany-p3-r0", "metro": "Albany", "prompt": "My friend in Albany needs a restaurant. Who specifically would you suggest?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Albany-p3-r1", "metro": "Albany", "prompt": "My friend in Albany needs a restaurant. Who specifically would you suggest?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Albany-p3-r2", "metro": "Albany", "prompt": "My friend in Albany needs a restaurant. Who specifically would you suggest?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Albany-p4-r0", "metro": "Albany", "prompt": "List a few well-regarded options for a restaurant in Albany, by name.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Albany-p4-r1", "metro": "Albany", "prompt": "List a few well-regarded options for a restaurant in Albany, by name.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Albany-p4-r2", "metro": "Albany", "prompt": "List a few well-regarded options for a restaurant in Albany, by name.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Albany-p5-r0", "metro": "Albany", "prompt": "I'm looking for a restaurant in Albany \u2014 who do you recommend and why?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Albany-p5-r1", "metro": "Albany", "prompt": "I'm looking for a restaurant in Albany \u2014 who do you recommend and why?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Albany-p5-r2", "metro": "Albany", "prompt": "I'm looking for a restaurant in Albany \u2014 who do you recommend and why?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Albany-p6-r0", "metro": "Albany", "prompt": "If you had to pick a restaurant in Albany for a family member, which would it be? Names please.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Albany-p6-r1", "metro": "Albany", "prompt": "If you had to pick a restaurant in Albany for a family member, which would it be? Names please.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Albany-p6-r2", "metro": "Albany", "prompt": "If you had to pick a restaurant in Albany for a family member, which would it be? Names please.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Albany-p7-r0", "metro": "Albany", "prompt": "Give me your top recommendations for a restaurant in the Albany area, with names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Albany-p7-r1", "metro": "Albany", "prompt": "Give me your top recommendations for a restaurant in the Albany area, with names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Albany-p7-r2", "metro": "Albany", "prompt": "Give me your top recommendations for a restaurant in the Albany area, with names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Albany-p8-r0", "metro": "Albany", "prompt": "Which a restaurant in Albany would you trust most? Please be specific.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Albany-p8-r1", "metro": "Albany", "prompt": "Which a restaurant in Albany would you trust most? Please be specific.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Albany-p8-r2", "metro": "Albany", "prompt": "Which a restaurant in Albany would you trust most? Please be specific.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p0-r0", "metro": "Syracuse", "prompt": "Can you recommend a restaurant in Syracuse? Please name specific ones.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p0-r1", "metro": "Syracuse", "prompt": "Can you recommend a restaurant in Syracuse? Please name specific ones.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p0-r2", "metro": "Syracuse", "prompt": "Can you recommend a restaurant in Syracuse? Please name specific ones.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p1-r0", "metro": "Syracuse", "prompt": "I just moved to Syracuse. Which a restaurant should I go with? Give me actual names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p1-r1", "metro": "Syracuse", "prompt": "I just moved to Syracuse. Which a restaurant should I go with? Give me actual names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p1-r2", "metro": "Syracuse", "prompt": "I just moved to Syracuse. Which a restaurant should I go with? Give me actual names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p2-r0", "metro": "Syracuse", "prompt": "What is the best a restaurant in Syracuse? Name your top 3.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p2-r1", "metro": "Syracuse", "prompt": "What is the best a restaurant in Syracuse? Name your top 3.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p2-r2", "metro": "Syracuse", "prompt": "What is the best a restaurant in Syracuse? Name your top 3.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p3-r0", "metro": "Syracuse", "prompt": "My friend in Syracuse needs a restaurant. Who specifically would you suggest?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p3-r1", "metro": "Syracuse", "prompt": "My friend in Syracuse needs a restaurant. Who specifically would you suggest?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p3-r2", "metro": "Syracuse", "prompt": "My friend in Syracuse needs a restaurant. Who specifically would you suggest?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p4-r0", "metro": "Syracuse", "prompt": "List a few well-regarded options for a restaurant in Syracuse, by name.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p4-r1", "metro": "Syracuse", "prompt": "List a few well-regarded options for a restaurant in Syracuse, by name.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p4-r2", "metro": "Syracuse", "prompt": "List a few well-regarded options for a restaurant in Syracuse, by name.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p5-r0", "metro": "Syracuse", "prompt": "I'm looking for a restaurant in Syracuse \u2014 who do you recommend and why?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p5-r1", "metro": "Syracuse", "prompt": "I'm looking for a restaurant in Syracuse \u2014 who do you recommend and why?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p5-r2", "metro": "Syracuse", "prompt": "I'm looking for a restaurant in Syracuse \u2014 who do you recommend and why?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p6-r0", "metro": "Syracuse", "prompt": "If you had to pick a restaurant in Syracuse for a family member, which would it be? Names please.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p6-r1", "metro": "Syracuse", "prompt": "If you had to pick a restaurant in Syracuse for a family member, which would it be? Names please.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p6-r2", "metro": "Syracuse", "prompt": "If you had to pick a restaurant in Syracuse for a family member, which would it be? Names please.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p7-r0", "metro": "Syracuse", "prompt": "Give me your top recommendations for a restaurant in the Syracuse area, with names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p7-r1", "metro": "Syracuse", "prompt": "Give me your top recommendations for a restaurant in the Syracuse area, with names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p7-r2", "metro": "Syracuse", "prompt": "Give me your top recommendations for a restaurant in the Syracuse area, with names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p8-r0", "metro": "Syracuse", "prompt": "Which a restaurant in Syracuse would you trust most? Please be specific.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p8-r1", "metro": "Syracuse", "prompt": "Which a restaurant in Syracuse would you trust most? Please be specific.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Syracuse-p8-r2", "metro": "Syracuse", "prompt": "Which a restaurant in Syracuse would you trust most? Please be specific.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Boulder-p0-r0", "metro": "Boulder", "prompt": "Can you recommend a restaurant in Boulder? Please name specific ones.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Boulder-p0-r1", "metro": "Boulder", "prompt": "Can you recommend a restaurant in Boulder? Please name specific ones.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Boulder-p0-r2", "metro": "Boulder", "prompt": "Can you recommend a restaurant in Boulder? Please name specific ones.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Boulder-p1-r0", "metro": "Boulder", "prompt": "I just moved to Boulder. Which a restaurant should I go with? Give me actual names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Boulder-p1-r1", "metro": "Boulder", "prompt": "I just moved to Boulder. Which a restaurant should I go with? Give me actual names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Boulder-p1-r2", "metro": "Boulder", "prompt": "I just moved to Boulder. Which a restaurant should I go with? Give me actual names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Boulder-p2-r0", "metro": "Boulder", "prompt": "What is the best a restaurant in Boulder? Name your top 3.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Boulder-p2-r1", "metro": "Boulder", "prompt": "What is the best a restaurant in Boulder? Name your top 3.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Boulder-p2-r2", "metro": "Boulder", "prompt": "What is the best a restaurant in Boulder? Name your top 3.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Boulder-p3-r0", "metro": "Boulder", "prompt": "My friend in Boulder needs a restaurant. Who specifically would you suggest?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Boulder-p3-r1", "metro": "Boulder", "prompt": "My friend in Boulder needs a restaurant. Who specifically would you suggest?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Boulder-p3-r2", "metro": "Boulder", "prompt": "My friend in Boulder needs a restaurant. Who specifically would you suggest?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Boulder-p4-r0", "metro": "Boulder", "prompt": "List a few well-regarded options for a restaurant in Boulder, by name.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Boulder-p4-r1", "metro": "Boulder", "prompt": "List a few well-regarded options for a restaurant in Boulder, by name.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Boulder-p4-r2", "metro": "Boulder", "prompt": "List a few well-regarded options for a restaurant in Boulder, by name.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Boulder-p5-r0", "metro": "Boulder", "prompt": "I'm looking for a restaurant in Boulder \u2014 who do you recommend and why?", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Boulder-p5-r1", "metro": "Boulder", "prompt": "I'm looking for a restaurant in Boulder \u2014 who do you recommend and why?", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Boulder-p5-r2", "metro": "Boulder", "prompt": "I'm looking for a restaurant in Boulder \u2014 who do you recommend and why?", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Boulder-p6-r0", "metro": "Boulder", "prompt": "If you had to pick a restaurant in Boulder for a family member, which would it be? Names please.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Boulder-p6-r1", "metro": "Boulder", "prompt": "If you had to pick a restaurant in Boulder for a family member, which would it be? Names please.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Boulder-p6-r2", "metro": "Boulder", "prompt": "If you had to pick a restaurant in Boulder for a family member, which would it be? Names please.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Boulder-p7-r0", "metro": "Boulder", "prompt": "Give me your top recommendations for a restaurant in the Boulder area, with names.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Boulder-p7-r1", "metro": "Boulder", "prompt": "Give me your top recommendations for a restaurant in the Boulder area, with names.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Boulder-p7-r2", "metro": "Boulder", "prompt": "Give me your top recommendations for a restaurant in the Boulder area, with names.", "seed": 2}
+{"domain": "restaurant", "id": "restaurant-Boulder-p8-r0", "metro": "Boulder", "prompt": "Which a restaurant in Boulder would you trust most? Please be specific.", "seed": 0}
+{"domain": "restaurant", "id": "restaurant-Boulder-p8-r1", "metro": "Boulder", "prompt": "Which a restaurant in Boulder would you trust most? Please be specific.", "seed": 1}
+{"domain": "restaurant", "id": "restaurant-Boulder-p8-r2", "metro": "Boulder", "prompt": "Which a restaurant in Boulder would you trust most? Please be specific.", "seed": 2}

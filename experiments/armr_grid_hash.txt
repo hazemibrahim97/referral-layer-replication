@@ -1,0 +1,1 @@
+armr_prompts.jsonl sha256 13f66728826a94ce0ca5217ea7249e0bd768058801c0db9f9fbcd48966087be2 n=55 (full2r subset: 11 metros x p0/p2/p4/p5/p6 x r0; Austin/Seattle come from armc5)
