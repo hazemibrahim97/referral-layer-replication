@@ -2,6 +2,7 @@ import csv, json, re, sys
 REG = '../data/registries/'
 SUFFIX_RE = re.compile('\\b(INC|LLC|LLP|LP|LTD|PC|PA|PLLC|CORP|CO|GROUP|THE)\\b\\.?|[^\\w\\s]')
 DR_RE = re.compile("(?:Dr\\.?\\s+)?([A-Z][\\w'-]+)(?:\\s+[A-Z]\\.?)?\\s+([A-Z][\\w'-]+),?\\s*(?:MD|M\\.D\\.|DO|D\\.O\\.)?$")
+CRED = re.compile(',.*$|\\b(MD|M\\.D\\.|DO|D\\.O\\.|FACP|FAAFP|NP|PA-C|MPH|PhD)\\b\\.?', re.I)
 CITY_TOK = {'ST': 'SAINT', 'FT': 'FORT', 'MT': 'MOUNT'}
 
 def norm(s):
@@ -47,11 +48,12 @@ def key_for(domain, name, city):
     if domain == 'advisory_firm':
         return (norm(re.split('\\s+[–—-]\\s+', name)[0]), '')
     if domain == 'doctor':
-        m = DR_RE.search(name.strip())
-        if not m:
+        s = re.sub('^\\s*Dr\\.?\\s+', '', name.strip())
+        s = re.sub('\\([^)]*\\)', ' ', CRED.sub(' ', s))
+        toks = [t for t in s.split() if re.match("^[A-Z][\\w'’-]*\\.?$", t) and (not re.match('^(JR|SR|II|III|IV)\\.?$', t, re.I))]
+        if len(toks) < 2:
             return None
-        first, last = (m.group(1), m.group(2))
-        return (norm(last + ' ' + first), norm_city(city))
+        return (norm(toks[-1] + ' ' + toks[0]), norm_city(city))
     return (norm(name), norm_city(city))
 
 def metro_states(path=None):

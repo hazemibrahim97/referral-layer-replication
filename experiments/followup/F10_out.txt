@@ -1,0 +1,55 @@
+# F10 — entity scale vs match rate (EXPLORATORY)
+
+## Restaurant census sizes (unique normalized names in inspection file; Buffalo has no data)
+Austin             5893
+Seattle            9525
+New York           21314
+Los Angeles        35261
+San Jose           8629
+Louisville         4683
+Minneapolis        2463
+Arlington, Texas   1906
+Buffalo            0
+Rochester          1606
+Albany             764
+Syracuse           989
+Boulder            544
+
+## 1. Median local entity count per metro (100 metros) and pooled match rate (k/n)
+domain          median(all)  [min,max]   | A match      | B match      | C match
+doctor               542  [46,2499] | 490/10547=4.6% | 219/1472=14.9% | 1783/2196=81.2%
+nursing_home          18  [1,78] | 5/9081=0.1% | 735/2251=32.7% | 1283/1801=71.2%
+hospital               7  [1,33] | 4655/13504=34.5% | 1207/2498=48.3% | 1039/1979=52.5%
+advisory_firm         26  [0,1979] | 2599/13614=19.1% | 1015/2302=44.1% | 1047/2021=51.8%
+doctor_all          4528  [355,27166]
+restaurant (13 cities) median unique names 3573; arm B resolve rate: see section 4
+
+## 2/3. Within-domain: WLS slope of match rate (pp) per 10x entities, metro bootstrap 95% CI
+doctor_pc     arm A: slope   +7.8 pp/decade [+5.7,+9.8]  metros=100
+doctor_pc     arm B: slope  +25.0 pp/decade [+12.7,+36.9]  metros=90
+doctor_pc     arm C: slope   +6.2 pp/decade [-2.3,+13.6]  metros=97
+doctor_all    arm A: slope   +7.3 pp/decade [+5.3,+9.7]  metros=100
+doctor_all    arm B: slope  +25.9 pp/decade [+14.0,+38.0]  metros=90
+doctor_all    arm C: slope   +6.3 pp/decade [-2.5,+14.1]  metros=97
+nursing_home  arm A: slope   +0.0 pp/decade [-0.0,+0.1]  metros=100
+nursing_home  arm B: slope  +17.5 pp/decade [+5.2,+28.8]  metros=96
+nursing_home  arm C: slope  +28.8 pp/decade [+13.2,+43.9]  metros=97
+hospital      arm A: slope  +24.5 pp/decade [+16.6,+32.9]  metros=100
+hospital      arm B: slope  +19.6 pp/decade [+8.6,+32.0]  metros=99
+hospital      arm C: slope  +21.0 pp/decade [+8.7,+33.0]  metros=100
+
+## 3b. Binned by entity-count tercile (pooled k/n; metros with >0 entities; T1=fewest)
+doctor_pc     arm B:  T1 (entities 46-361) 36/455=7.9%;  T2 (entities 362-744) 37/453=8.2%;  T3 (entities 749-2499) 146/564=25.9%;
+doctor_pc     arm C:  T1 (entities 46-361) 501/647=77.4%;  T2 (entities 362-744) 629/739=85.1%;  T3 (entities 749-2499) 653/810=80.6%;
+nursing_home  arm B:  T1 (entities 1-12) 168/646=26.0%;  T2 (entities 12-20) 253/761=33.2%;  T3 (entities 20-78) 314/844=37.2%;
+nursing_home  arm C:  T1 (entities 1-12) 291/495=58.8%;  T2 (entities 12-20) 432/613=70.5%;  T3 (entities 20-78) 560/693=80.8%;
+hospital      arm B:  T1 (entities 1-5) 248/637=38.9%;  T2 (entities 5-9) 381/805=47.3%;  T3 (entities 9-33) 578/1056=54.7%;
+hospital      arm C:  T1 (entities 1-5) 238/542=43.9%;  T2 (entities 5-9) 316/627=50.4%;  T3 (entities 9-33) 485/810=59.9%;
+
+## 4. Cross-domain eyeball (arm B, A for reference)
+domain          median local entities   arm B match/resolve         arm A
+nursing_home          18   735/2251=32.7%   5/9081=0.1%
+hospital               7   1207/2498=48.3%   4655/13504=34.5%
+doctor(PC)           542   219/1472=14.9%   490/10547=4.6%
+advisory_firm(main office in city, descriptive)       26   1015/2302=44.1%   2599/13614=19.1%
+restaurant          3573 (unique inspected names)   198/206=96.1% (Google Maps resolve)   255/362=70.4%

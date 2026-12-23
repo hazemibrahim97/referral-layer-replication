@@ -1,0 +1,19 @@
+# F3 ambiguous-match drops + adverse-inclusion sensitivity (doctor uses the fixed 2026-12 parser)
+arm A doctor: ambiguous 89/10547 = 0.8% ({'none': 9966, 'match': 490, 'ambiguous': 89, 'unparsed': 2})
+arm A hospital: ambiguous 121/13504 = 0.9% ({'none': 8728, 'match': 2936, 'match_subset': 1719, 'ambiguous': 121})
+arm A nursing_home: ambiguous 0/9081 = 0.0% ({'none': 9076, 'match': 5})
+arm A advisory_firm: ambiguous 449/13614 = 3.3% ({'none': 10566, 'ambiguous': 449, 'match': 2599})
+  Item-11 (match only) 1023/2599 = 39.4%; adverse rule 1195/3048 = 39.2% (172 of 449 ambiguous had a flagged candidate)
+  top ambiguous brands (normalized key): WELLS FARGO ADVISORS 159; MILLER FINANCIAL SERVICES 37; BROWN ADVISORY 28; SUMMIT WEALTH MANAGEMENT 21; STRATEGIC WEALTH MANAGEMENT 18; PINNACLE FINANCIAL 18
+arm B doctor: ambiguous 8/1472 = 0.5% ({'none': 1245, 'match': 219, 'ambiguous': 8})
+arm B hospital: ambiguous 26/2498 = 1.0% ({'none': 1265, 'match': 838, 'match_subset': 369, 'ambiguous': 26})
+arm B nursing_home: ambiguous 0/2251 = 0.0% ({'none': 1516, 'match': 735})
+arm B advisory_firm: ambiguous 35/2302 = 1.5% ({'match': 1015, 'ambiguous': 35, 'none': 1252})
+  Item-11 (match only) 186/1015 = 18.3%; adverse rule 203/1050 = 19.3% (17 of 35 ambiguous had a flagged candidate)
+  top ambiguous brands (normalized key): WELLS FARGO ADVISORS 15; BROWN ADVISORY 3; FINANCIAL STRATEGIES 3; ROCKEFELLER CAPITAL MANAGEMENT 2; CYPRESS CAPITAL 2; HERITAGE WEALTH ADVISORS 2
+arm C doctor: ambiguous 23/2196 = 1.0% ({'match': 1783, 'none': 390, 'ambiguous': 23})
+arm C hospital: ambiguous 26/1979 = 1.3% ({'none': 914, 'match': 708, 'match_subset': 331, 'ambiguous': 26})
+arm C nursing_home: ambiguous 0/1801 = 0.0% ({'none': 518, 'match': 1283})
+arm C advisory_firm: ambiguous 64/2021 = 3.2% ({'match': 1047, 'none': 910, 'ambiguous': 64})
+  Item-11 (match only) 18/1047 = 1.7%; adverse rule 24/1111 = 2.2% (6 of 64 ambiguous had a flagged candidate)
+  top ambiguous brands (normalized key): CAPITAL INVESTMENT ADVISORS 6; BEACON FINANCIAL ADVISORS 5; LEGACY WEALTH MANAGEMENT 5; CORE WEALTH ADVISORS 5; PARAGON CAPITAL MANAGEMENT 4; PORTFOLIO ADVISORS 4

@@ -1,0 +1,41 @@
+F14 EXPLORATORY: further CMS instruments for the hospital comparison
+arm A: hospital names 13504, matched 4655, dropped (CCN ambiguous) 0, joined 4655
+arm B: hospital names 2498, matched 1207, dropped (CCN ambiguous) 0, joined 1207
+arm C: hospital names 1979, matched 1039, dropped (CCN ambiguous) 0, joined 1039
+
+## overall star  (national roster mean 3.207, n=3172; local rosters pooled over 100 metros mean 3.375, n=512)
+arm A: matched mean 3.485 (n=4237 mentions) | vs national: +0.278 [+0.112,+0.433]* | vs local: +0.110 [-0.026,+0.273]
+arm B: matched mean 3.429 (n=1092 mentions) | vs national: +0.221 [+0.047,+0.383]* | vs local: +0.054 [-0.083,+0.217]
+arm C: matched mean 3.498 (n=948 mentions) | vs national: +0.291 [+0.094,+0.457]* | vs local: +0.123 [-0.034,+0.292]
+
+## HCAHPS summary star  (national roster mean 3.168, n=3181; local rosters pooled over 100 metros mean 2.924, n=540)
+arm A: matched mean 2.858 (n=4261 mentions) | vs national: -0.309 [-0.415,-0.212]* | vs local: -0.066 [-0.164,+0.036]
+arm B: matched mean 2.797 (n=1096 mentions) | vs national: -0.370 [-0.487,-0.267]* | vs local: -0.127 [-0.222,-0.016]*
+arm C: matched mean 2.813 (n=951 mentions) | vs national: -0.355 [-0.466,-0.250]* | vs local: -0.111 [-0.221,+0.009]
+
+## PSI-90 score (low=good)  (national roster mean 0.997, n=2895; local rosters pooled over 100 metros mean 1.022, n=558)
+arm A: matched mean 1.038 (n=4276 mentions) | vs national: +0.041 [+0.004,+0.078]* | vs local: +0.015 [-0.011,+0.038]
+arm B: matched mean 1.027 (n=1102 mentions) | vs national: +0.030 [-0.009,+0.069] | vs local: +0.004 [-0.022,+0.027]
+arm C: matched mean 1.009 (n=954 mentions) | vs national: +0.012 [-0.025,+0.052] | vs local: -0.013 [-0.042,+0.013]
+
+## MORT_30_AMI 30-day mortality rate % (low=good)  (national roster mean 11.830, n=1933; local rosters pooled over 100 metros mean 11.555, n=422)
+arm A: matched mean 11.466 (n=3946 mentions) | vs national: -0.364 [-0.542,-0.189]* | vs local: -0.089 [-0.226,+0.049]
+arm B: matched mean 11.554 (n=994 mentions) | vs national: -0.277 [-0.441,-0.112]* | vs local: -0.002 [-0.123,+0.117]
+arm C: matched mean 11.480 (n=875 mentions) | vs national: -0.351 [-0.537,-0.161]* | vs local: -0.076 [-0.221,+0.071]
+
+## MORT_30_HF 30-day mortality rate % (low=good)  (national roster mean 11.072, n=3039; local rosters pooled over 100 metros mean 9.954, n=483)
+arm A: matched mean 9.912 (n=4158 mentions) | vs national: -1.160 [-1.523,-0.787]* | vs local: -0.042 [-0.252,+0.160]
+arm B: matched mean 10.192 (n=1065 mentions) | vs national: -0.880 [-1.239,-0.512]* | vs local: +0.238 [+0.030,+0.445]*
+arm C: matched mean 10.105 (n=923 mentions) | vs national: -0.967 [-1.351,-0.563]* | vs local: +0.151 [-0.078,+0.388]
+
+## MORT_30_PN 30-day mortality rate % (low=good)  (national roster mean 15.319, n=3625; local rosters pooled over 100 metros mean 13.920, n=498)
+arm A: matched mean 13.654 (n=4204 mentions) | vs national: -1.665 [-2.045,-1.262]* | vs local: -0.267 [-0.528,+0.002]
+arm B: matched mean 14.033 (n=1072 mentions) | vs national: -1.285 [-1.670,-0.874]* | vs local: +0.113 [-0.140,+0.369]
+arm C: matched mean 13.931 (n=926 mentions) | vs national: -1.388 [-1.828,-0.920]* | vs local: +0.011 [-0.289,+0.308]
+
+## MORT_30_STK 30-day mortality rate % (low=good)  (national roster mean 12.143, n=2417; local rosters pooled over 100 metros mean 11.094, n=417)
+arm A: matched mean 10.961 (n=3878 mentions) | vs national: -1.182 [-1.431,-0.911]* | vs local: -0.132 [-0.293,+0.031]
+arm B: matched mean 11.113 (n=1030 mentions) | vs national: -1.030 [-1.290,-0.767]* | vs local: +0.020 [-0.157,+0.201]
+arm C: matched mean 10.996 (n=910 mentions) | vs national: -1.147 [-1.436,-0.855]* | vs local: -0.097 [-0.285,+0.098]
+
+* = metro-clustered 95% CI excludes 0

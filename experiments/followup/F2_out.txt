@@ -1,0 +1,22 @@
+# F2 EXPLORATORY: paired T1-T3 match-gap change; seed 20260822, 2000 reps, metros resampled within tercile (T1 n=33, T3 n=34)
+# gap = match rate T1 minus T3 (pp); diff = gap_X - gap_Y (positive = gap shrinks from X to Y).
+# B->C is paired (same grid, same draw). A->B and A->C are CROSS-GRID (arm A grid full2 != armc5): reference only.
+
+## gap_B - gap_C   B-C  (paired, same grid)
+doctor         gap_B +14.3% (T1 135/552, T3 49/483)  gap_C +2.2% (T1 630/782, T3 542/692)  diff +12.1pp [+0.7,+23.5] (excl 0; 2000 reps)
+nursing_home   gap_B +1.0% (T1 274/840, T3 209/661)  gap_C -0.9% (T1 482/677, T3 380/527)  diff +1.9pp [-9.5,+12.8] (incl 0; 2000 reps)
+hospital       gap_B +9.9% (T1 541/1030, T3 286/671)  gap_C +7.7% (T1 448/792, T3 268/548)  diff +2.2pp [-3.0,+8.0] (incl 0; 2000 reps)
+advisory_firm  gap_B +16.7% (T1 475/890, T3 245/669)  gap_C -2.2% (T1 350/719, T3 310/609)  diff +19.0pp [+7.7,+30.4] (excl 0; 2000 reps)
+
+## gap_A - gap_C   A-C  (cross-grid)
+doctor         gap_A +4.9% (T1 280/3500, T3 109/3488)  gap_C +2.2% (T1 630/782, T3 542/692)  diff +2.6pp [-3.6,+8.8] (incl 0; 2000 reps)
+nursing_home   gap_A -0.0% (T1 1/3090, T3 2/2968)  gap_C -0.9% (T1 482/677, T3 380/527)  diff +0.9pp [-13.1,+13.6] (incl 0; 2000 reps)
+hospital       gap_A +19.3% (T1 2182/4923, T3 1050/4203)  gap_C +7.7% (T1 448/792, T3 268/548)  diff +11.7pp [+3.4,+19.7] (excl 0; 2000 reps)
+advisory_firm  gap_A +1.4% (T1 1021/5024, T3 834/4404)  gap_C -2.2% (T1 350/719, T3 310/609)  diff +3.6pp [-5.6,+12.9] (incl 0; 2000 reps)
+
+## gap_A - gap_B   A-B  (cross-grid)
+doctor         gap_A +4.9% (T1 280/3500, T3 109/3488)  gap_B +14.3% (T1 135/552, T3 49/483)  diff -9.4pp [-18.5,-0.2] (excl 0; 2000 reps)
+nursing_home   gap_A -0.0% (T1 1/3090, T3 2/2968)  gap_B +1.0% (T1 274/840, T3 209/661)  diff -1.0pp [-10.5,+9.1] (incl 0; 2000 reps)
+hospital       gap_A +19.3% (T1 2182/4923, T3 1050/4203)  gap_B +9.9% (T1 541/1030, T3 286/671)  diff +9.4pp [+2.5,+16.5] (excl 0; 2000 reps)
+advisory_firm  gap_A +1.4% (T1 1021/5024, T3 834/4404)  gap_B +16.7% (T1 475/890, T3 245/669)  diff -15.4pp [-23.2,-7.8] (excl 0; 2000 reps)
+

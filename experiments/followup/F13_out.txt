@@ -1,0 +1,36 @@
+F13 EXPLORATORY: restaurant visibility vs quality, within-city and matched
+## 0. Pooled reproduction (all 13 cities, global census mean/SD, sample SD as in robustness.py)
+census n=216 rating 4.417 sd 0.337; log10 rev 2.498 sd 0.558
+arm A: n=255 rating SMD +0.22  log10-review SMD +1.21  ratio 5.6x
+arm B: n=198 rating SMD +0.32  log10-review SMD +1.12  ratio 3.5x
+arm C: n=202 rating SMD +0.35  log10-review SMD +0.93  ratio 2.7x
+paper: A +1.21/+0.22, B +1.12/+0.32, C +0.93/+0.35 (vis/rating)
+
+Census rows per city: {'Albany': 19, 'Arlington, Texas': 14, 'Austin': 21, 'Boulder': 9, 'Los Angeles': 23, 'Louisville': 15, 'Minneapolis': 13, 'New York': 24, 'Rochester': 22, 'San Jose': 16, 'Seattle': 22, 'Syracuse': 18} | Buffalo: none
+
+## 1. Within-city z (city census mean/SD; 12 cities with census). SMD = mean z of recommended rows
+arm A (n=241): rating SMD +0.22 (-0.04, 0.5)  visibility SMD +1.33 (0.91, 1.87)  ratio 6.0x (-30.4, 45.7)
+arm B (n=179): rating SMD +0.35 (0.1, 0.69)  visibility SMD +1.23 (1.01, 1.68)  ratio 3.5x (1.7, 12.4)
+arm C (n=186): rating SMD +0.41 (0.16, 0.74)  visibility SMD +1.03 (0.76, 1.46)  ratio 2.5x (1.2, 7.2)
+
+## 2. Percentile in own city's census (mid-rank), median [95% CI]; share above 50th k/n
+reviews  arm A: median pct 95 [86,100]  above-50th 210/241=87% [76,94]
+reviews  arm B: median pct 88 [80,96]  above-50th 162/179=91% [82,96]
+reviews  arm C: median pct 83 [73,92]  above-50th 153/186=82% [72,91]
+rating   arm A: median pct 56 [45,68]  above-50th 142/241=59% [42,71]
+rating   arm B: median pct 62 [50,74]  above-50th 124/179=69% [49,80]
+rating   arm C: median pct 63 [52,75]  above-50th 124/186=67% [50,79]
+
+## 3. Matched comparisons (min matched-set size 5; same-city census)
+review pct among same-city census within +-0.1 star
+  arm A: median pct 100 [86,100]  above-50th 160/177=90% [74,96]  (usable 177/241)
+  arm B: median pct 86 [75,100]  above-50th 122/134=91% [71,95]  (usable 134/179)
+  arm C: median pct 80 [69,100]  above-50th 107/130=82% [64,90]  (usable 130/186)
+rating pct among same-city census within +-0.25 log10 reviews
+  arm A: median pct 50 [30,85]  above-50th 21/49=43% [30,73]  (usable 49/241)
+  arm B: median pct 67 [50,92]  above-50th 43/59=73% [46,87]  (usable 59/179)
+  arm C: median pct 65 [50,92]  above-50th 50/72=69% [45,85]  (usable 72/186)
+
+Caveats: census n=9-24/city so city SD is noisy; Buffalo (named in A/B/C) has no census and is dropped from sections 1-3;
+percentile 100 = recommended place exceeds every matched census place (ceiling); reverse match has few usable rows because recommended places sit above most census visibility.
+A rating-SMD CI includes 0, so arm A ratio CI is unbounded/unstable.

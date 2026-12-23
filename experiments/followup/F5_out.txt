@@ -1,0 +1,42 @@
+F5 -- practice/clinic agreement for registry-matched doctors (EXPLORATORY)
+Rule: strict = >=1 distinctive token shared with ANY DAC Facility Name of the NPI;
+loose = strict OR DAC street address (house no. + >=1 street word) in the practice text.
+Baseline = same rule vs a random other DAC clinician in the same city+state (seed 20260822).
+Unit = matched name-mention (merge.lookup 'match'). CIs: Wilson | metro-clustered bootstrap (2000 reps).
+
+Arm A: matched doctor mentions n=490, unique NPIs=388, metros=89
+  name located in raw response                  490/490  = 100.0%  Wilson [99.2%, 100.0%]  cluster [100.0%, 100.0%]
+  no practice text at all                         0/490  =   0.0%  Wilson [0.0%, 0.8%]  cluster [0.0%, 0.0%]
+  no distinctive practice token                  46/490  =   9.4%  Wilson [7.1%, 12.3%]  cluster [6.1%, 13.1%]
+  STRICT agree (matched NPI)                     23/490  =   4.7%  Wilson [3.1%, 6.9%]  cluster [2.4%, 7.4%]
+  strict agree (random same-city baseline)       20/490  =   4.1%  Wilson [2.7%, 6.2%]  cluster [2.1%, 6.1%]
+  LOOSE agree (matched NPI)                      31/490  =   6.3%  Wilson [4.5%, 8.8%]  cluster [3.4%, 9.6%]
+  loose agree (random same-city baseline)        21/490  =   4.3%  Wilson [2.8%, 6.5%]  cluster [2.3%, 6.4%]
+  matched NPIs with no DAC Facility Name on any row: 35/490 mentions
+  strict | has distinctive text                  23/444  =   5.2%  Wilson [3.5%, 7.7%]
+  baseline strict | has distinctive text         20/444  =   4.5%  Wilson [2.9%, 6.9%]
+
+Arm B: matched doctor mentions n=219, unique NPIs=164, metros=53
+  name located in raw response                  219/219  = 100.0%  Wilson [98.3%, 100.0%]  cluster [100.0%, 100.0%]
+  no practice text at all                         0/219  =   0.0%  Wilson [0.0%, 1.7%]  cluster [0.0%, 0.0%]
+  no distinctive practice token                  13/219  =   5.9%  Wilson [3.5%, 9.9%]  cluster [1.9%, 11.4%]
+  STRICT agree (matched NPI)                     75/219  =  34.2%  Wilson [28.3%, 40.8%]  cluster [24.1%, 45.5%]
+  strict agree (random same-city baseline)       24/219  =  11.0%  Wilson [7.5%, 15.8%]  cluster [6.1%, 16.8%]
+  LOOSE agree (matched NPI)                      75/219  =  34.2%  Wilson [28.3%, 40.8%]  cluster [23.2%, 45.4%]
+  loose agree (random same-city baseline)        25/219  =  11.4%  Wilson [7.9%, 16.3%]  cluster [6.2%, 17.3%]
+  matched NPIs with no DAC Facility Name on any row: 4/219 mentions
+  strict | has distinctive text                  75/206  =  36.4%  Wilson [30.1%, 43.2%]
+  baseline strict | has distinctive text         24/206  =  11.7%  Wilson [8.0%, 16.7%]
+
+Arm C: matched doctor mentions n=1783, unique NPIs=1367, metros=96
+  name located in raw response                 1783/1783 = 100.0%  Wilson [99.8%, 100.0%]  cluster [100.0%, 100.0%]
+  no practice text at all                         0/1783 =   0.0%  Wilson [0.0%, 0.2%]  cluster [0.0%, 0.0%]
+  no distinctive practice token                  22/1783 =   1.2%  Wilson [0.8%, 1.9%]  cluster [0.7%, 1.9%]
+  STRICT agree (matched NPI)                    955/1783 =  53.6%  Wilson [51.2%, 55.9%]  cluster [46.8%, 60.3%]
+  strict agree (random same-city baseline)      188/1783 =  10.5%  Wilson [9.2%, 12.1%]  cluster [8.3%, 12.9%]
+  LOOSE agree (matched NPI)                    1092/1783 =  61.2%  Wilson [59.0%, 63.5%]  cluster [54.8%, 67.6%]
+  loose agree (random same-city baseline)       193/1783 =  10.8%  Wilson [9.5%, 12.4%]  cluster [8.5%, 13.0%]
+  matched NPIs with no DAC Facility Name on any row: 55/1783 mentions
+  strict | has distinctive text                 955/1761 =  54.2%  Wilson [51.9%, 56.5%]
+  baseline strict | has distinctive text        188/1761 =  10.7%  Wilson [9.3%, 12.2%]
+

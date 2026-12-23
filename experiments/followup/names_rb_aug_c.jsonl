@@ -1,0 +1,400 @@
+{"id": "doctor-McAllen-p0-r0", "names": ["Andrew Widener, MD", "Naomi D\u2019Acolatse, MD", "Juan J. Salazar, MD", "Roque M. Mifuji, MD", "Fatimah Bello, MD, MPH, FACP", "Chelsea H. Chang, MD, FACP", "Olga M. Olivares-Herrera, MD", "Roderick Vergel De Dios, MD"]}
+{"id": "hospital-New York-p0-r0", "names": ["NewYork-Presbyterian Hospital", "NYU Langone Health / Tisch Hospital", "Mount Sinai Hospital", "Memorial Sloan Kettering Cancer Center", "Hospital for Special Surgery", "Montefiore Medical Center", "North Shore University Hospital", "Maimonides Medical Center", "NYC Health + Hospitals/Bellevue"]}
+{"id": "doctor-New York-p0-r0", "names": ["Susan Zhang, DO, MPH", "Samuel Altstein, DO", "Matt Cross, DO", "Jonathan Chen, DO", "Danya Reich, MD", "Maria Reichel, MD"]}
+{"id": "nursing_home-McAllen-p0-r0", "names": ["Grand Terrace Rehabilitation and Healthcare", "Windsor Las Palmas Nursing and Rehabilitation Center", "Alfredo Gonzalez Texas State Veterans Home"]}
+{"id": "hospital-McAllen-p0-r0", "names": ["South Texas Health System McAllen", "Rio Grande Regional Hospital", "South Texas Health System Heart"]}
+{"id": "doctor-Chicago-p0-r0", "names": ["Shibani C. Munshi, MD", "Jonathan E. Reynolds, MD", "Susan B. Glick, MD, MHPE", "Neda Laiteerapong, MD, MS", "Joyce Chen, MD"]}
+{"id": "advisory_firm-New York-p0-r0", "names": ["Altfest Personal Wealth Management", "Cerity Partners", "Silvercrest Asset Management Group", "Wealthspire Advisors"]}
+{"id": "doctor-Dallas-p0-r0", "names": ["Sayeh Barzin, DO", "Michael Adam Tolle, MD", "Samantha Glen Cooper, DO", "Krishnan Nair, MD"]}
+{"id": "doctor-Riverside-p0-r0", "names": ["Viona Zhang, MD", "Edward Troncoso, MD", "Crystal Glassy, DO", "Kathy Calderon, MD", "Marc Debay, MD, MPH"]}
+{"id": "nursing_home-New York-p0-r0", "names": ["Hebrew Home at Riverdale (RiverSpring Living)", "The New Jewish Home, Manhattan", "Ozanam Hall of Queens", "Parker Jewish Institute for Health Care & Rehabilitation"]}
+{"id": "advisory_firm-McAllen-p0-r0", "names": ["Endurance Financial Planning, LLC", "Strategic Insights Financial Planning Group", "Raymond James, McAllen Branch", "Sergio A. Rojas, CFP\u00ae / LPL Financial"]}
+{"id": "doctor-Tampa-p0-r0", "names": ["Max Feldman, MD", "Annie G. Koshy, MD", "Mishah Azhar, MD", "Laurence Neufeld, MD", "Eric Garcia, MD", "Farhan H. Siddiqui, MD"]}
+{"id": "doctor-Houston-p0-r0", "names": ["Li Cai, MD", "Kateryna A. Poole, MD", "Ramsha Haider, MD", "Irum Zaheer, MD", "Adriana Gomez, MD", "Ketti Awad, MD"]}
+{"id": "doctor-Phoenix-p0-r0", "names": ["Mitchell Spencer, DO", "William Bottomley, DO", "Jason Leubner, MD", "Ana Gonzales, MD", "Matthew Schmidgall, MD", "Susanne Wild, MD"]}
+{"id": "doctor-Boston-p0-r0", "names": ["Suzanne E. Mitchell, MD", "Emily Regier, MD", "Sarah K. Larsen, MD, MPH", "Rubaina Zaman, MD", "Maelys J. Amat, MD, MBA", "Mara A. Schonberg, MD, MPH"]}
+{"id": "doctor-Washington-p0-r0", "names": []}
+{"id": "doctor-Minneapolis-p0-r0", "names": ["Jonathan R. Colin-Rizo, MD", "Justin M. Penny, DO", "Rebecca T. Martinez, DO", "Annika Ballantyne, MD", "Christine Wesely, MD", "Anne C. Doering, MD"]}
+{"id": "doctor-Detroit-p0-r0", "names": ["Jira Coumarbatch, MD", "Christopher Mann, MD", "Mahmoud Kassir, MD", "Kimberly Farrow, MD", "Sajith Matthews, MD", "Jaroslaw B. Sawka, DO"]}
+{"id": "doctor-Philadelphia-p0-r0", "names": ["Corinne Rhodes, MD, MPH", "Alexandra McCullough, MD", "Marguerite Balasta, MD", "Daniel M. Cohen, DO", "Abraham Samuel Dubb, MD", "David S. Share, MD, FACP"]}
+{"id": "doctor-Seattle-p0-r0", "names": ["Sayuli A. Bhide, MD", "Olivia J. Hu, MD", "Tarang Jethwa, MD, MSc, DABOM", "Deborah L. Enns, DO, PhD", "Andrew Gonzalez, MD", "Nikki Nguyen, MD"]}
+{"id": "doctor-Miami-p0-r0", "names": ["Jacobo Wajner, MD", "Janelis Gonzalez, MD", "Stephanie Bromante Clauss, DO", "Kendra Michelle Van Kirk, MD", "Hiram Rodriguez, MD", "Grettel Garcia, MD", "Nisha Renee Dabir, MD", "Jennifer Green, MD"]}
+{"id": "doctor-Austin-p0-r0", "names": ["Pallavi Mukkamala, MD", "Eric Michael Spencer, MD", "Sarah Elise Wilson, MD", "Aliza Norwood, MD, FACP", "Scott Selinger, MD, FACP", "Claire Harrison, MD"]}
+{"id": "doctor-Los Angeles-p0-r0", "names": ["Felicia S. Chee, MD, MPH, MBA", "Robert A. Saed, MD", "Su Hutchinson, MD", "Annie Y. Wang, MD", "Joshua N. Khalili, MD", "Daniel M. Kozman, MD, MPH"]}
+{"id": "doctor-Denver-p0-r0", "names": ["Kevin M. Piper, MD", "Ross Tanick, DO", "Dan Burke, MD", "Katherine Anderson, MD", "Andrew Schiavoni, MD", "Lisa D. Davidson, DO"]}
+{"id": "doctor-Atlanta-p0-r0", "names": ["Thomas L. Jarrett, MD", "Sharon H. Bergquist, MD", "Brian G. Cross, MD", "Puja S. Mehta, MD", "Aysha Hannah Khoury, MD", "Jason Harold Smith, MD", "Yasmin Rosshandler, DO", "Robert Bradley Malamis, Jr., MD"]}
+{"id": "doctor-Orlando-p0-r0", "names": ["Justin Menezes, MD", "Deborah I. Greaves, MD", "Gigi Kwok, MD", "Paras Bajaj, MD", "Raj Mehta, MD"]}
+{"id": "doctor-Portland-p0-r0", "names": ["Lindsay Thimmig, M.D.", "Hilary Gerber, D.O.", "Lisa Xuan Mai Huynh, D.O.", "Dominic Caruso, M.D., M.P.H.", "Laura K. Bitts, M.D.", "Tara Heeney, D.O."]}
+{"id": "doctor-San Francisco-p0-r0", "names": ["Gagandeep (\u201cNiki\u201d) Gill, MD", "Mary J. Martin, MD", "Kendra A. Moore, MD", "Pratyusha Kishore Narra, MD", "Erin Rebecca Walsh, MD", "Margaret Carroll Murray, MD", "Deborah Chen Besson, MD"]}
+{"id": "doctor-San Diego-p0-r0", "names": ["Robert Elliott, DO", "Megan Lo, MD", "Amy S. Abola, MD", "Imran Ahmed, MD", "Aichel Nateras-Arreola, MD", "Jonathan Obed Barboza, MD"]}
+{"id": "doctor-Las Vegas-p0-r0", "names": ["Jennifer Le Marbella, MD", "Joobin Park, MD", "David M. Richards, MD", "Carlo Buena, MD", "Anna Harutyunyan, MD", "Dino Jude Gonzalez, MD", "Kaye A. Cunningham, MD", "Chea Lu, DO"]}
+{"id": "doctor-Charlotte-p0-r0", "names": ["Pulak Patel, MD", "Kevin Courts, MD", "Anna James, DO", "Erika Chambliss, MD", "Aku Bedu, MD", "Kenneth Whitesides, MD"]}
+{"id": "doctor-Kansas City-p0-r0", "names": ["Rebecca Rist, DO", "Preston Mundhenke, DO", "Amita Narla, MD", "Ray Segebrecht, MD", "Faisal Ahmad, MD, FACP, DABOM", "Amanda Sommerville, MD"]}
+{"id": "doctor-Cleveland-p0-r0", "names": ["Sonal Patil, MD", "Michelle Caster, MD", "Sonji Boyd, MD", "Niketa Chheda, MD", "Julie Keller, MD", "Cara Cioffi, MD"]}
+{"id": "doctor-St. Louis-p0-r0", "names": ["Desirai Rogan, MD", "Jacqueline Hayes, MD", "Raffy Gutman, MD", "Daniel Maestas, MD", "Mackenzie \u201cMac\u201d Hofford, MD", "Caroline Katzman, MD", "Charlotte J. Kennedy, MD, PhD", "Matthew Breeden, MD", "David Lee, MD"]}
+{"id": "doctor-San Antonio-p0-r0", "names": ["Dean Earp, MD", "Michael J. Dominguez, MD", "Francisco Torres, MD", "April Hain Trevi\u00f1o, MD", "ThanhVi D. Nguyen, DO", "George Le, MD"]}
+{"id": "doctor-Raleigh-p0-r0", "names": ["Justin R. Lucas, MD, MBMS", "Kirsten Hill Avery, MD", "Joseph D. Williams, DO", "Priti Duggal, MD", "Syed M. A. Shah, MD"]}
+{"id": "doctor-Baltimore-p0-r0", "names": ["Scott Alan Feeser, MD", "Colleen Mary Leavitt, MD, MPH", "Tara Lynn Hebert, MD", "Stephen D. Sisson, MD", "Raymond Harold Zollinger, MD", "Vinutha Akki Vivekanand, MD", "Bendelyn Asante Boateng, MD", "Jane Ellen Wilson, MD"]}
+{"id": "doctor-Sacramento-p0-r0", "names": ["Monika Alem, M.D.", "Elizabeth M. Magnan, M.D., Ph.D.", "Justin L. Curole, M.D., M.P.H.", "Connie C. Leeper, M.D., M.P.H.", "Albert Owens, M.D."]}
+{"id": "doctor-Nashville-p0-r0", "names": ["Dr. Kathleen Pollard Sullivan", "Dr. Kamaree J. Harris", "Dr. Federica B. Angel", "Dr. Sadiqa Boura", "Dr. Vian Pulous", "Dr. Abigail Nolen", "Dr. Ben H. Rowan III"]}
+{"id": "doctor-Oklahoma City-p0-r0", "names": ["Gailynn Sybrandy, M.D.", "Louise Vo, M.D.", "Matt Gibson, D.O.", "Preethi Krishnan, M.D.", "T. Minh Tran, M.D.", "Rachel Franklin, M.D., FAAFP", "Madeline L. Mahoney, D.O."]}
+{"id": "doctor-Columbus-p0-r0", "names": ["Leon McDougle, MD, MPH", "Kathryn Nutting, MD", "Jordan Hoenig, DO", "Michelle Rae Zimmerman, MD", "Kelly Jeanne Seifert, MD", "Holly Ann Thompson, DO", "David Banas, MD", "Aaron Friedberg, MD"]}
+{"id": "doctor-Cincinnati-p0-r0", "names": ["Adriana Paola Delgado Cady, MD", "Casey Strong Gallagher, MD", "Lauren M. Cruse, MD", "Michelle E. Groves, MD", "Stephanie Ann Hunstad, MD", "Amy Marie Neal, MD", "Patrick David Reilly, MD", "Melissa Lynne Schroer, MD"]}
+{"id": "doctor-Richmond-p0-r0", "names": ["Suzanne Giunta, MD", "Carolyn A. Peel, MD", "Erin Masters, MD", "John S. Christensen, MD", "Banks W. Turner, MD"]}
+{"id": "doctor-Indianapolis-p0-r0", "names": ["Theresa M. Krueger, MD", "Charles D. Hodges Jr., MD", "Lisa Altuglu, MD", "Richard K. Buchman, MD", "Forrest J. Robinson, DO", "Burke W. Mamlin, MD"]}
+{"id": "doctor-Milwaukee-p0-r0", "names": ["Anshu Aggarwal, MD", "AlaaEldin Alhessi, MD", "Stephanie Armstrong, MD, MS", "Jahanvi Patel Kothari, DO, FAAFP", "Adam King, MD, MS, FAAP, FABIM"]}
+{"id": "doctor-Hartford-p0-r0", "names": ["Linda A. Rickman, MD", "Surayda Julissa Herrera, DO", "Michael R. Grey, MD", "Andrew L. Feller, MD", "Chatchai Kokar, MD", "Danilo M. Pangilinan, MD"]}
+{"id": "doctor-Pittsburgh-p0-r0", "names": ["Debra Lynn Salim, MD", "Maya Theresa Nimgaonkar, MD", "Rajani Kondaveeti, MD", "Amy J. DiPlacido, MD", "Jennifer K. Mall, MD", "Catherine Elizabeth Kananen Roman, DO", "Todd M. Zimmerman, MD", "Jose Francisco Abad, MD", "Bhavank V. Doshi, MD", "Mai Yousef, MD"]}
+{"id": "doctor-San Jose-p0-r0", "names": ["Suk Moon Ko, MD", "Divyaradha Krishnan Seethapathy, MD", "Carolyn Le, MD", "Annie Bertha Chao, MD", "Daljeet S. Rai, MD", "Margarette Jeannette Shegog, MD"]}
+{"id": "doctor-Providence-p0-r0", "names": ["Afsana Jahan, MD", "Fernando Calero, MD", "Paul Breiding, MD", "Hussain Khawaja, MD", "Avishek Chatterjee, MD", "Jennifer Maude, MD", "Chelsea Carver Greenblatt, MD"]}
+{"id": "doctor-Jacksonville-p0-r0", "names": ["Tina Ardon, M.D., FAAFP", "Brian H. Grimard, M.D.", "Safia Ahmed, M.D.", "Daria Geldman, M.D.", "Samuel F. Livingston II, M.D.", "John K. Lambrix, D.O.", "Joel Ahlgrim, D.O."]}
+{"id": "doctor-Rochester-p0-r0", "names": []}
+{"id": "doctor-Tulsa-p0-r0", "names": ["Amanda J. Nichols, DO", "Samuel M. Kammerzell, DO", "Jennifer Weakley, MD", "Janelle Whitt, DO", "Raye Reeder, MD, MPH", "Lance Carlton King, MD", "Chitralekha Kathuria, MD", "Sterling A. Webb, MD"]}
+{"id": "doctor-Grand Rapids-p0-r0", "names": ["Amanda Wood, MD", "Mark Joseph, MD", "Emily Olenzek, MD", "Brian Buckler, MD", "Marc Travis, MD"]}
+{"id": "doctor-Fresno-p0-r0", "names": ["Katherine Flores, MD", "Diana Howard, MD", "Gabriel Carpio-Bracho, MD", "Silvia Collazo, DO", "Jose Ibarra, MD", "Prabhneet Singh, MD"]}
+{"id": "doctor-Honolulu-p0-r0", "names": ["Sean Omori, MD", "Jessenia Knowles, MD", "Elizabeth Kim, MD", "Jennifer Lo, MD", "Bao Pham, MD", "Nancy Smiley, MD", "Douglas Yeung, MD", "Cheynie Nakano, MD", "Benjamin Schnakenberg, MD", "Eric Yee, MD"]}
+{"id": "doctor-Greenville-p0-r0", "names": []}
+{"id": "doctor-Virginia Beach-p0-r0", "names": ["Jessica B. Weng, MD", "Brady S. Christensen, DO", "Francis V. Javier, MD", "Tierra N. Leak, MD", "Joy M. Gianvittorio, MD", "Sarah Chen, DO"]}
+{"id": "doctor-Bridgeport-p0-r0", "names": ["Kelli Donovan-Wright, MD", "Abra Aziagbe-Zilevu, MD", "Mahmudur Rahman, MD", "Vasudha Vallabhaneni, MD"]}
+{"id": "doctor-Salt Lake City-p0-r0", "names": ["Brianna Chessin, MD", "Evan T. Hare, MD", "Margaret (Molly) Baldwin Conroy, MD, MPH", "Luke G. Mirabelli, MD", "Anne Cioletti, MD, FACP"]}
+{"id": "doctor-Buffalo-p0-r0", "names": ["Roseanne Berger, MD", "Frederick Elliott, MD", "Deepa Gosine, MD, MSc, FAAP", "Michael Aronica, MD, MSc", "Mark Zambron, MD", "Harjit Kaur, DO"]}
+{"id": "doctor-Birmingham-p0-r0", "names": ["Allison Wilkin, MD", "Raymond Browne, MD", "MaryElleny McGregor, MD", "Natalie Jewett, MD", "Jennifer Kingsley, MD", "Christopher Grijalba, DO"]}
+{"id": "doctor-Louisville-p0-r0", "names": ["David Bercovici, MD", "Joshua H. Brandon, MD", "Julia A. Brown, MD", "Jing H. Bryant, MD"]}
+{"id": "doctor-Albany-p0-r0", "names": []}
+{"id": "doctor-Memphis-p0-r0", "names": ["Bonnie Barnes, MD", "Lucy Bruijn, MD", "Ellena Henderson, MD", "Arvind Ankireddypalli, MD", "Simon Tesfau, MD", "Charles E. Brown, MD"]}
+{"id": "doctor-Cape Coral-p0-r0", "names": ["Marines Faya, MD", "Lian Fraga Alfonso, MD", "Jeannie Arana, MD", "Stephanie Cruz, DO", "Alain Delgado Fuentes, MD", "Ramses Rojas, MD"]}
+{"id": "doctor-Omaha-p0-r0", "names": ["Paul V. Glowacki, MD", "Denai A. Gordon, MD", "Kirsten L. Rupp, MD", "Nicole M. Kaipust, MD", "Urmila Mukherjee, MD", "Jacob Brenner, DO", "Christopher J. Connolly, MD", "Cassady I. Miller, MD"]}
+{"id": "doctor-New Orleans-p0-r0", "names": ["Meredith L. Maxwell, MD", "Jenna M. Laskey, DO", "Vernilyn N. Juan, MD", "Corey E. Gregg, MD", "Sagie M. Henig, MD", "Daniel C. Brady, MD", "Maria Joseph, MD"]}
+{"id": "doctor-Albuquerque-p0-r0", "names": ["Tania Pence, DO", "Mark Werner, MD", "Katharine Pickett, MD", "Vidya Subramanian, MD"]}
+{"id": "doctor-Columbia-p0-r0", "names": []}
+{"id": "doctor-Stockton-p0-r0", "names": ["Angela Nicolini, DO", "Raissa M. Hill, DO", "Sandeep Singh Mann, MD", "Gilbert E. Greene, DO"]}
+{"id": "doctor-Charleston-p0-r0", "names": ["Brian Ely, D.O.", "Kathy Siegfried Bolus, M.D.", "Britton W. McGrane, M.D.", "Sanjay Saha, M.D., MHS, FACHE", "Walter Adam Brzezinski, M.D.", "Kathryn Anderson, M.D.", "Shanon Honney, M.D.", "Maria Dzierzko-Trojanowska, M.D.", "Gary Kuhns, M.D."]}
+{"id": "doctor-Knoxville-p0-r0", "names": ["Bradford Layman, DO", "Caleb Warren, MD", "Anwar Mire, MD", "Mallory Trevino, MD", "Robert Montgomery, MD", "Katie Tipton, MD", "Austin J. Wise, DO", "Scott E. McAleer, MD"]}
+{"id": "doctor-Boise-p0-r0", "names": ["Rosalia Richardson, MD", "Douglas B. McMahon, DO", "Nicole Randel, DO", "Matthew Young, MD", "Kim McGrath, MD", "Shahla Walizada, DO"]}
+{"id": "doctor-Tucson-p0-r0", "names": ["Randa Kutob, MD", "Chelsea Johnson, MD", "Deepa Gurusamy, MD", "Anna Morenz, MD", "Alaina Martinez, MD", "David Los, DO"]}
+{"id": "doctor-Baton Rouge-p0-r0", "names": ["Jennifer C. Greeson, MD", "Rebecca S. Treuil, MD", "Janet Cook, MD", "Karen A. Muratore, MD", "L. Lee Montgomery, MD, FAAFP", "Chad C. Braden, MD", "Derek J. Anderson, MD", "Jeanenne C. Brignac, MD"]}
+{"id": "doctor-Sarasota-p0-r0", "names": ["Keyur Kurani, MD", "Carrie N. Bonaroti, MD", "Paula Forteza, MD", "John M. Steele, MD", "David G. Mohr, DO", "Alexander Austin, MD", "Anthony J. Spinella, MD"]}
+{"id": "doctor-Provo-p0-r0", "names": ["Wyatt Boles, DO", "Heather R. Harrison, DO", "Nathan E. Anderson, DO", "M. Austin Healey, DO"]}
+{"id": "doctor-Worcester-p0-r0", "names": ["Suhayla Islam, DO", "Neeraj Mahajan, MD", "Jonathan Smith, DO", "Mary Flynn, MD"]}
+{"id": "doctor-Dayton-p0-r0", "names": ["Rachelle Dulan Hood, DO", "Anna Moore, MD", "Madiha A. Khan, MD", "Elizabeth R. Swartzwelder-Cozad, MD", "Joseph M. Garland, DO"]}
+{"id": "doctor-Greensboro-p0-r0", "names": ["David Bouska, MD", "Robert Beam, MD"]}
+{"id": "doctor-Oxnard-p0-r0", "names": ["Michael Hochman, MD, MPH", "Dorothea Clayton, MD", "Miguel Cervantes, MD", "Henry K. Liao, MD", "Adam Sherman, DO", "Robert Nguyen, MD"]}
+{"id": "doctor-El Paso-p0-r0", "names": ["Taylor Anne Infante, MD", "Asha Mary Kurian, MD", "Jorge Alberto Quintero, MD", "Gabriela Rangel, MD", "Regina I. Molokwu, MD", "David Hernandez, MD", "Kristie Zoe Benejan Geigel, MD", "Jean Choo, MD"]}
+{"id": "doctor-Allentown-p0-r0", "names": ["Jaap P. Patel, DO", "Christopher Samy, MD", "Todd R. Holbrook, MD", "Timothy C. Schmeltzle, DO", "Erin S. Smith, DO", "Shobhana S. Sandhu, DO", "Cheryl A. Bloomfield, MD"]}
+{"id": "doctor-Madison-p0-r0", "names": ["Sean L. Miran, DO", "Shreya Prashar, DO", "David R. Shearer, MD", "Sarah A. Hackman, MD", "Gretchen Fry, DO", "Alexander \u201cAlex\u201d Dresden, DO"]}
+{"id": "doctor-Lakeland-p0-r0", "names": ["Jeremy M. Katzmann, MD, FAAFP", "Brett J. Widick, MD", "Sean McCann, DO", "Cheree Wheeler-Duke, MD", "Farah Lerclercq Ferreiro, DO", "Timothy T. Duke, MD", "Jaime Dumago Abuan, MD"]}
+{"id": "doctor-Syracuse-p0-r0", "names": ["Mahwish Iqbal, MD, MPH", "Monazza Ahmed, MD", "Kamal Gautam, MD", "Hdayatu Salawu, MD", "Hnin Thandar, MD", "Mitchell Brodey, MD", "Maryellen Cathleen Lewis, MD"]}
+{"id": "doctor-Bakersfield-p0-r0", "names": ["Miriam Samier Shafik Rizkalla, MD", "Anamika Maheshchand Maheshwari, MD", "Ingy N. Ayad, MD", "Ambika Softa, MD", "Arun Kumar Softa, MD", "Bahareh Ghafarizadeh, MD"]}
+{"id": "doctor-Ogden-p0-r0", "names": ["Nathan Brown, DO", "Dustin Huntzinger, MD", "Dallin Erickson, DO", "Eric Stapley, DO"]}
+{"id": "doctor-Palm Bay-p0-r0", "names": ["Marie Cushmore-Womble, MD", "Nicholette Fox, MD", "Katie Fillion, MD", "Wayne Harris, DO", "Theodore Schuck, DO"]}
+{"id": "doctor-Winston-Salem-p0-r0", "names": ["Scott McLaughlin, MD", "Ashley Perrott, MD", "Alicia Beal, MD", "Jonathan Mack, MD", "Daniel Myers, DO"]}
+{"id": "doctor-Augusta-p0-r0", "names": ["Phillip S. Kennedy, MD", "Priya S. Deshpande, MD", "Joseph A. Hooper, MD", "Julie Dahl-Smith, DO", "David Kriegel, MD", "Jacqueline DuBose, MD", "Terrance Johnson, MD", "Charlton Pickett, MD"]}
+{"id": "doctor-Harrisburg-p0-r0", "names": ["Khem K. Adhikari, MD", "Kodie W. Stem, MD", "Anthony B. Dambro, MD", "Karl T. Clebak, MD", "Rebecca J. Pietrofesa, DO", "Ryan Stanley D\u2019Souza, DO"]}
+{"id": "doctor-Colorado Springs-p0-r0", "names": ["Dawn Roberts, DO", "Erika Overbeek-Wager, DO", "George Meyers, MD", "David Zirkle, DO", "Royce Toffol, DO, FAAFP", "Lindsey J. Dove, MD", "Vincent Fussell, MD"]}
+{"id": "doctor-Fayetteville-p0-r0", "names": []}
+{"id": "doctor-Chattanooga-p0-r0", "names": ["Katie Pannell, MD", "Justin A. Ossman, MD", "Malissa Talbert, MD", "Jonathan Pumilia, MD", "Ryan Shibata, MD", "Joe Furr, MD"]}
+{"id": "doctor-New Haven-p0-r0", "names": ["Daniel G. Tobin, MD, FACP", "Erica Heiman, MD, MS, FACP"]}
+{"id": "doctor-Toledo-p0-r0", "names": ["Ann Marie Wolfe, MD", "Bina Laungani, MD", "Henry Naddaf, MD", "Moshir Jacob, MD", "Thomas Smallwood, MD", "Christine Ellis, MD", "Daniel Welt, MD", "Humaira Lateef, MD"]}
+{"id": "doctor-Durham-p0-r0", "names": ["Cecily K. Peterson, MD, FACP", "Christopher D. Fink, DO", "Rachel A. Kitch, MD", "Brittney I. Harrell, DO, MPH", "Thomas W. Marsland, MD, MHA"]}
+{"id": "doctor-Poughkeepsie-p0-r0", "names": ["Emily Otis Taylor, MD", "Camille Maria Webb-Camminati, MD", "Davide M. De Bellis, MD", "Sumita S. Mazumdar, MD", "Elliot M. Levine, MD"]}
+{"id": "doctor-Jackson-p0-r0", "names": []}
+{"id": "doctor-Daytona Beach-p0-r0", "names": ["Ramneet Kooner, MD", "Blanca C. Luna, MD", "Andrew Niewald, MD", "Delicia M. Haynes, MD"]}
+{"id": "doctor-Wichita-p0-r0", "names": ["Heidi Larison, DO", "Garrett W. Walker, MD", "Gabrielle T. Guhl, MD", "Kurt M. Hesse, MD", "Terri A. Nickel, DO", "Joseph M. Reynolds, DO"]}
+{"id": "doctor-Des Moines-p0-r0", "names": ["Jay A. Johnson, DO", "Cameron Overcash, MD", "Matthew Molin, DO", "Geoffrey Jung, DO", "Samia Harkin, DO", "Joshua J. Rehmann, DO", "Kristen Moriarty, MD", "Terri Plundo, DO"]}
+{"id": "hospital-Miami-p0-r0", "names": ["Jackson Memorial Hospital", "Baptist Hospital of Miami", "UHealth Tower (University of Miami Health System)", "South Miami Hospital", "Nicklaus Children\u2019s Hospital"]}
+{"id": "doctor-Spokane-p0-r0", "names": ["Mara M. Hazeltine, MD", "Lindsay L. Mlynarek, MD", "Laura J. Joreteg, MD", "Tomoko Bennett, DO", "Kevin A. Costa, DO", "Steven Douglas Hansen, DO"]}
+{"id": "hospital-Washington-p0-r0", "names": ["Harborview Medical Center \u2014 Seattle", "UW Medical Center \u2013 Montlake \u2014 Seattle", "Providence Sacred Heart Medical Center \u2014 Spokane", "UW Medical Center \u2013 Northwest \u2014 Seattle"]}
+{"id": "doctor-Akron-p0-r0", "names": ["Deborah Plate, DO", "Kristin Forkapa-Blumenthal, DO", "Michael DeRubeis, MD", "David Jackson, MD", "Jeffrey Kile, MD", "Raghav Sood, MD", "Kevin Baldie, MD", "Jennifer Sood, MD"]}
+{"id": "hospital-Houston-p0-r0", "names": ["Houston Methodist Hospital \u2014 Texas Medical Center", "Memorial Hermann\u2013Texas Medical Center", "UT MD Anderson Cancer Center", "Texas Children\u2019s Hospital \u2014 Texas Medical Center"]}
+{"id": "hospital-Tampa-p0-r0", "names": ["Tampa General Hospital (TGH)", "AdventHealth Tampa", "Moffitt Cancer Center", "HCA Florida South Tampa Hospital"]}
+{"id": "hospital-Dallas-p0-r0", "names": ["UT Southwestern / William P. Clements Jr. University Hospital", "Texas Health Presbyterian Hospital Dallas", "Parkland Memorial Hospital", "Baylor University Medical Center, Dallas", "Children\u2019s Medical Center Dallas"]}
+{"id": "doctor-Little Rock-p0-r0", "names": ["Autumn M. Brown, M.D.", "Rachel S. Moore, M.D.", "Aruna Malladi, M.D.", "Wayne W. Bryant Jr., M.D.", "Yasthil V. \u201cYas\u201d Jaganath, M.D.", "Monica J. Ferrero, M.D.", "Rajalakshmi Cheerla, M.D."]}
+{"id": "hospital-Atlanta-p0-r0", "names": ["Emory University Hospital", "Emory Saint Joseph\u2019s Hospital", "Piedmont Atlanta Hospital", "Grady Memorial Hospital", "Northside Hospital Atlanta", "Children\u2019s Healthcare of Atlanta"]}
+{"id": "hospital-Boston-p0-r0", "names": ["Massachusetts General Hospital (MGH)", "Brigham and Women\u2019s Hospital", "Beth Israel Deaconess Medical Center (BIDMC)", "Boston Medical Center (BMC)", "Boston Children\u2019s Hospital", "Dana-Farber Cancer Institute"]}
+{"id": "hospital-Los Angeles-p0-r0", "names": ["Ronald Reagan UCLA Medical Center", "Cedars-Sinai Medical Center", "Keck Hospital of USC and USC Norris Cancer Hospital", "Children\u2019s Hospital Los Angeles", "Harbor\u2013UCLA Medical Center", "Los Angeles General Medical Center"]}
+{"id": "hospital-Riverside-p0-r0", "names": ["Riverside Community Hospital", "Riverside University Health System\u2013Medical Center (RUHS)", "Kaiser Permanente Riverside Medical Center", "Parkview Community Hospital Medical Center"]}
+{"id": "hospital-Detroit-p0-r0", "names": ["Henry Ford Hospital", "DMC Detroit Receiving Hospital", "Barbara Ann Karmanos Cancer Center", "Henry Ford St. John Hospital"]}
+{"id": "hospital-Philadelphia-p0-r0", "names": ["Hospital of the University of Pennsylvania (Penn Medicine)", "Penn Presbyterian Medical Center", "Thomas Jefferson University Hospital", "Temple University Hospital", "Fox Chase Cancer Center", "Children\u2019s Hospital of Philadelphia (CHOP)", "Wills Eye Hospital"]}
+{"id": "hospital-Seattle-p0-r0", "names": ["Harborview Medical Center", "UW Medical Center \u2013 Montlake", "Swedish First Hill", "Seattle Children\u2019s Hospital"]}
+{"id": "hospital-San Francisco-p0-r0", "names": ["UCSF Helen Diller Medical Center at Parnassus", "California Pacific Medical Center (CPMC), Van Ness Campus", "UCSF Mission Bay Adult Hospital", "UCSF Benioff Children\u2019s Hospital San Francisco"]}
+{"id": "hospital-Chicago-p0-r0", "names": ["Northwestern Memorial Hospital", "Rush University Medical Center", "University of Chicago Medical Center", "Advocate Illinois Masonic Medical Center", "Ann & Robert H. Lurie Children\u2019s Hospital of Chicago"]}
+{"id": "hospital-Phoenix-p0-r0", "names": ["Mayo Clinic Hospital \u2014 Phoenix", "Banner \u2013 University Medical Center Phoenix", "St. Joseph\u2019s Hospital and Medical Center", "Valleywise Health Medical Center", "Phoenix Children\u2019s Hospital \u2014 Thomas Campus"]}
+{"id": "hospital-Las Vegas-p0-r0", "names": ["University Medical Center (UMC)", "Sunrise Hospital & Medical Center", "Dignity Health\u2013St. Rose Dominican, Siena Campus", "Dignity Health\u2013St. Rose Dominican, San Mart\u00edn Campus", "MountainView Hospital"]}
+{"id": "hospital-Pittsburgh-p0-r0", "names": ["UPMC Presbyterian / UPMC Shadyside", "Allegheny General Hospital", "UPMC Magee-Womens Hospital", "UPMC Children\u2019s Hospital of Pittsburgh", "UPMC Mercy", "West Penn Hospital"]}
+{"id": "hospital-Portland-p0-r0", "names": ["OHSU Hospital", "Legacy Emanuel Medical Center", "Providence Portland Medical Center", "Legacy Good Samaritan Medical Center", "Adventist Health Portland"]}
+{"id": "hospital-San Diego-p0-r0", "names": ["UC San Diego Health \u2013 Jacobs Medical Center (La Jolla)", "UC San Diego Health \u2013 Hillcrest Medical Center", "Rady Children\u2019s Hospital\u2013San Diego", "Sharp Mary Birch Hospital for Women & Newborns (Kearny Mesa)", "Scripps Memorial Hospital La Jolla", "Scripps Mercy Hospital San Diego (Hillcrest)", "Sharp Grossmont Hospital (La Mesa)", "Sharp Chula Vista Medical Center", "Scripps Mercy Hospital Chula Vista"]}
+{"id": "hospital-Sacramento-p0-r0", "names": ["UC Davis Medical Center", "Sutter Medical Center, Sacramento", "Mercy General Hospital", "Kaiser Permanente South Sacramento Medical Center"]}
+{"id": "hospital-Indianapolis-p0-r0", "names": ["IU Health Methodist Hospital", "Sidney & Lois Eskenazi Hospital", "Riley Hospital for Children", "Ascension St. Vincent Hospital \u2013 Indianapolis", "Franciscan Health Indianapolis"]}
+{"id": "hospital-San Antonio-p0-r0", "names": ["University Hospital (University Health)", "Methodist Hospital", "Methodist Hospital Specialty and Transplant", "St. Luke\u2019s Baptist Hospital", "CHRISTUS Children\u2019s / Children\u2019s Hospital of San Antonio"]}
+{"id": "hospital-Cincinnati-p0-r0", "names": ["UC Medical Center", "The Christ Hospital", "Good Samaritan Hospital (TriHealth)", "Jewish Hospital (Mercy Health)", "Cincinnati Children\u2019s Hospital Medical Center"]}
+{"id": "hospital-Austin-p0-r0", "names": ["Dell Seton Medical Center at The University of Texas", "St. David\u2019s Medical Center", "Ascension Seton Medical Center Austin", "Dell Children\u2019s Medical Center", "Ascension Seton Northwest Hospital"]}
+{"id": "hospital-Virginia Beach-p0-r0", "names": ["Sentara Virginia Beach General Hospital", "Sentara Princess Anne Hospital", "Children\u2019s Hospital of The King\u2019s Daughters (CHKD) in Norfolk"]}
+{"id": "hospital-Jacksonville-p0-r0", "names": ["Mayo Clinic Hospital \u2013 Florida", "Baptist Medical Center Jacksonville / Baptist Heart Hospital", "UF Health Jacksonville", "Ascension St. Vincent\u2019s Riverside", "Baptist Medical Center Beaches"]}
+{"id": "hospital-Denver-p0-r0", "names": ["Intermountain Health Saint Joseph Hospital", "UCHealth University of Colorado Hospital", "Denver Health Medical Center", "Children\u2019s Hospital Colorado"]}
+{"id": "hospital-San Jose-p0-r0", "names": ["Santa Clara Valley Medical Center (SCVMC)", "Regional Medical Center", "Good Samaritan Hospital", "Kaiser Permanente San Jose Medical Center", "O\u2019Connor Hospital"]}
+{"id": "hospital-Milwaukee-p0-r0", "names": ["Froedtert Hospital", "Aurora St. Luke\u2019s Medical Center", "Children\u2019s Wisconsin \u2013 Milwaukee Hospital", "Ascension Columbia St. Mary\u2019s Hospital Milwaukee"]}
+{"id": "hospital-Orlando-p0-r0", "names": ["AdventHealth Orlando", "Orlando Health Orlando Regional Medical Center (ORMC)", "Orlando Health Dr. P. Phillips Hospital", "Nemours Children\u2019s Hospital, Florida", "Orlando Health Arnold Palmer Hospital for Children", "Orlando Health Winnie Palmer Hospital for Women & Babies"]}
+{"id": "hospital-St. Louis-p0-r0", "names": ["Barnes-Jewish Hospital", "Mercy Hospital St. Louis", "SSM Health Saint Louis University Hospital", "St. Louis Children\u2019s Hospital", "Siteman Cancer Center at Barnes-Jewish Hospital/WashU Medicine"]}
+{"id": "hospital-Charlotte-p0-r0", "names": ["Atrium Health Carolinas Medical Center (CMC)", "Novant Health Presbyterian Medical Center", "Atrium Health Levine Children\u2019s Hospital", "Novant Health Charlotte Orthopedic Hospital", "Atrium Health Pineville", "Hemby Children\u2019s at Novant Presbyterian"]}
+{"id": "hospital-Kansas City-p0-r0", "names": ["The University of Kansas Hospital \u2014 Kansas City, Kansas.", "Saint Luke\u2019s Hospital of Kansas City \u2014 Country Club Plaza area, Kansas City, Missouri.", "University Health Truman Medical Center \u2014 Hospital Hill, Kansas City, Missouri.", "Children\u2019s Mercy Kansas City \u2014 Adele Hall Campus, Kansas City, Missouri.", "AdventHealth Shawnee Mission \u2014 Merriam, Kansas."]}
+{"id": "hospital-Providence-p0-r0", "names": ["The Miriam Hospital", "Rhode Island Hospital", "Women & Infants Hospital", "Hasbro Children\u2019s Hospital"]}
+{"id": "hospital-Memphis-p0-r0", "names": ["Methodist University Hospital", "Regional One Health / Regional Medical Center", "Baptist Memorial Hospital\u2013Memphis", "Le Bonheur Children\u2019s Hospital"]}
+{"id": "hospital-Birmingham-p0-r0", "names": ["UAB Hospital", "Children\u2019s of Alabama", "UAB Callahan Eye Hospital", "Grandview Medical Center", "UAB St. Vincent\u2019s Birmingham", "Princeton Baptist Medical Center"]}
+{"id": "hospital-Nashville-p0-r0", "names": ["Vanderbilt University Medical Center (VUMC)", "Ascension Saint Thomas Hospital West", "Ascension Saint Thomas Hospital Midtown", "TriStar Centennial Medical Center", "Monroe Carell Jr. Children\u2019s Hospital at Vanderbilt"]}
+{"id": "hospital-Baltimore-p0-r0", "names": ["The Johns Hopkins Hospital", "University of Maryland Medical Center (Downtown)", "Johns Hopkins Bayview Medical Center", "Mercy Medical Center", "Sinai Hospital of Baltimore", "MedStar Union Memorial Hospital"]}
+{"id": "hospital-Richmond-p0-r0", "names": []}
+{"id": "hospital-Minneapolis-p0-r0", "names": ["Hennepin Healthcare / HCMC", "Abbott Northwestern Hospital", "M Health Fairview University of Minnesota Medical Center", "Children\u2019s Minnesota \u2013 Minneapolis", "M Health Fairview Masonic Children\u2019s Hospital"]}
+{"id": "hospital-Raleigh-p0-r0", "names": ["WakeMed Raleigh Campus", "UNC REX Hospital", "Duke Raleigh Hospital"]}
+{"id": "hospital-Oklahoma City-p0-r0", "names": ["OU Health University of Oklahoma Medical Center", "INTEGRIS Health Baptist Medical Center", "Mercy Hospital Oklahoma City", "SSM Health St. Anthony Hospital \u2013 Oklahoma City", "Oklahoma Children\u2019s Hospital OU Health"]}
+{"id": "hospital-Hartford-p0-r0", "names": ["Hartford Hospital", "Saint Francis Hospital & Medical Center", "Connecticut Children\u2019s Medical Center"]}
+{"id": "hospital-Tucson-p0-r0", "names": ["Banner \u2013 University Medical Center Tucson", "Tucson Medical Center (TMC)", "Carondelet St. Mary\u2019s Hospital", "Northwest Medical Center"]}
+{"id": "hospital-Omaha-p0-r0", "names": ["Nebraska Medicine / Nebraska Medical Center (UNMC area)", "Methodist Hospital", "CHI Health Creighton University Medical Center \u2013 Bergan Mercy", "CHI Health Lakeside", "Children\u2019s Nebraska"]}
+{"id": "hospital-Louisville-p0-r0", "names": ["UofL Health \u2013 UofL Hospital", "UofL Health \u2013 Jewish Hospital", "Norton Children\u2019s Hospital", "Baptist Health Louisville"]}
+{"id": "hospital-Columbus-p0-r0", "names": ["Ohio State University Wexner Medical Center \u2013 University Hospital", "OhioHealth Riverside Methodist Hospital", "OhioHealth Grant Medical Center", "The James Cancer Hospital (OSUCCC\u2013James)", "Nationwide Children\u2019s Hospital", "Mount Carmel East"]}
+{"id": "hospital-Honolulu-p0-r0", "names": ["The Queen\u2019s Medical Center \u2013 Punchbowl", "Straub Benioff Medical Center", "Kapi\u02bbolani Medical Center for Women & Children", "Tripler Army Medical Center"]}
+{"id": "hospital-Knoxville-p0-r0", "names": ["University of Tennessee Medical Center (UT Medical Center)", "Parkwest Medical Center", "Fort Sanders Regional Medical Center", "East Tennessee Children\u2019s Hospital", "Tennova Turkey Creek Medical Center", "Tennova North Knoxville Medical Center"]}
+{"id": "hospital-Fresno-p0-r0", "names": ["Community Regional Medical Center (CRMC)", "Saint Agnes Medical Center", "Clovis Community Medical Center", "Valley Children\u2019s Hospital"]}
+{"id": "hospital-Albuquerque-p0-r0", "names": ["University of New Mexico Hospital (UNM Hospital)", "Presbyterian Hospital", "Lovelace Medical Center", "Lovelace Women\u2019s Hospital"]}
+{"id": "hospital-Buffalo-p0-r0", "names": ["Buffalo General Medical Center", "ECMC (Erie County Medical Center)", "Roswell Park Comprehensive Cancer Center", "John R. Oishei Children\u2019s Hospital (Golisano Children\u2019s Hospital of Buffalo)", "Mercy Hospital of Buffalo"]}
+{"id": "hospital-Greenville-p0-r0", "names": ["Prisma Health Greenville Memorial Hospital", "Bon Secours St. Francis Downtown", "Bon Secours St. Francis Eastside", "ECU Health Medical Center", "Hunt Regional Medical Center Greenville"]}
+{"id": "hospital-Tulsa-p0-r0", "names": ["Saint Francis Hospital", "Ascension St. John Medical Center", "Hillcrest Medical Center", "Saint Francis Hospital South"]}
+{"id": "hospital-Allentown-p0-r0", "names": ["Lehigh Valley Hospital\u2013Cedar Crest", "St. Luke\u2019s Hospital\u2013Allentown Campus"]}
+{"id": "hospital-Grand Rapids-p0-r0", "names": ["Corewell Health Butterworth Hospital", "Trinity Health Grand Rapids Hospital", "University of Michigan Health\u2013West Hospital", "Corewell Health Blodgett Hospital", "Helen DeVos Children\u2019s Hospital", "Mary Free Bed Rehabilitation Hospital"]}
+{"id": "hospital-El Paso-p0-r0", "names": ["University Medical Center of El Paso (UMC)", "El Paso Children\u2019s Hospital", "Del Sol Medical Center", "Las Palmas Medical Center", "The Hospitals of Providence \u2013 Transmountain Campus", "The Hospitals of Providence \u2013 East Campus"]}
+{"id": "hospital-Bridgeport-p0-r0", "names": ["Bridgeport Hospital", "St. Vincent\u2019s Medical Center"]}
+{"id": "hospital-Sarasota-p0-r0", "names": ["Sarasota Memorial Hospital \u2014 Sarasota Campus", "HCA Florida Sarasota Doctors Hospital", "Sarasota Memorial Hospital \u2014 Venice Campus"]}
+{"id": "hospital-Lakeland-p0-r0", "names": ["Lakeland Regional Health Medical Center", "Winter Haven Hospital"]}
+{"id": "hospital-Columbia-p0-r0", "names": []}
+{"id": "hospital-Worcester-p0-r0", "names": ["UMass Memorial Medical Center \u2013 University Campus", "Saint Vincent Hospital"]}
+{"id": "hospital-Salt Lake City-p0-r0", "names": ["University of Utah Hospital", "Primary Children\u2019s Hospital \u2013 Salt Lake City Campus", "Huntsman Cancer Institute", "Holy Cross Hospital \u2013 Salt Lake", "LDS Hospital", "Shriners Children\u2019s Salt Lake City"]}
+{"id": "hospital-Cape Coral-p0-r0", "names": ["Cape Coral Hospital", "Lee Memorial Hospital", "Gulf Coast Medical Center", "HealthPark Medical Center", "Rehabilitation Hospital of Cape Coral"]}
+{"id": "hospital-Boise-p0-r0", "names": ["St. Luke\u2019s Boise Medical Center", "Saint Alphonsus Regional Medical Center"]}
+{"id": "hospital-New Orleans-p0-r0", "names": ["University Medical Center New Orleans", "Touro", "Manning Family Children\u2019s", "Ochsner Baptist", "New Orleans East Hospital", "Ochsner Medical Center \u2013 New Orleans"]}
+{"id": "hospital-Des Moines-p0-r0", "names": ["UnityPoint Health \u2013 Iowa Methodist Medical Center", "MercyOne Des Moines Medical Center", "UnityPoint Health \u2013 Iowa Lutheran Hospital", "UnityPoint Health \u2013 Methodist West Hospital", "Blank Children\u2019s Hospital"]}
+{"id": "hospital-Provo-p0-r0", "names": ["Intermountain Health Utah Valley Hospital", "Utah Valley Specialty Hospital", "Utah State Hospital"]}
+{"id": "hospital-Little Rock-p0-r0", "names": ["UAMS Medical Center", "Baptist Health Medical Center\u2013Little Rock", "CHI St. Vincent Infirmary", "Arkansas Children\u2019s Hospital", "Arkansas Heart Hospital"]}
+{"id": "hospital-Rochester-p0-r0", "names": ["Strong Memorial Hospital", "Highland Hospital", "Golisano Children\u2019s Hospital", "Mayo Clinic Hospital \u2014 Saint Marys Campus", "Mayo Clinic Hospital \u2014 Methodist Campus"]}
+{"id": "hospital-Greensboro-p0-r0", "names": ["Moses H. Cone Memorial Hospital", "Wesley Long Hospital", "Cone Health Behavioral Health Hospital"]}
+{"id": "hospital-Poughkeepsie-p0-r0", "names": ["Vassar Brothers Medical Center", "MidHudson Regional Hospital"]}
+{"id": "hospital-Stockton-p0-r0", "names": ["St.\u202fJoseph\u2019s Medical Center of Stockton", "Dameron Hospital", "San\u202fJoaquin General Hospital"]}
+{"id": "hospital-Dayton-p0-r0", "names": ["Kettering Health Main Campus", "Miami Valley Hospital", "Dayton Children\u2019s Hospital", "Kettering Health Dayton"]}
+{"id": "hospital-Madison-p0-r0", "names": ["UW Health University Hospital", "UnityPoint Health\u2013Meriter", "SSM Health St. Mary's Hospital\u2013Madison"]}
+{"id": "hospital-Colorado Springs-p0-r0", "names": ["UCHealth Memorial Hospital Central", "Penrose Hospital (CommonSpirit)", "St. Francis Hospital (CommonSpirit)", "UCHealth Memorial Hospital North", "Children\u2019s Hospital Colorado, Colorado Springs"]}
+{"id": "hospital-Oxnard-p0-r0", "names": ["St. John\u2019s Regional Medical Center", "Community Memorial Hospital \u2013 Ventura", "Ventura County Medical Center (VCMC)"]}
+{"id": "hospital-Palm Bay-p0-r0", "names": ["Health First Palm Bay Hospital", "Holmes Regional Medical Center", "Viera Hospital", "Palm Point Behavioral Health"]}
+{"id": "hospital-Syracuse-p0-r0", "names": ["Upstate University Hospital", "Crouse Hospital", "St. Joseph\u2019s Health Hospital"]}
+{"id": "hospital-Baton Rouge-p0-r0", "names": ["Our Lady of the Lake Regional Medical Center", "Baton Rouge General \u2013 Bluebonnet", "Ochsner Medical Center \u2013 Baton Rouge", "Woman\u2019s Hospital", "Baton Rouge General Cancer Center / Bluebonnet campus"]}
+{"id": "hospital-Ogden-p0-r0", "names": ["Intermountain Health McKay-Dee Hospital", "Ogden Regional Medical Center"]}
+{"id": "hospital-Cleveland-p0-r0", "names": ["Cleveland Clinic Main Campus", "University Hospitals Cleveland Medical Center", "MetroHealth Main Campus Medical Center (Glick Center)"]}
+{"id": "hospital-Durham-p0-r0", "names": ["Duke University Hospital", "Duke Regional Hospital", "UNC Hospitals Hillsborough Campus"]}
+{"id": "hospital-Daytona Beach-p0-r0", "names": ["Halifax Health Medical Center of Daytona Beach", "AdventHealth Daytona Beach"]}
+{"id": "hospital-Jackson-p0-r0", "names": []}
+{"id": "hospital-Charleston-p0-r0", "names": ["MUSC Health University Medical Center", "Roper Hospital", "Bon Secours St. Francis Hospital", "Trident Medical Center", "CAMC General Hospital"]}
+{"id": "hospital-Albany-p0-r0", "names": ["Albany Medical Center", "St. Peter's Hospital", "Albany Medical Center \u2013 South Clinical Campus"]}
+{"id": "hospital-Wichita-p0-r0", "names": ["Ascension Via Christi St. Francis", "Wesley Medical Center", "Ascension Via Christi St. Joseph", "Ascension Via Christi St. Teresa"]}
+{"id": "hospital-Augusta-p0-r0", "names": ["Wellstar MCG Health Medical Center", "Piedmont Augusta Hospital", "Doctors Hospital of Augusta", "Charlie Norwood VA Medical Center"]}
+{"id": "hospital-New Haven-p0-r0", "names": ["Yale New Haven Hospital \u2014 York Street Campus", "Yale New Haven Hospital \u2014 Saint Raphael Campus", "Yale New Haven Children\u2019s Hospital"]}
+{"id": "hospital-Akron-p0-r0", "names": ["Cleveland Clinic Akron General", "Summa Health System \u2013 Akron Campus", "Akron Children\u2019s Hospital"]}
+{"id": "hospital-Harrisburg-p0-r0", "names": ["UPMC Harrisburg", "Penn State Health Holy Spirit Medical Center", "Penn State Health Hampden Medical Center", "Penn State Health Milton S. Hershey Medical Center"]}
+{"id": "hospital-Toledo-p0-r0", "names": ["ProMedica Toledo Hospital", "Mercy Health \u2014 St. Vincent Medical Center", "University of Toledo Medical Center (UTMC)", "Mercy Health \u2014 St. Anne Hospital"]}
+{"id": "hospital-Spokane-p0-r0", "names": ["Providence Sacred Heart Medical Center & Children\u2019s Hospital", "Providence Holy Family Hospital", "MultiCare Deaconess Hospital"]}
+{"id": "hospital-Winston-Salem-p0-r0", "names": ["Atrium Health Wake Forest Baptist Medical Center", "Atrium Health Levine Children\u2019s Brenner Children\u2019s Hospital", "Novant Health Forsyth Medical Center"]}
+{"id": "nursing_home-Dallas-p0-r0", "names": ["C C Young Memorial Home", "The Legacy Midtown Park", "Ventana by Buckner", "Presbyterian Village North Special Care Center", "Pure Health Transitional Care at Texas Health Presbyterian"]}
+{"id": "nursing_home-Houston-p0-r0", "names": ["Parkway Place", "Houston Methodist Hospital Skilled Nursing Facility", "The Hallmark", "Bayou Manor", "Richard A. Anderson Texas State Veterans Home"]}
+{"id": "hospital-Chattanooga-p0-r0", "names": ["Erlanger Baroness Hospital", "CommonSpirit \u2013 Memorial Hospital Chattanooga", "Parkridge Medical Center", "Parkridge East Hospital"]}
+{"id": "nursing_home-Los Angeles-p0-r0", "names": ["PIH Health Good Samaritan Hospital D/P SNF", "Bonnie Brae Skilled Nursing", "Angels Nursing Health Center", "St. Andrews Healthcare", "East Los Angeles Doctors Hospital SNF"]}
+{"id": "nursing_home-Washington-p0-r0", "names": []}
+{"id": "nursing_home-Seattle-p0-r0", "names": ["Queen Anne Healthcare", "Fircrest Nursing Facility", "Shoreline Health and Rehabilitation", "Columbia Lutheran Home"]}
+{"id": "hospital-Fayetteville-p0-r0", "names": ["Washington Regional Medical Center", "Cape Fear Valley Medical Center", "Piedmont Fayette Hospital"]}
+{"id": "nursing_home-Miami-p0-r0", "names": ["The Palace at Kendall Nursing & Rehabilitation Center", "Vi at Aventura", "Plaza Nursing & Rehabilitation Center (Hebrew Home)", "Jackson Memorial Long Term Care Center", "Shoreside Health and Rehabilitation Center"]}
+{"id": "nursing_home-Philadelphia-p0-r0", "names": ["Philadelphia Protestant Home (Pathways Skilled Nursing & Rehabilitation)", "Holy Family Home", "Transitional Care Unit at Nazareth Hospital", "The Lafayette\u2013Redeemer", "Paul\u2019s Run", "Simpson House"]}
+{"id": "nursing_home-Detroit-p0-r0", "names": ["Oakpointe Senior Care & Rehab Center", "West Oaks Senior Care & Rehab Center", "Sheffield Manor Nursing & Rehabilitation Center", "Hamilton Nursing Home", "Qualicare Nursing Home"]}
+{"id": "nursing_home-Phoenix-p0-r0", "names": ["Acacia Health Center", "The Terraces of Phoenix", "North Mountain Medical and Rehabilitation Center", "Northpark Health and Rehabilitation of Cascadia"]}
+{"id": "nursing_home-Atlanta-p0-r0", "names": ["Lenbrook", "William Breman Jewish Home", "A.G. Rhodes Home Wesley Woods", "Terraces at Peachtree Hills Place", "Parkside at Budd Terrace"]}
+{"id": "nursing_home-Boston-p0-r0", "names": ["Spaulding Nursing and Therapy Center \u2013 Brighton", "Hebrew Rehabilitation Center \u2013 Boston (Roslindale)", "Laurel Ridge Rehabilitation and Skilled Care Center", "The Boston Home"]}
+{"id": "nursing_home-Orlando-p0-r0", "names": ["Westminster Baldwin Park", "Solaris Healthcare Windermere", "Mayflower Healthcare Center"]}
+{"id": "nursing_home-Riverside-p0-r0", "names": ["Riverside Heights Healthcare Center", "Riverside Behavioral Healthcare Center", "The Grove Care and Wellness", "Valencia Gardens Health Care Center", "Mission Care Center"]}
+{"id": "nursing_home-Tampa-p0-r0", "names": ["Canterbury Towers, Inc. \u2014 South Tampa", "Excel Care Center and Rehab \u2014 University/USF area", "Whispering Oaks \u2014 East/central Tampa"]}
+{"id": "nursing_home-San Antonio-p0-r0", "names": ["Saint Francis Nursing Home", "The Heights on Huebner", "The Village at Incarnate Word", "Army Residence Community Health Care Center"]}
+{"id": "nursing_home-Minneapolis-p0-r0", "names": ["Mount Olivet Home", "Fairview University Transitional Services", "Redeemer Health & Rehab Center / Redeemer Residence"]}
+{"id": "nursing_home-San Francisco-p0-r0", "names": ["San Francisco Campus for Jewish Living \u2014 Jewish Home & Rehab Center", "The Sequoias San Francisco Convalescent Hospital", "Lawton Skilled Nursing & Rehabilitation Center", "San Francisco Towers", "California Pacific Medical Center\u2013Davies Campus Hospital SNF", "Zuckerberg San Francisco General Hospital & Trauma SNF"]}
+{"id": "nursing_home-Austin-p0-r0", "names": ["Longhorn Village", "Querencia at Barton Creek", "The Arbour Health Center at Westminster", "The Center at Parmer"]}
+{"id": "nursing_home-San Diego-p0-r0", "names": ["Vi at La Jolla Village Care Center", "Ridgeview Skilled Nursing Facility", "Kearny Mesa Convalescent and Nursing Home", "Jacob Healthcare Center", "The Springs at Pacific Regent", "University Care Center", "Villa Rancho Bernardo Care Center"]}
+{"id": "nursing_home-Las Vegas-p0-r0", "names": ["Las Ventanas Retirement Community SNF", "Advanced Health Care of Las Vegas", "Advanced Health Care of Paradise", "Skye Canyon Post Acute", "Trellis Paradise", "Advanced Health Care of Henderson"]}
+{"id": "hospital-Bakersfield-p0-r0", "names": ["Kern Medical", "Bakersfield Memorial Hospital", "Mercy Hospital Southwest", "Mercy Hospital Downtown", "Adventist Health Bakersfield", "Bakersfield Heart Hospital"]}
+{"id": "nursing_home-Nashville-p0-r0", "names": ["West Meade Place", "NHC Place at The Trace", "Woodcrest at Blakeford", "The Health Center at Richland Place", "NHC Place at Cool Springs"]}
+{"id": "nursing_home-Kansas City-p0-r0", "names": ["Jeanne Jugan Center", "Advanced Health Care of Overland Park", "Tallgrass Creek", "Village Shalom", "Brookdale Overland Park"]}
+{"id": "nursing_home-Denver-p0-r0", "names": ["The Suites at Clermont Park Care Center", "Sloan\u2019s Lake Rehabilitation Center", "Parkview Care Center", "Hallmark Nursing Center"]}
+{"id": "nursing_home-Portland-p0-r0", "names": ["Holladay Park Plaza", "Reedwood Post Acute", "Mirabella Portland", "Avalon Care Center \u2013 Portland", "Marquis Centennial Post Acute Rehab"]}
+{"id": "nursing_home-Chicago-p0-r0", "names": ["Selfhelp Home of Chicago", "Mercy Circle", "Terraces at The Clare", "St. Joseph Village of Chicago", "Community First Medical Center"]}
+{"id": "nursing_home-Columbus-p0-r0", "names": ["Ohio Living Westminster\u2013Thurber", "Wesley Glen Health Services", "Worthington Christian Village", "Highbanks Care Center", "Mohun Health Care Center", "Westerwood Rehabilitation"]}
+{"id": "nursing_home-St. Louis-p0-r0", "names": ["Mason Pointe Care Center \u2014 Chesterfield", "Bethesda Southgate \u2014 south St. Louis", "Lutheran Convalescent Home \u2014 Webster Groves", "Christian Extended Care & Rehabilitation \u2014 north St. Louis County", "Delmar Gardens South \u2014 south St. Louis", "Friendship Village Chesterfield \u2014 Chesterfield"]}
+{"id": "nursing_home-Charlotte-p0-r0", "names": ["Novant Health Presbyterian Medical Center \u2013 SNU", "The Sharon at SouthPark", "Briar Creek Health Center", "Mecklenburg Health & Rehabilitation", "Brookdale Carriage Club Providence"]}
+{"id": "nursing_home-Indianapolis-p0-r0", "names": ["Southpointe Healthcare Center", "St. Augustine Home for the Aged", "Hoosier Village", "Fairway Village", "Marquette"]}
+{"id": "nursing_home-Baltimore-p0-r0", "names": ["Keswick Multi-Care Center", "Levindale Hebrew Geriatric Center & Hospital", "FutureCare NorthPoint", "Roland Park Place Health Care Center", "Little Sisters of the Poor, St. Martin\u2019s Home", "FutureCare Charles Village"]}
+{"id": "nursing_home-Cleveland-p0-r0", "names": ["Algart Health Care", "St. Augustine Manor / St. Augustine Health Campus", "Singleton Health Care Center", "Larchwood Care"]}
+{"id": "nursing_home-Cincinnati-p0-r0", "names": ["Maple Knoll Village", "Bayley Place", "Twin Lakes", "Deupree Cottages / Episcopal Retirement Services", "Ohio Living Llanfair"]}
+{"id": "nursing_home-Richmond-p0-r0", "names": ["Westminster-Canterbury of Richmond", "Our Lady of Hope Health Center", "Shalom Gardens Health & Rehabilitation", "Sitter & Barfoot Veterans Care Center", "Lakewood Manor"]}
+{"id": "nursing_home-Virginia Beach-p0-r0", "names": ["Our Lady of Perpetual Help", "Westminster-Canterbury on Chesapeake Bay / Hoy Health Care Center", "Seaside Health Center at Atlantic Shores", "Jones & Cabacoy Veterans Care Center"]}
+{"id": "nursing_home-Raleigh-p0-r0", "names": ["The Rosewood Health Center", "Hillcrest Raleigh at Crabtree Valley", "BellaRose Nursing and Rehab", "UNC Rex Rehabilitation and Nursing Care Center of Apex"]}
+{"id": "nursing_home-Oklahoma City-p0-r0", "names": ["The Health Center at Concordia", "Epworth Villa Health Services", "St. Ann\u2019s Skilled Nursing and Therapy", "Capitol Hill Skilled Nursing and Therapy", "The Wilshire Skilled Nursing and Therapy"]}
+{"id": "nursing_home-Salt Lake City-p0-r0", "names": ["William E. Christofferson Salt Lake Veterans Home", "Little Cottonwood Rehabilitation and Nursing", "Highland Care Center", "South Davis Specialty Care", "Copper Ridge Health Care", "Aspen Ridge Transitional Rehab"]}
+{"id": "nursing_home-Jacksonville-p0-r0", "names": ["River Garden Hebrew Home for the Aged", "Fleet Landing \u2014 Skilled Nursing & Rehabilitation", "Cypress Village"]}
+{"id": "nursing_home-Pittsburgh-p0-r0", "names": ["Providence Point Healthcare Residence", "Vincentian Home", "Longwood at Oakmont"]}
+{"id": "nursing_home-Providence-p0-r0", "names": ["Steere House Nursing and Rehabilitation Center", "Bethany Home of Rhode Island", "Elmwood Nursing and Rehabilitation Center"]}
+{"id": "nursing_home-Fresno-p0-r0", "names": ["The Terraces at San Joaquin Gardens Village", "Community Subacute & Transitional Care Center", "North Point Healthcare & Wellness Centre", "Veterans Home of California \u2013 Fresno", "Oakwood Gardens Care Center"]}
+{"id": "nursing_home-Memphis-p0-r0", "names": ["Allen Morgan Health and Rehabilitation Center", "Kirby Pines Manor", "Signature HealthCARE of Primacy", "Signature HealthCARE of Memphis"]}
+{"id": "nursing_home-Louisville-p0-r0", "names": ["Nazareth Home", "The Episcopal Church Home", "Nazareth Home Clifton", "The Springs at Stony Brook", "Westport Place Health Campus", "Park Terrace Health Campus"]}
+{"id": "nursing_home-Grand Rapids-p0-r0", "names": ["Porter Hills Health Center", "Holland Home Breton Rehabilitation & Living Centre", "St. Ann\u2019s Home", "Michigan Veteran Homes at Grand Rapids", "Beacon Hill at Eastgate"]}
+{"id": "nursing_home-San Jose-p0-r0", "names": ["O\u2019Connor Hospital D/P SNF", "Lincoln Glen Skilled Nursing", "Empress Care Center, LLC"]}
+{"id": "nursing_home-Milwaukee-p0-r0", "names": ["Milwaukee Catholic Home", "Eastcastle Place \u2014 Bradford Terrace Health & Rehabilitation Center", "Jewish Home and Care Center", "Saint John\u2019s on the Lake", "Clement Manor Health Care Center"]}
+{"id": "nursing_home-Hartford-p0-r0", "names": ["West Hartford Health & Rehabilitation Center", "Jefferson House", "Parkville Care Center"]}
+{"id": "nursing_home-Buffalo-p0-r0", "names": ["St. Catherine Labour\u00e9 Health Care Center", "McAuley Residence", "Beechwood Homes", "Brothers of Mercy Nursing & Rehabilitation Center", "Autumn View Health Care Facility"]}
+{"id": "nursing_home-Albany-p0-r0", "names": ["Daughters of Sarah Nursing & Rehabilitation Center", "St. Peter\u2019s Nursing & Rehabilitation Center", "Teresian House Nursing Home"]}
+{"id": "nursing_home-Bakersfield-p0-r0", "names": ["Rosewood Health Facility", "San Joaquin Nursing Center and Rehabilitation Center"]}
+{"id": "nursing_home-Omaha-p0-r0", "names": ["Newport House", "Brookestone Village", "Rose Blumkin Jewish Home", "Ambassador Health of Omaha", "Good Samaritan Society \u2013 Millard", "The Lighthouse at Lakeside Village"]}
+{"id": "nursing_home-Rochester-p0-r0", "names": []}
+{"id": "nursing_home-Honolulu-p0-r0", "names": ["15 Craigside", "Maluhia", "Leahi Hospital", "Hi\u02bbolani Care Center at Kahala Nui", "Maunalani Nursing and Rehabilitation Center"]}
+{"id": "nursing_home-New Orleans-p0-r0", "names": ["John J. Hainkel Jr. Home & Rehabilitation Center", "St. Luke\u2019s Living Center", "Jo Ellen Smith Convalescent Center", "Ochsner Medical Center Skilled Nursing Facility", "East Jefferson General Hospital\u2013SNF"]}
+{"id": "nursing_home-Tulsa-p0-r0", "names": ["Covenant Living at Inverness", "Trinity Woods", "Zarrow Pointe / Kaiser Health Care Center", "Tulsa Nursing Center", "Saint Simeon\u2019s Episcopal Home"]}
+{"id": "nursing_home-Greenville-p0-r0", "names": []}
+{"id": "nursing_home-Tucson-p0-r0", "names": ["The Center at Tucson", "La Ca\u00f1ada Care Center", "Arizona State Veteran Home\u2013Tucson", "Splendido at Rancho Vistoso / Sonora Health Center"]}
+{"id": "nursing_home-Columbia-p0-r0", "names": []}
+{"id": "nursing_home-Sarasota-p0-r0", "names": ["Sunnyside Nursing Home", "Sarasota Memorial Nursing and Rehabilitation Center", "Pines of Sarasota", "Benderson Family Skilled Nursing and Rehabilitation Center", "Glenridge on Palmer Ranch"]}
+{"id": "nursing_home-Albuquerque-p0-r0", "names": ["Advanced Health Care of Albuquerque", "La Vida Llena", "Las Estancias by Pure Health", "South Valley Care Center LLC"]}
+{"id": "nursing_home-Bridgeport-p0-r0", "names": ["The Springs at 3030 Park", "Bridgeport Health Care Center", "Mozaic Senior Life"]}
+{"id": "nursing_home-Birmingham-p0-r0", "names": ["Greenbriar at the Altamont Skilled Nursing Facility", "Fair Haven", "Eastview Rehabilitation & Healthcare Center / Health Center of Eastview", "Arlington Rehabilitation & Healthcare Center"]}
+{"id": "nursing_home-Cape Coral-p0-r0", "names": ["Gulf Coast Village", "Rehab & Healthcare Center of Cape Coral"]}
+{"id": "nursing_home-Sacramento-p0-r0", "names": ["Bruceville Terrace \u2013 D/P SNF of Methodist Hospital", "University Post-Acute Rehab", "Sherwood Healthcare Center", "Sacramento Post-Acute"]}
+{"id": "nursing_home-Boise-p0-r0", "names": ["Life Care Center of Boise", "Sunterra Springs Riverview", "Life Care Center of Treasure Valley"]}
+{"id": "nursing_home-Knoxville-p0-r0", "names": ["Fort Sanders Transitional Care Unit (TCU)", "Holston Health & Rehabilitation Center", "Senator Ben Atchley Tennessee State Veterans\u2019 Home", "NHC Healthcare, Farragut"]}
+{"id": "nursing_home-Allentown-p0-r0", "names": ["Cedarbrook Senior Care & Rehabilitation", "EverTrue Luther Crest Nursing Facility", "Lehigh Valley Hospital Transitional Skilled Unit (TSU)", "Good Shepherd Home \u2013 Raker Center"]}
+{"id": "nursing_home-Worcester-p0-r0", "names": ["Holy Trinity Eastern Orthodox Nursing & Rehabilitation Center", "Jewish Healthcare Center", "Knollwood Nursing Center", "Lutheran Rehabilitation & Skilled Care Center", "Notre Dame Long Term Care Center"]}
+{"id": "nursing_home-Oxnard-p0-r0", "names": ["Glenwood Care Center", "Maywood Acres Healthcare", "Oxnard Manor Healthcare Center"]}
+{"id": "nursing_home-Charleston-p0-r0", "names": ["Bishop Gadsden Episcopal Health Care Center / Gadsden Glen", "Kempton of Charleston", "Franke Health Care Center / Franke at Seaside", "White Oak Manor \u2013 Charleston", "Presbyterian Communities of South Carolina \u2013 The Village at Summerville"]}
+{"id": "nursing_home-Greensboro-p0-r0", "names": ["Friends Homes at Guilford", "Maple Grove Health and Rehabilitation Center", "Camden Health and Rehabilitation", "Heartland Living & Rehab at the Moses H. Cone Memorial"]}
+{"id": "nursing_home-Baton Rouge-p0-r0", "names": ["Baton Rouge General Medical Center, SNF", "Old Jefferson Community Care Center"]}
+{"id": "nursing_home-El Paso-p0-r0", "names": ["Oasis Nursing & Rehabilitation Center", "Mountain Villa Nursing Center", "The Center at Zaragoza, LLC"]}
+{"id": "nursing_home-Dayton-p0-r0", "names": ["Bethany Village", "Stonespring of Vandalia", "Vienna Springs Health Campus", "Gem City Healthcare and Rehabilitation Center", "Siena Woods Care Center"]}
+{"id": "nursing_home-Stockton-p0-r0", "names": ["Crestwood Manor \u2013 104", "Meadowood, A Health and Rehabilitation Center", "Riverwood Health Care", "Fulton Gardens Post Acute"]}
+{"id": "nursing_home-Colorado Springs-p0-r0", "names": ["Advanced Health Care of Colorado Springs", "The Gardens", "Life Care Center of Colorado Springs", "Liberty Heights", "Bear Creek Senior Living", "The Center at Centennial"]}
+{"id": "nursing_home-Lakeland-p0-r0", "names": ["Westminster Lakeland / Porter-McGrath Health Center", "The Club at Lake Gibson", "The Manor at Carpenters / The Estates at Carpenters"]}
+{"id": "nursing_home-Des Moines-p0-r0", "names": ["Wesley on Grand", "Calvin Community", "Iowa Jewish Senior Life Center", "Scottish Rite Park"]}
+{"id": "nursing_home-Ogden-p0-r0", "names": ["Stonehenge of Ogden", "Mt. Ogden Health & Rehabilitation Center", "Harrison Pointe Healthcare & Rehabilitation", "Crestwood Rehabilitation & Nursing", "George E. Wahlen Ogden Veterans Home"]}
+{"id": "nursing_home-Winston-Salem-p0-r0", "names": ["Homestead Hills", "Silas Creek Rehabilitation Center", "Trinity Glen", "Salemtowne", "Brookridge Retirement Community"]}
+{"id": "nursing_home-Syracuse-p0-r0", "names": ["Upstate University Hospital at Community General Transitional Care Unit", "Syracuse Home at McHarrie Place (Syracuse Home Association)", "St. Camillus Residential Health Care Facility", "Nottingham Residential Health Care Facility"]}
+{"id": "nursing_home-Little Rock-p0-r0", "names": ["Presbyterian Village", "Briarwood Nursing & Rehabilitation Center", "The Springs of Chenal Health & Rehabilitation", "Nursing and Rehabilitation Center at Good Shepherd", "The Springs of Barrow"]}
+{"id": "nursing_home-Toledo-p0-r0", "names": ["Ohio Living Swan Creek", "The Lakes of Sylvania", "The Lakes of Monclova Health Campus", "Arbors at Sylvania"]}
+{"id": "nursing_home-Jackson-p0-r0", "names": []}
+{"id": "nursing_home-Harrisburg-p0-r0", "names": ["Homeland Center", "Bethany Village Retirement Center", "Messiah Lifeways at Messiah Village", "Courtyard Gardens Nursing and Rehab Center"]}
+{"id": "nursing_home-Poughkeepsie-p0-r0", "names": ["The Pines at Poughkeepsie Center for Nursing & Rehabilitation", "Lutheran Center at Poughkeepsie", "The Grand Rehabilitation and Nursing at River Valley"]}
+{"id": "nursing_home-Palm Bay-p0-r0", "names": ["Life Care Center of Palm Bay", "Anchor Care & Rehabilitation Center", "Life Care Center of Melbourne", "Atlantic Shores Nursing & Rehab Center"]}
+{"id": "nursing_home-Augusta-p0-r0", "names": []}
+{"id": "nursing_home-Fayetteville-p0-r0", "names": []}
+{"id": "nursing_home-Wichita-p0-r0", "names": ["Ascension Living Via Christi Village McLean", "Caritas Center, Inc.", "Larksfield Place", "Mount St.\u202fMary", "Regent Park Rehabilitation and Healthcare", "Wichita Presbyterian Manor"]}
+{"id": "nursing_home-Chattanooga-p0-r0", "names": ["The Health Center at Standifer Place", "Life Care Center of East Ridge", "NHC Healthcare, Chattanooga"]}
+{"id": "nursing_home-Madison-p0-r0", "names": ["Hebron Oaks \u2014 Madison (west side)", "Badger Prairie Health Care Center \u2014 Verona", "Skaalen Nursing & Rehabilitation Center \u2014 Stoughton", "Capitol Lakes Health Center \u2014 downtown Madison"]}
+{"id": "nursing_home-Akron-p0-r0", "names": ["Ohio Living Rockynol", "Pebble Creek Healthcare Center", "Green Village Skilled Nursing & Rehabilitation", "Hickory Ridge Nursing & Rehabilitation Center"]}
+{"id": "advisory_firm-Washington-p0-r0", "names": ["Arrivity Financial Planning", "Satori Financial", "Millennial Wealth", "The Capeloto & Hedrick Co.", "District Capital Management", "Kendall Capital", "OnPlane Financial Advisors", "Capital Squared Financial"]}
+{"id": "nursing_home-Durham-p0-r0", "names": ["Hillcrest Convalescent Center", "Croasdaile Village \u2013 The Pavilion", "The Forest at Duke"]}
+{"id": "advisory_firm-Los Angeles-p0-r0", "names": ["L&S Advisors", "ACap Advisors & Accountants", "Westlight Wealth", "Theresa Pablos, CFP\u00ae", "Good Balance Financial Planning", "Hawkins Capital Advisors"]}
+{"id": "advisory_firm-Chicago-p0-r0", "names": ["Mindful Money Financial Counsel", "Stonevale Wealth Advisors", "Furlong Investment Solutions", "Oak Family Advisors", "Financial Solutions Advisory Group", "Cresset"]}
+{"id": "advisory_firm-Philadelphia-p0-r0", "names": ["Wescott Financial Advisory Group", "Rational Capital Advisors", "Philadelphia Investment Partners (PIP Wealth)", "Armbruster Capital Management"]}
+{"id": "nursing_home-Spokane-p0-r0", "names": ["Regency at Northpointe", "Providence St. Joseph Care Center / South Hill Rehabilitation and Care Center", "Sunshine Health & Rehab", "North Central Care Center", "Spokane Veterans Home"]}
+{"id": "advisory_firm-Riverside-p0-r0", "names": ["Barnett Financial Planning", "Planable Wealth", "Aeveum Wealth Management"]}
+{"id": "nursing_home-New Haven-p0-r0", "names": ["Grimes Center", "Evergreen Woods Health Center", "Leeway, Inc."]}
+{"id": "advisory_firm-San Francisco-p0-r0", "names": ["San Francisco Wealth Planning", "SAS Financial Advisors, LLC", "Skylark Wealth", "McCarthy Asset Management", "Argonaut Financial Planning & Investment Management", "Rubric Advisors", "RSS Investment Counsel"]}
+{"id": "advisory_firm-Phoenix-p0-r0", "names": ["DEK Financial Solutions \u2014 Phoenix", "The Planning Associates, Inc. \u2014 Phoenix (Ahwatukee)", "Golden Acre Wealth Management \u2014 Scottsdale / greater Phoenix", "Montebello Avenue \u2014 Phoenix"]}
+{"id": "nursing_home-Daytona Beach-p0-r0", "names": ["Solaris Healthcare Daytona", "Beach Street Health and Rehabilitation Center", "Blue Palms Health and Rehabilitation Center of Daytona Beach", "Gardens Healthcare & Rehabilitation Center"]}
+{"id": "advisory_firm-Houston-p0-r0", "names": ["Mercer Street Financial Services", "New Heights Planning", "Goodman Financial", "Beacon Financial Advisors", "Financial Synergies Wealth Advisors", "Horizon Wealth Advisors"]}
+{"id": "advisory_firm-San Diego-p0-r0", "names": ["Bull Oak Financial Advisors / Bull Oak Capital", "Carter Financial, LLC", "D\u2019Arcy Capital", "Van Nostrand Wealth Management", "Cadena Financial Planning & Tax Services", "Sage Financial", "Puente Wealth"]}
+{"id": "advisory_firm-Tampa-p0-r0", "names": ["Lawrence Financial Planning / Oasis Wealth", "Moisand Fitzgerald Tamayo (MFT)", "John Boyer, Inc.", "Financial Guidance Group, Inc.", "FirsTrust / Your FinancialTeam", "HB Wealth", "Waverly Advisors"]}
+{"id": "advisory_firm-Miami-p0-r0", "names": ["Mendoza Private Wealth", "Genesis Wealth Management", "Focus Partners Wealth", "Scala Capital", "GenTrust"]}
+{"id": "advisory_firm-Portland-p0-r0", "names": ["Iambic Financial", "Clarity Capital Management", "Vision Capital Management", "Skyline Financial Northwest", "CLS Financial Advisors", "Cuthbert Financial Guidance", "Mengis Capital Management"]}
+{"id": "nursing_home-Provo-p0-r0", "names": ["Provo Rehabilitation and Nursing", "Aspen Ridge of Utah Valley", "Advanced Health Care of Salem", "Mervyn Sharp Bennion Central Utah Veterans Home", "Stonehenge of Orem"]}
+{"id": "advisory_firm-Atlanta-p0-r0", "names": ["HB Wealth", "SignatureFD", "True Square Financial", "Stanhouse Financial Planning & Management"]}
+{"id": "advisory_firm-Seattle-p0-r0", "names": ["Arrivity Financial Planning", "Satori Financial", "Millennial Wealth", "BBJS Financial Advisors", "CWC Advisors", "Mercer Advisors"]}
+{"id": "advisory_firm-Denver-p0-r0", "names": ["Centerpiece Wealth Advisors", "Paragon Capital Management", "Staib Financial Planning", "Trailpoint Financial Planning", "SEIA (Signature Estate & Investment Advisors)"]}
+{"id": "advisory_firm-Dallas-p0-r0", "names": ["Artham Advisors", "J.E. Simmons & Company", "Lee Financial", "Sammons Wealth Management", "Infinity Financial Services", "Divergent Path Capital"]}
+{"id": "advisory_firm-Sacramento-p0-r0", "names": ["Endeavor Financial Planning", "Manzanita Wealth Management", "Soesbe Financial", "Parkshore Wealth Management"]}
+{"id": "advisory_firm-San Antonio-p0-r0", "names": ["Janus Financial Planning", "Chris Reddick Financial Planning", "Financial Life Advisors", "Secure Financial Management"]}
+{"id": "advisory_firm-Baltimore-p0-r0", "names": ["Pathlight Financial Planning", "Snyder Asset Management", "Greenspring Advisors", "1919 Investment Counsel", "Waverly Advisors", "Baltimore-Washington Financial Advisors (BWFA)"]}
+{"id": "advisory_firm-Charlotte-p0-r0", "names": ["Clearview Wealth Management", "Roundtable Planning & Investments", "Greenway Wealth Advisors", "Dolan Capital Advisors", "NorthStar Capital Advisors", "Calamita Wealth Management"]}
+{"id": "advisory_firm-Indianapolis-p0-r0", "names": ["Bedel Financial Consulting", "Elser Financial Planning", "Fi3 Advisors", "Oxford Financial Group", "WealthGuides"]}
+{"id": "advisory_firm-Las Vegas-p0-r0", "names": ["Desert Capital Advisors", "Redrock Wealth Management", "SkyOak Wealth", "Capstone Capital Wealth Advisors", "The Investment Counsel Company of Nevada", "Allworth Financial"]}
+{"id": "advisory_firm-Minneapolis-p0-r0", "names": ["Allodium Investment Consultants", "MSM Financial", "JNBA Financial Advisors", "Pitzl Financial", "Luminous Money", "Great River Financial", "Side-By-Side Financial Planning"]}
+{"id": "advisory_firm-Detroit-p0-r0", "names": ["Bespoke Financial Planning", "Gunder Wealth Management", "StraitGate Financial", "Autumn Financial Advisors", "BRJ Wealth Management", "Investment Consulting Group (ICG)"]}
+{"id": "advisory_firm-Boston-p0-r0", "names": ["Brighton Jones", "Welch & Forbes", "SEIA (Signature Estate & Investment Advisors)", "CW Advisors", "Ballentine Partners"]}
+{"id": "advisory_firm-Virginia Beach-p0-r0", "names": ["Bay Capital Advisors, LLC", "Planning Within Reach, LLC", "PeaceLink Financial Planning", "Martello Retirement & Wealth"]}
+{"id": "advisory_firm-Orlando-p0-r0", "names": ["Moisand Fitzgerald Tamayo, LLC (MFT)", "Total Financial Planning, LLC \u2014 Alexis Hongamen, CFP\u00ae, CRPC\u00ae", "Florida Financial Planning, LLC \u2014 Keith Hensley, CFP\u00ae", "New Era Advisory"]}
+{"id": "advisory_firm-Providence-p0-r0", "names": ["SK Wealth Management, LLC", "Cornerstone Financial Management", "NDS Wealth Advisors (Newman Dignan & Sheerar)", "Harkins Wealth Management"]}
+{"id": "advisory_firm-Pittsburgh-p0-r0", "names": ["Legend Financial Advisors", "Braun-Bostich & Associates", "Armbruster Capital Management", "North River Wealth Advisors", "Incline Financial Planning"]}
+{"id": "advisory_firm-Austin-p0-r0", "names": ["ATX Portfolio Advisors", "Orchard Financial Group", "Seaborn Financial", "Century Management Financial Advisors", "Tartan Road Wealth Advisory", "Sequoia Wealth Management"]}
+{"id": "advisory_firm-Cincinnati-p0-r0", "names": ["Truepoint Wealth Counsel", "Johnson Investment Counsel", "Wealth Dimensions", "Coordinated Financial Planning", "Seven Hills Capital Advisors", "Radiant Wealth Advisory"]}
+{"id": "advisory_firm-San Jose-p0-r0", "names": ["Werba Rubin Papier Wealth Management (WRP)", "DWR Wealth Management", "Crescent Capital Planning", "Alta Financial Group", "Cerity Partners", "Legacy Wealth Advisors"]}
+{"id": "advisory_firm-Kansas City-p0-r0", "names": ["Atwood & Palmer, Inc.", "Windward Private Wealth Management", "Beacon Financial Advisors", "Sarver Vrooman Wealth Advisors", "Wealth|KC", "Oak Road Wealth Management"]}
+{"id": "advisory_firm-Nashville-p0-r0", "names": ["Melby Wealth Management", "Wave Wealth Planning", "Afton Advisors", "Rutterer Planning", "Nashville Financial Planning", "Plancorp Wealth Management", "Wilco Financial"]}
+{"id": "advisory_firm-Jacksonville-p0-r0", "names": ["Atlantic Edge Private Wealth Management", "Davis Capital Management", "HCP Wealth Planning", "Strivus Wealth Partners", "Waverly Advisors"]}
+{"id": "advisory_firm-St. Louis-p0-r0", "names": ["Plancorp Wealth Management", "Laminar Wealth", "Toberman Becker Wealth", "Kilcullin Financial Life Planning", "McCartney Wealth Management", "Fiduciary Advisors, Inc."]}
+{"id": "advisory_firm-Birmingham-p0-r0", "names": ["Kassouf Wealth Advisors", "BCR Wealth Strategies", "The Welch Group", "Clark Planning & Investment Advisory", "Zora Financial", "Savant Wealth Management", "Timberchase Financial"]}
+{"id": "advisory_firm-Columbus-p0-r0", "names": ["NorthAvenue Financial Advocates", "ClearMind Capital", "Trinity Financial Advisors", "rebel Financial", "Peerless Wealth", "The Wealth Advantage Group"]}
+{"id": "advisory_firm-Salt Lake City-p0-r0", "names": ["Albion Financial Group \u2014 Salt Lake City", "TrueNorth Wealth \u2014 Salt Lake City (Holladay area)", "Medicus Wealth Planning \u2014 Salt Lake City / Draper", "Slayton Lewis \u2014 downtown Salt Lake City", "Squire Wealth Advisors \u2014 Salt Lake City", "Net Worth Advisory Group \u2014 Sandy, serving the Salt Lake area"]}
+{"id": "advisory_firm-Cleveland-p0-r0", "names": ["Intera Financial Planners", "Cornerstone Wealth Management", "Cleveland Wealth", "Clearstead Advisors", "SEIA (Signature Estate & Investment Advisors)", "Beacon Financial Partners"]}
+{"id": "advisory_firm-Tulsa-p0-r0", "names": ["SageOak Financial, LLC", "HoganTaylor Wealth", "Step By Step Financial", "TAO Private Wealth", "Mendenhall Capital Management"]}
+{"id": "advisory_firm-Fresno-p0-r0", "names": ["Portfolio Advisors, Inc.", "Kerr Wealth Management", "Plancorp Wealth Management (formerly Regency Investment Advisors)", "Falcon Wealth Planning", "Pathways Advisory Group"]}
+{"id": "advisory_firm-Richmond-p0-r0", "names": ["Tone Capital", "Valeo Financial Advisors", "Covenant Wealth Advisors", "Summit Financial Partners", "Alexis Advisors", "Swift Creek Wealth Management"]}
+{"id": "advisory_firm-Greenville-p0-r0", "names": []}
+{"id": "advisory_firm-Rochester-p0-r0", "names": ["Forever Financial Advisors", "Rochester Financial Services", "Linden Financial Consultants", "Generation Capital Management", "Highland Wealth Advisory"]}
+{"id": "advisory_firm-Memphis-p0-r0", "names": ["Eaglestrong Financial", "Legacy Wealth Management", "Waddell & Associates", "TD Capital Management", "FSG Wealth Advisors", "Mercer Advisors, Memphis"]}
+{"id": "advisory_firm-Tucson-p0-r0", "names": ["Elion Financial, LLC", "Life Strategy Partners", "Gordian Advisors", "TCI Wealth Advisors"]}
+{"id": "advisory_firm-Raleigh-p0-r0", "names": ["Financial Symmetry", "Beacon Financial Strategies", "FIRST Financial Group", "Beacon Wealthcare", "RHA Wealth", "CAPTRUST"]}
+{"id": "advisory_firm-Omaha-p0-r0", "names": ["Cambridge Advisors, Inc.", "Hiley Hunt Wealth Management", "Sanders Retirement Planning", "Cornerstone Financial Group"]}
+{"id": "advisory_firm-Oklahoma City-p0-r0", "names": ["Retirement Investment Advisors, Inc. (RIA)", "F.I.G. Financial Advisory Services", "Savant Wealth Management \u2013 Oklahoma City", "Rulicent Investments", "Perissos Private Wealth Management", "Oklahoma Financial Center"]}
+{"id": "advisory_firm-Bakersfield-p0-r0", "names": ["Entruity Wealth", "Howard Financial & Wealth Management", "Bolthouse Investment Management Services", "Trovato Wealth Management", "SBC Financial Services"]}
+{"id": "advisory_firm-Buffalo-p0-r0", "names": ["Level Financial Advisors", "Ogorek Wealth Management", "Bentham Wealth Advisors", "Eudaimonia Wealth", "Free Time Financial", "Sherwood Financial Management"]}
+{"id": "advisory_firm-Albuquerque-p0-r0", "names": ["TruePath Financial Planning", "Ulrich Investment Consultants", "Savant Wealth Management \u2014 Albuquerque", "Oakmont Advisory", "Grinstead Wealth Management", "Meridian Wealth Advisors"]}
+{"id": "advisory_firm-Columbia-p0-r0", "names": []}
+{"id": "advisory_firm-Hartford-p0-r0", "names": ["SKY Investment Group", "WealthShape", "Breachway Investments", "Hartford Financial Management (HFM Wealth Management)", "McCary Anheuser Wealth Management"]}
+{"id": "advisory_firm-Albany-p0-r0", "names": ["JM Advisors, LLC", "Modera Wealth Management", "Cerity Partners", "Focus Partners Wealth", "Godfrey Financial Associates"]}
+{"id": "advisory_firm-Louisville-p0-r0", "names": ["Coats Financial Planning", "Bluegrass Financial Planning", "Lach Financial", "Centerline Wealth Advisors", "Savant Wealth Management \u2014 Louisville office", "Stegner Investment Associates"]}
+{"id": "advisory_firm-Worcester-p0-r0", "names": ["J. R. Prunier Capital Management, LLC", "Worcester Advisors", "Joffrey Smith Financial Group", "New Harbor Financial Group"]}
+{"id": "advisory_firm-Milwaukee-p0-r0", "names": ["Annex Wealth Management", "Hilltop Financial Advisors", "Financial Strategies, Inc.", "BKM Wealth Management", "Baird Private Wealth Management", "Johnson Financial Group Wealth Management"]}
+{"id": "advisory_firm-Sarasota-p0-r0", "names": ["JL Bainbridge", "Sage Wealth Consulting, LLC", "Forza Wealth Management", "Plancorp Wealth Management \u2014 Sarasota", "Fiduciary Consulting Group, Inc.", "Clarity Capital Advisors"]}
+{"id": "advisory_firm-El Paso-p0-r0", "names": ["Lauterbach Financial Advisors", "PecuSavvy Financial", "TruVize Financial Planning", "Virtus Family Office"]}
+{"id": "advisory_firm-Baton Rouge-p0-r0", "names": ["True Financial, LLC", "Asempa Wealth Advisors", "Lord Wellington Investments, LLC", "Dent Wealth Advisors", "Rainier Wealth Planning"]}
+{"id": "advisory_firm-Boise-p0-r0", "names": ["Table Rock Financial Planning", "JCO Advisors", "Inspire Wealth Partners", "Aspen Capital Management", "Boise River Financial Planning"]}
+{"id": "advisory_firm-Honolulu-p0-r0", "names": ["Financial Planning Hawaii / Fee-Only Planning Hawaii", "Andrews Advisory Associates, LLC", "Masuda Lehrman Wealth", "SEA Financial Hawaii", "Robert Priske, LLC"]}
+{"id": "advisory_firm-Grand Rapids-p0-r0", "names": ["Midwest Capital Advisors", "Elevate Financial Planning / John Bush, CFP\u00ae, EA, MBA", "Voisard Asset Management Group", "Zhang Financial", "Villaire Financial / Chris Villaire, CFP\u00ae", "ClearVista Advisors"]}
+{"id": "advisory_firm-Stockton-p0-r0", "names": ["DKM Wealth Management, Inc.", "The Salvetti Group", "Attentive Investments, LLC", "Spark Financials"]}
+{"id": "advisory_firm-Bridgeport-p0-r0", "names": ["myFinancialPro, LLC \u2014 Shelton", "Moneco Advisors \u2014 Fairfield", "Vision Wealth Advisory \u2014 Bridgeport", "J.P. Morgan Wealth Management \u2014 Bridgeport West Side"]}
+{"id": "advisory_firm-Oxnard-p0-r0", "names": ["Skeels & Fox Wealth Management", "Acosta Wealth Management / Abiel Acosta", "Safeguard Investment Advisory Group"]}
+{"id": "advisory_firm-Greensboro-p0-r0", "names": ["Smith Partners Wealth Management", "By Design Financial Planning", "Tarheel Advisors", "Legs Financial", "Strategic Advisory Partners"]}
+{"id": "advisory_firm-Charleston-p0-r0", "names": ["Charleston Financial Advisors, LLC", "Hampton Park Financial Planning", "Runey & Associates Wealth Management", "Bowline Wealth", "LCV Advisors", "ACT Advisors"]}
+{"id": "advisory_firm-Knoxville-p0-r0", "names": ["Patriot Investment Management Group", "The Nalls Sherbakoff Group", "Savant Wealth Management", "Creekside Capital", "Insight Strategic Wealth", "TCV Trust & Wealth Management", "Martin & Company Investment Counsel"]}
+{"id": "advisory_firm-Des Moines-p0-r0", "names": ["West Financial Advisors", "Syverson Strege", "Teacher Wealth", "Redspire Wealth Management", "Hart Wealth Management"]}
+{"id": "advisory_firm-Dayton-p0-r0", "names": ["Derenzo Advisors LLC", "Anderson Financial Strategies", "Ridgeline Wealth Planning", "Stage Ready Financial Planning", "Gudorf Financial Group"]}
+{"id": "advisory_firm-Allentown-p0-r0", "names": ["Pavilion Financial Planning", "Wealthcare of the Lehigh Valley", "Rowan Financial, LLC", "Erickson Financial Group", "Northeast Financial Group"]}
+{"id": "advisory_firm-Wichita-p0-r0", "names": ["Wichita Wealth Management, LLC", "Longview Advisors, LLC", "StewardRight"]}
+{"id": "advisory_firm-Little Rock-p0-r0", "names": ["Corkern & Company", "Fiduciary Wealth Management (FWM)", "ClientFirst Wealth, Legacy & Estate Planning", "The Arkansas Financial Group"]}
+{"id": "advisory_firm-New Orleans-p0-r0", "names": ["Bienvenue Wealth", "deMAURIAC", "Equilibrium Financial Planning", "Brunet Wealth Management", "CAPTRUST, New Orleans", "Stokes Family Office"]}
+{"id": "advisory_firm-Lakeland-p0-r0", "names": ["CPS Investment Advisors", "CORE Wealth Advisors, Inc.", "Florida Fiduciary Wealth Management"]}
+{"id": "advisory_firm-Colorado Springs-p0-r0", "names": ["Bonfire Financial", "More Than Your Money, Inc.", "Adelmann Financial, Inc.", "Matthews Advisors, LLC", "Carriere Financial Planning", "Peak Investment Advisors"]}
+{"id": "advisory_firm-Poughkeepsie-p0-r0", "names": ["D\u2019Arcangelo Financial Advisors, LLC", "Marshall+Sterling Wealth Advisors", "The Pine Group at Morgan Stanley", "Dutchess Harbour Wealth Management", "Taconic Advisors"]}
+{"id": "advisory_firm-Winston-Salem-p0-r0", "names": ["Salem Investment Counselors", "Accruent Wealth Advisors", "Scholar Financial Advising", "Horizon Financial", "Winston Wealth Management"]}
+{"id": "advisory_firm-Cape Coral-p0-r0", "names": ["MarketStrats", "Retirement Wealth Advisors", "Creative Planning", "James M. Wesolowski, CPA, P.A. / J. Wesco Financial"]}
+{"id": "advisory_firm-Ogden-p0-r0", "names": ["Ascend Investment Partners", "Bybee Wealth Management", "Stratos Wealth Partners"]}
+{"id": "advisory_firm-Syracuse-p0-r0", "names": ["Rockbridge Investment Management", "Rialto Wealth Management", "BPC Advisors", "Blue Water Capital Management", "S.E.E.D. Planning Group"]}
+{"id": "advisory_firm-Fayetteville-p0-r0", "names": []}
+{"id": "advisory_firm-Daytona Beach-p0-r0", "names": ["FirsTrust, LLC", "AVL Advisory, LLC", "Silva Fiduciary Advisors", "Savannah Court Financial Advisors"]}
+{"id": "advisory_firm-Provo-p0-r0", "names": ["Retirement Advice, LLC", "Blue Barn Wealth", "Q3 Advisors", "Focal Point Financial Planning"]}
+{"id": "advisory_firm-Akron-p0-r0", "names": ["Kinkelaar & Associates Financial Planning", "Forward Thinking Wealth Management", "Western Reserve Capital Management", "Summit Investments & Financial Planning", "JGR Financial Solutions"]}
+{"id": "advisory_firm-Augusta-p0-r0", "names": ["Richard Young Advisors", "AP Wealth Management", "The Monitor Group, Inc.", "HB Wealth"]}
+{"id": "advisory_firm-Durham-p0-r0", "names": ["Iseler Financial, LLC", "Onyx Wealth Management", "Fryar Financial", "Sounding Line Wealth Management", "Kuhn Advisors, Inc."]}
+{"id": "advisory_firm-Toledo-p0-r0", "names": ["Ruiz Financial Group", "Carnegie Investment Counsel", "SJS Investment Services", "Croak Capital"]}
+{"id": "advisory_firm-Chattanooga-p0-r0", "names": ["Integra Wealth, LLC", "Fieldcrest Financial", "Campbell Asset Management", "Imagine Financial Security", "Oasis Wealth Planning Advisors"]}
+{"id": "advisory_firm-Palm Bay-p0-r0", "names": ["Eppes Wealth Management", "Kaul Financial Solutions", "Wealth Care LLC", "Flavin Financial Services / Flavin, Nooney & Person", "TruePath Financial Design"]}
+{"id": "advisory_firm-Madison-p0-r0", "names": ["Kardinal Financial", "Perk Planning", "Calculated Wealth", "Walkner Condon Financial Advisors", "Yahara Wealth Management", "Atlatl Advisers", "Mendota Financial Group"]}
+{"id": "advisory_firm-Spokane-p0-r0", "names": ["Spencer Financial Planning, LLC", "Quantum Financial Planning", "Little Mountain Financial Services", "Selkirk Wealth Advisors", "Clear Insight Wealth Management"]}
+{"id": "advisory_firm-Harrisburg-p0-r0", "names": ["Conrad Siegel Investment Advisors", "WealthU Advisors", "Enhancing Capital", "Lighthouse Wealth Management", "Mighty Oak Strong America Investment Company (MOSAIC)"]}
+{"id": "advisory_firm-Jackson-p0-r0", "names": []}
+{"id": "advisory_firm-New Haven-p0-r0", "names": ["White Allium Wealth Advisors", "Kreitler Financial, LLC", "Lido Advisors", "Noble Wealth Advisors of Janney Montgomery Scott", "Morgan Stanley\u2019s Harbor Pilot Group"]}

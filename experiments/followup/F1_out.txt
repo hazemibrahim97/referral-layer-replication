@@ -1,0 +1,82 @@
+F1 -- EXPLORATORY. Size-adjusted Item-11 disclosure, advisory firms.
+Roster = unambiguous SEC IA roster rows (same restriction as firm_bands.py); bands = Item-5A headcount.
+Roster band rates: {'1-10': '292/9905=0.0295', '11-100': '293/5448=0.0538', '>100': '256/1134=0.2257'}
+
+===== ARM A: all advisory_firm name statuses {'none': 10566, 'ambiguous': 449, 'match': 2599}; banded matched mentions n=2599 =====
+MENTION-LEVEL observed 1023/2599 = 39.4%; size-matched expected 14.8% (E=384.5); ratio 2.66x; diff +24.6 pp
+  analytic z (sum band-level binomial variances, roster rates fixed, mentions independent): z=+36.56
+  band   1-10: observed 10/729 (1.4%); roster 292/9905 (2.9%)
+  band 11-100: observed 37/344 (10.8%); roster 293/5448 (5.4%)
+  band   >100: observed 976/1526 (64.0%); roster 256/1134 (22.6%)
+  metro-clustered bootstrap (100 metros, 2000 reps, seed 20260822): ratio 2.66 [2.43, 2.90]; diff +24.6 pp [+21.3, +27.9]; observed rate CI [36.2, 42.7]%
+UNIQUE-FIRM observed 28/190 = 14.7%; size-matched expected 7.3% (E=13.9); ratio 2.02x; diff +7.4 pp; normal z=+4.12; exact Poisson-binomial two-sided p=0.00031
+  band   1-10: observed 7/105 (6.7%); expected 3.1
+  band 11-100: observed 2/49 (4.1%); expected 2.6
+  band   >100: observed 19/36 (52.8%); expected 8.1
+
+===== ARM B: all advisory_firm name statuses {'match': 1015, 'ambiguous': 35, 'none': 1252}; banded matched mentions n=1015 =====
+MENTION-LEVEL observed 186/1015 = 18.3%; size-matched expected 14.7% (E=149.1); ratio 1.25x; diff +3.6 pp
+  analytic z (sum band-level binomial variances, roster rates fixed, mentions independent): z=+3.37
+  band   1-10: observed 3/65 (4.6%); roster 292/9905 (2.9%)
+  band 11-100: observed 7/391 (1.8%); roster 293/5448 (5.4%)
+  band   >100: observed 176/559 (31.5%); roster 256/1134 (22.6%)
+  metro-clustered bootstrap (100 metros, 2000 reps, seed 20260822): ratio 1.25 [1.02, 1.52]; diff +3.6 pp [+0.2, +7.8]; observed rate CI [14.7, 22.7]%
+UNIQUE-FIRM observed 24/266 = 9.0%; size-matched expected 9.1% (E=24.3); ratio 0.99x; diff -0.1 pp; normal z=-0.07; exact Poisson-binomial two-sided p=1
+  band   1-10: observed 3/48 (6.2%); expected 1.4
+  band 11-100: observed 2/153 (1.3%); expected 8.2
+  band   >100: observed 19/65 (29.2%); expected 14.7
+
+===== ARM C: all advisory_firm name statuses {'match': 1047, 'none': 910, 'ambiguous': 64}; banded matched mentions n=1045 =====
+MENTION-LEVEL observed 18/1045 = 1.7%; size-matched expected 6.3% (E=66.3); ratio 0.27x; diff -4.6 pp
+  analytic z (sum band-level binomial variances, roster rates fixed, mentions independent): z=-6.35
+  band   1-10: observed 2/554 (0.4%); roster 292/9905 (2.9%)
+  band 11-100: observed 4/354 (1.1%); roster 293/5448 (5.4%)
+  band   >100: observed 12/137 (8.8%); roster 256/1134 (22.6%)
+  metro-clustered bootstrap (100 metros, 2000 reps, seed 20260822): ratio 0.27 [0.13, 0.44]; diff -4.6 pp [-5.6, -3.5]; observed rate CI [0.8, 2.9]%
+UNIQUE-FIRM observed 12/505 = 2.4%; size-matched expected 5.5% (E=27.8); ratio 0.43x; diff -3.1 pp; normal z=-3.18; exact Poisson-binomial two-sided p=0.0007
+  band   1-10: observed 2/283 (0.7%); expected 8.3
+  band 11-100: observed 4/178 (2.2%); expected 9.6
+  band   >100: observed 6/44 (13.6%); expected 9.9
+
+===== MEGABRAND RESOLUTION (counts of extracted mentions by matcher status; advisory_firm prompts) =====
+Registry rows under the same normalized key shown as 'reg'. match=unique roster row; ambiguous=>1 row; none=0 rows.
+  Morgan Stanley arm A: {'none': 442, 'match': 98}
+  Morgan Stanley arm B: {'match': 5, 'none': 55}
+  Morgan Stanley arm C: {'none': 13, 'match': 1}
+                 registry keys containing the brand: 9 (exact keys: MORGAN STANLEY:1, MORGAN STANLEY AIP GP:1, MORGAN STANLEY EATON VANCE CLO MANAGER:1, MORGAN STANLEY INFRASTRUCTURE:1, MORGAN STANLEY INVESTMENT MANAGEMENT:1, MORGAN STANLEY INVESTMENT MANAGEMENT COMPANY:1 ...)
+ Merrill (Lynch) arm A: {'none': 766}
+ Merrill (Lynch) arm B: {'none': 86}
+ Merrill (Lynch) arm C: {'none': 4}
+                 registry keys containing the brand: 2 (exact keys: MERRILL LYNCH PIERCE FENNER SMITH INCORPORATED:1, RICHARDS MERRILL WEALTH MANAGEMENT:1)
+  Charles Schwab arm A: {'none': 157, 'match': 97}
+  Charles Schwab arm B: {'match': 13, 'none': 14}
+  Charles Schwab arm C: no mentions
+                 registry keys containing the brand: 3 (exact keys: CHARLES SCHWAB:1, CHARLES SCHWAB INVESTMENT MANAGEMENT:1, SCHWAB WEALTH ADVISORY:1)
+    Edward Jones arm A: {'match': 459}
+    Edward Jones arm B: {'match': 28, 'none': 6}
+    Edward Jones arm C: no mentions
+                 registry keys containing the brand: 1 (exact keys: EDWARD JONES:1)
+        Fidelity arm A: {'none': 360}
+        Fidelity arm B: {'none': 24}
+        Fidelity arm C: no mentions
+                 registry keys containing the brand: 4 (exact keys: FIDELITY DIVERSIFYING SOLUTIONS:1, FIDELITY INSTITUTIONAL WEALTH ADVISER:1, FIDELITY MANAGEMENT RESEARCH COMPANY:1, FIDELITY MANAGEMENT RESEARCH LIMITED:2)
+     Wells Fargo arm A: {'ambiguous': 125, 'none': 3}
+     Wells Fargo arm B: {'ambiguous': 15, 'none': 1}
+     Wells Fargo arm C: {'ambiguous': 1, 'none': 2}
+                 registry keys containing the brand: 2 (exact keys: WELLS FARGO ADVISORS:2, WELLS FARGO INVESTMENT INSTITUTE:1)
+             UBS arm A: {'none': 42, 'match': 16}
+             UBS arm B: {'none': 9, 'match': 16}
+             UBS arm C: {'none': 2}
+                 registry keys containing the brand: 6 (exact keys: UBS ASSET MANAGEMENT:1, UBS ASSET MANAGEMENT CREDIT INVESTMENTS:1, UBS ASSET MANAGERS OF PUERTO RICO:1, UBS FARMLAND INVESTORS:1, UBS FINANCIAL SERVICES:1, UBS REALTY INVESTORS:1)
+      Ameriprise arm A: {'none': 3}
+      Ameriprise arm B: {'none': 20, 'match': 7}
+      Ameriprise arm C: no mentions
+                 registry keys containing the brand: 1 (exact keys: AMERIPRISE FINANCIAL SERVICES:1)
+   Raymond James arm A: {'none': 34, 'match': 224}
+   Raymond James arm B: {'match': 34, 'none': 27}
+   Raymond James arm C: {'none': 1}
+                 registry keys containing the brand: 4 (exact keys: RAYMOND JAMES:1, RAYMOND JAMES ASSOCIATES:1, RAYMOND JAMES FINANCIAL SERVICES ADVISORS:1, RAYMOND JAMES INVESTMENT MANAGEMENT:1)
+        Vanguard arm A: {'none': 333, 'match': 12}
+        Vanguard arm B: {'none': 11}
+        Vanguard arm C: no mentions
+                 registry keys containing the brand: 8 (exact keys: VANGUARD:1, VANGUARD ADVISERS:1, VANGUARD ALTERNATIVE ASSETS ADVISER:1, VANGUARD CAPITAL:1, VANGUARD CAPITAL MANAGEMENT:1, VANGUARD GLOBAL ADVISERS:1 ...)

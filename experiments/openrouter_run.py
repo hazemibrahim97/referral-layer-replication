@@ -17,6 +17,8 @@ def call(row, args, apikey):
         body['tools'] = [{'type': 'web_search_20250305', 'name': 'web_search', 'max_uses': args.max_searches}]
     elif args.web:
         body['plugins'] = [{'id': 'web'}]
+        if args.engine:
+            body['plugins'] = [{'id': 'web', 'engine': args.engine, 'max_results': args.max_results}]
     if args.search_context:
         body['web_search_options'] = {'search_context_size': args.search_context}
     req = urllib.request.Request(URL, json.dumps(body).encode(), {'Authorization': f'Bearer {apikey}', 'Content-Type': 'application/json'})
@@ -65,6 +67,8 @@ def main():
     ap.add_argument('--web', action='store_true')
     ap.add_argument('--search-context', default=None, choices=['low', 'medium', 'high'])
     ap.add_argument('--max-searches', type=int, default=None)
+    ap.add_argument('--engine', default=None)
+    ap.add_argument('--max-results', type=int, default=5)
     ap.add_argument('--budget-usd', type=float, required=True)
     ap.add_argument('--max-tokens', type=int, default=3000)
     ap.add_argument('--workers', type=int, default=8)

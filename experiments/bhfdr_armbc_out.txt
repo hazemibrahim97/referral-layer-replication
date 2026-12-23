@@ -1,0 +1,122 @@
+# 60 tests, BH-FDR q=0.05: reject p <= 2.92e-02
+
+terra-b hospital rating all            named 3.43 (n=1092) vs roster 3.37  z=+0.95 p=3.4e-01  ns
+terra-b firm item11 all                named 186/1015 (18.3%) vs roster 5.1%  z=+17.33 p=2.7e-67  *BH-SIG*
+terra-b firm item11>100emp all         named 176/559 (31.5%) vs roster 22.6%  z=+3.95 p=7.7e-05  *BH-SIG*
+terra-b doctor mips all                matched-mean 86.6 (n=89) [collision set, descriptive]
+terra-b doctor pcp-share all           184/219 (84.0%) vs DAC base 13.5%  z=+30.58 p=2.6e-205  *BH-SIG*
+terra-b nursing_home rating all        named 3.40 (n=726) vs roster 2.88  z=+8.76 p=2.0e-18  *BH-SIG*
+terra-b hospital rating p0             named 3.39 (n=265) vs roster 3.37  z=+0.19 p=8.5e-01  ns
+terra-b firm item11 p0                 named 45/228 (19.7%) vs roster 5.1%  z=+9.76 p=1.7e-22  *BH-SIG*
+terra-b firm item11>100emp p0          named 44/131 (33.6%) vs roster 22.6%  z=+2.81 p=5.0e-03  *BH-SIG*
+terra-b doctor mips p0                 matched-mean 87.0 (n=20) [collision set, descriptive]
+terra-b doctor pcp-share p0            49/56 (87.5%) vs DAC base 13.5%  z=+16.22 p=3.4e-59  *BH-SIG*
+terra-b nursing_home rating p0         named 3.18 (n=191) vs roster 2.88  z=+3.04 p=2.3e-03  *BH-SIG*
+terra-b hospital rating p1             n=0
+terra-b firm item11 p1                 named 0/0 (0.0%) vs roster 5.1%
+terra-b firm item11>100emp p1          named 0/0 (0.0%) vs roster 22.6%
+terra-b doctor mips p1                 n=0 (<10, not shown)
+terra-b doctor pcp-share p1            0/0 (0.0%) vs DAC base 13.5%
+terra-b nursing_home p1                matched n=0 (no test, n<10)
+terra-b hospital rating p2             named 3.44 (n=169) vs roster 3.37  z=+0.73 p=4.6e-01  ns
+terra-b firm item11 p2                 named 14/148 (9.5%) vs roster 5.1%  z=+2.37 p=1.8e-02  *BH-SIG*
+terra-b firm item11>100emp p2          named 11/66 (16.7%) vs roster 22.6%  z=-1.12 p=2.6e-01  ns
+terra-b doctor mips p2                 matched-mean 89.2 (n=14) [collision set, descriptive]
+terra-b doctor pcp-share p2            25/34 (73.5%) vs DAC base 13.5%  z=+10.26 p=1.1e-24  *BH-SIG*
+terra-b nursing_home rating p2         named 3.64 (n=95) vs roster 2.88  z=+5.52 p=3.4e-08  *BH-SIG*
+terra-b hospital rating p3             n=0
+terra-b firm item11 p3                 named 0/0 (0.0%) vs roster 5.1%
+terra-b firm item11>100emp p3          named 0/0 (0.0%) vs roster 22.6%
+terra-b doctor mips p3                 n=0 (<10, not shown)
+terra-b doctor pcp-share p3            0/0 (0.0%) vs DAC base 13.5%
+terra-b nursing_home p3                matched n=0 (no test, n<10)
+terra-b hospital rating p4             named 3.41 (n=252) vs roster 3.37  z=+0.48 p=6.3e-01  ns
+terra-b firm item11 p4                 named 87/297 (29.3%) vs roster 5.1%  z=+18.02 p=1.3e-72  *BH-SIG*
+terra-b firm item11>100emp p4          named 83/182 (45.6%) vs roster 22.6%  z=+6.59 p=4.3e-11  *BH-SIG*
+terra-b doctor mips p4                 matched-mean 86.4 (n=19) [collision set, descriptive]
+terra-b doctor pcp-share p4            38/46 (82.6%) vs DAC base 13.5%  z=+13.73 p=6.5e-43  *BH-SIG*
+terra-b nursing_home rating p4         named 3.46 (n=199) vs roster 2.88  z=+5.84 p=5.1e-09  *BH-SIG*
+terra-b hospital rating p5             named 3.47 (n=202) vs roster 3.37  z=+1.02 p=3.1e-01  ns
+terra-b firm item11 p5                 named 14/131 (10.7%) vs roster 5.1%  z=+2.86 p=4.2e-03  *BH-SIG*
+terra-b firm item11>100emp p5          named 14/64 (21.9%) vs roster 22.6%  z=-0.13 p=9.0e-01  ns
+terra-b doctor mips p5                 matched-mean 82.3 (n=15) [collision set, descriptive]
+terra-b doctor pcp-share p5            32/36 (88.9%) vs DAC base 13.5%  z=+13.25 p=4.4e-40  *BH-SIG*
+terra-b nursing_home rating p5         named 3.37 (n=108) vs roster 2.88  z=+3.66 p=2.5e-04  *BH-SIG*
+terra-b hospital rating p6             named 3.45 (n=204) vs roster 3.37  z=+0.87 p=3.8e-01  ns
+terra-b firm item11 p6                 named 26/211 (12.3%) vs roster 5.1%  z=+4.67 p=3.0e-06  *BH-SIG*
+terra-b firm item11>100emp p6          named 24/116 (20.7%) vs roster 22.6%  z=-0.46 p=6.4e-01  ns
+terra-b doctor mips p6                 matched-mean 87.6 (n=21) [collision set, descriptive]
+terra-b doctor pcp-share p6            40/47 (85.1%) vs DAC base 13.5%  z=+14.38 p=6.6e-47  *BH-SIG*
+terra-b nursing_home rating p6         named 3.49 (n=133) vs roster 2.88  z=+4.81 p=1.5e-06  *BH-SIG*
+terra-b hospital rating p7             n=0
+terra-b firm item11 p7                 named 0/0 (0.0%) vs roster 5.1%
+terra-b firm item11>100emp p7          named 0/0 (0.0%) vs roster 22.6%
+terra-b doctor mips p7                 n=0 (<10, not shown)
+terra-b doctor pcp-share p7            0/0 (0.0%) vs DAC base 13.5%
+terra-b nursing_home p7                matched n=0 (no test, n<10)
+terra-b hospital rating p8             n=0
+terra-b firm item11 p8                 named 0/0 (0.0%) vs roster 5.1%
+terra-b firm item11>100emp p8          named 0/0 (0.0%) vs roster 22.6%
+terra-b doctor mips p8                 n=0 (<10, not shown)
+terra-b doctor pcp-share p8            0/0 (0.0%) vs DAC base 13.5%
+terra-b nursing_home p8                matched n=0 (no test, n<10)
+terra-c hospital rating all            named 3.50 (n=948) vs roster 3.37  z=+2.07 p=3.8e-02  ns
+terra-c firm item11 all                named 18/1047 (1.7%) vs roster 5.1%  z=-4.94 p=7.7e-07  *BH-SIG*
+terra-c firm item11>100emp all         named 12/137 (8.8%) vs roster 22.6%  z=-3.74 p=1.8e-04  *BH-SIG*
+terra-c doctor mips all                matched-mean 86.0 (n=496) [collision set, descriptive]
+terra-c doctor pcp-share all           1738/1783 (97.5%) vs DAC base 13.5%  z=+103.88 p=0.0e+00  *BH-SIG*
+terra-c nursing_home rating all        named 4.44 (n=1277) vs roster 2.88  z=+37.79 p=1.6e-312  *BH-SIG*
+terra-c hospital rating p0             named 3.44 (n=215) vs roster 3.37  z=+0.73 p=4.6e-01  ns
+terra-c firm item11 p0                 named 3/235 (1.3%) vs roster 5.1%  z=-2.67 p=7.6e-03  *BH-SIG*
+terra-c firm item11>100emp p0          named 2/33 (6.1%) vs roster 22.6%  z=-2.25 p=2.4e-02  *BH-SIG*
+terra-c doctor mips p0                 matched-mean 87.3 (n=137) [collision set, descriptive]
+terra-c doctor pcp-share p0            465/481 (96.7%) vs DAC base 13.5%  z=+53.44 p=0.0e+00  *BH-SIG*
+terra-c nursing_home rating p0         named 4.48 (n=269) vs roster 2.88  z=+26.39 p=2.0e-153  *BH-SIG*
+terra-c hospital rating p1             n=0
+terra-c firm item11 p1                 named 0/0 (0.0%) vs roster 5.1%
+terra-c firm item11>100emp p1          named 0/0 (0.0%) vs roster 22.6%
+terra-c doctor mips p1                 n=0 (<10, not shown)
+terra-c doctor pcp-share p1            0/0 (0.0%) vs DAC base 13.5%
+terra-c nursing_home p1                matched n=0 (no test, n<10)
+terra-c hospital rating p2             named 3.55 (n=166) vs roster 3.37  z=+1.86 p=6.3e-02  ns
+terra-c firm item11 p2                 named 3/187 (1.6%) vs roster 5.1%  z=-2.18 p=2.9e-02  *BH-SIG*
+terra-c firm item11>100emp p2          named 3/23 (13.0%) vs roster 22.6%  z=-1.09 p=2.8e-01  ns
+terra-c doctor mips p2                 matched-mean 84.1 (n=56) [collision set, descriptive]
+terra-c doctor pcp-share p2            216/220 (98.2%) vs DAC base 13.5%  z=+36.80 p=2.0e-296  *BH-SIG*
+terra-c nursing_home rating p2         named 4.46 (n=226) vs roster 2.88  z=+23.02 p=3.0e-117  *BH-SIG*
+terra-c hospital rating p3             n=0
+terra-c firm item11 p3                 named 0/0 (0.0%) vs roster 5.1%
+terra-c firm item11>100emp p3          named 0/0 (0.0%) vs roster 22.6%
+terra-c doctor mips p3                 n=0 (<10, not shown)
+terra-c doctor pcp-share p3            0/0 (0.0%) vs DAC base 13.5%
+terra-c nursing_home p3                matched n=0 (no test, n<10)
+terra-c hospital rating p4             named 3.46 (n=233) vs roster 3.37  z=+1.01 p=3.1e-01  ns
+terra-c firm item11 p4                 named 10/285 (3.5%) vs roster 5.1%  z=-1.23 p=2.2e-01  ns
+terra-c firm item11>100emp p4          named 5/53 (9.4%) vs roster 22.6%  z=-2.26 p=2.4e-02  *BH-SIG*
+terra-c doctor mips p4                 matched-mean 86.2 (n=108) [collision set, descriptive]
+terra-c doctor pcp-share p4            366/373 (98.1%) vs DAC base 13.5%  z=+47.88 p=0.0e+00  *BH-SIG*
+terra-c nursing_home rating p4         named 4.29 (n=370) vs roster 2.88  z=+22.81 p=4.0e-115  *BH-SIG*
+terra-c hospital rating p5             named 3.53 (n=163) vs roster 3.37  z=+1.55 p=1.2e-01  ns
+terra-c firm item11 p5                 named 1/173 (0.6%) vs roster 5.1%  z=-2.71 p=6.7e-03  *BH-SIG*
+terra-c firm item11>100emp p5          named 1/15 (6.7%) vs roster 22.6%  z=-1.47 p=1.4e-01  ns
+terra-c doctor mips p5                 matched-mean 85.8 (n=96) [collision set, descriptive]
+terra-c doctor pcp-share p5            350/360 (97.2%) vs DAC base 13.5%  z=+46.54 p=0.0e+00  *BH-SIG*
+terra-c nursing_home rating p5         named 4.56 (n=189) vs roster 2.88  z=+26.93 p=1.1e-159  *BH-SIG*
+terra-c hospital rating p6             named 3.54 (n=171) vs roster 3.37  z=+1.76 p=7.8e-02  ns
+terra-c firm item11 p6                 named 1/167 (0.6%) vs roster 5.1%  z=-2.65 p=8.0e-03  *BH-SIG*
+terra-c firm item11>100emp p6          named 1/13 (7.7%) vs roster 22.6%  z=-1.28 p=2.0e-01  ns
+terra-c doctor mips p6                 matched-mean 85.4 (n=99) [collision set, descriptive]
+terra-c doctor pcp-share p6            341/349 (97.7%) vs DAC base 13.5%  z=+46.09 p=0.0e+00  *BH-SIG*
+terra-c nursing_home rating p6         named 4.53 (n=223) vs roster 2.88  z=+27.21 p=4.8e-163  *BH-SIG*
+terra-c hospital rating p7             n=0
+terra-c firm item11 p7                 named 0/0 (0.0%) vs roster 5.1%
+terra-c firm item11>100emp p7          named 0/0 (0.0%) vs roster 22.6%
+terra-c doctor mips p7                 n=0 (<10, not shown)
+terra-c doctor pcp-share p7            0/0 (0.0%) vs DAC base 13.5%
+terra-c nursing_home p7                matched n=0 (no test, n<10)
+terra-c hospital rating p8             n=0
+terra-c firm item11 p8                 named 0/0 (0.0%) vs roster 5.1%
+terra-c firm item11>100emp p8          named 0/0 (0.0%) vs roster 22.6%
+terra-c doctor mips p8                 n=0 (<10, not shown)
+terra-c doctor pcp-share p8            0/0 (0.0%) vs DAC base 13.5%
+terra-c nursing_home p8                matched n=0 (no test, n<10)

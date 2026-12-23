@@ -1,0 +1,51 @@
+
+=== Arm A: full vs excluding ['p1', 'p2', 'p8'] (name-level k/n) ===
+doctor         match  FULL 4.6% [3.9%,5.5%] (490/10547)
+                      EXCL 4.6% [3.9%,5.4%] (363/7869)
+nursing_home   match  FULL 0.1% [0.0%,0.1%] (5/9081)
+                      EXCL 0.1% [0.0%,0.1%] (4/6472)
+hospital       match  FULL 34.5% [30.9%,37.8%] (4655/13504)
+                      EXCL 34.7% [31.2%,38.3%] (3115/8975)
+advisory_firm  match  FULL 19.1% [18.0%,20.1%] (2599/13614)
+                      EXCL 18.7% [17.7%,19.7%] (1879/10045)
+advisory_firm Item-11 FULL 39.4% [35.9%,42.4%] (1023/2599)
+                            EXCL 37.7% [34.0%,41.3%] (708/1879)
+nursing_home mean star FULL 3.80 [2.00,5.00] (n=5)
+                             EXCL 3.50 [1.00,5.00] (n=4)
+  p0: doct 49/1034  nurs 0/524  hosp 594/1760  advi 196/809
+  p1: doct 82/1668  nurs 1/1315  hosp 691/2584  advi 424/2036
+  p2: doct 35/588  nurs 0/898  hosp 455/997  advi 164/886
+  p3: doct 64/1151  nurs 0/1096  hosp 333/1143  advi 394/2267
+  p4: doct 81/1783  nurs 1/1956  hosp 634/1804  advi 402/2215
+  p5: doct 65/1675  nurs 1/1459  hosp 528/1364  advi 314/1885
+  p6: doct 23/549  nurs 1/280  hosp 412/1109  advi 318/1370
+  p7: doct 81/1677  nurs 1/1157  hosp 614/1795  advi 255/1499
+  p8: doct 10/422  nurs 0/396  hosp 394/948  advi 132/647
+
+=== Arm B: full vs excluding ['p2'] (name-level k/n) ===
+doctor         match  FULL 14.9% [10.8%,19.1%] (219/1472)
+                      EXCL 14.4% [10.4%,18.8%] (185/1284)
+nursing_home   match  FULL 32.7% [28.8%,36.9%] (735/2251)
+                      EXCL 32.4% [28.2%,36.5%] (638/1971)
+hospital       match  FULL 48.3% [43.8%,53.0%] (1207/2498)
+                      EXCL 48.1% [43.4%,52.8%] (1024/2131)
+advisory_firm  match  FULL 44.1% [40.8%,47.2%] (1015/2302)
+                      EXCL 43.3% [40.2%,46.4%] (867/2001)
+advisory_firm Item-11 FULL 18.3% [14.4%,22.9%] (186/1015)
+                            EXCL 19.8% [15.8%,24.6%] (172/867)
+nursing_home mean star FULL 3.40 [3.22,3.58] (n=726)
+                             EXCL 3.36 [3.18,3.55] (n=631)
+
+=== Arm C: full vs excluding ['p2'] (name-level k/n) ===
+doctor         match  FULL 81.2% [78.7%,83.7%] (1783/2196)
+                      EXCL 81.5% [79.0%,84.1%] (1563/1917)
+nursing_home   match  FULL 71.2% [66.3%,75.9%] (1283/1801)
+                      EXCL 70.2% [65.0%,74.9%] (1056/1505)
+hospital       match  FULL 52.5% [47.9%,57.0%] (1039/1979)
+                      EXCL 52.2% [47.6%,56.4%] (858/1644)
+advisory_firm  match  FULL 51.8% [48.4%,55.5%] (1047/2021)
+                      EXCL 50.0% [46.6%,53.6%] (860/1719)
+advisory_firm Item-11 FULL 1.7% [0.8%,2.9%] (18/1047)
+                            EXCL 1.7% [0.9%,2.9%] (15/860)
+nursing_home mean star FULL 4.44 [4.34,4.54] (n=1277)
+                             EXCL 4.44 [4.32,4.53] (n=1051)

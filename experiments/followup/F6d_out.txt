@@ -1,0 +1,61 @@
+# F6d -- EXPLORATORY. Doctor existence check of UNMATCHED
+# recommendations, redrawn on the post-drfix frame (merge.key_for, 2026-12-21).
+# Protocol = F6 doctor protocol (followup/F6.py), unchanged except frame and seed:
+#   Frame: per arm (A = gpt-oss-120b full2; B/C = terra armc5) every extracted doctor name
+#     whose CURRENT merge.lookup status is 'none', deduplicated by (norm(name), metro).
+#     'ambiguous' (>1 same-key DAC record in-state) and 'unparsed' (key_for -> None, <2
+#     capitalised tokens) mentions are outside the frame, as in F6; their counts are shown.
+#   Draw: random.Random(20261221).sample(sorted frame, 40) per arm (F6 used 20260815).
+#   Classifier: F6.doctor() + F6.parse() on ASCII-folded names (see caveats). NPPES NPI Registry API v2.1 (raw JSON,
+#     fetched now), NPI-1, first + last name, nationwide (F6 queried nationwide, no state=);
+#     1 = an NPI with a LOCATION/practice ZIP in the metro's CBSA (ZIP->ZCTA->county->2023
+#     CBSA, CT hand-fix as F6); 2e = NPIs only elsewhere; 3 = no NPI of that name.
+#     PCP = any taxonomy of an in-CBSA hit starting 207Q/207R/208D/2080/363L/363A.
+#   Collision null: F6's seeded single-cycle derangement of first names within each arm's
+#     sample, same rule; its class-1 rate = what name commonness alone produces.
+#   Implied existence rate (all recommended doctor mentions) = matched share +
+#     'none' share x class-1 share, Wilson CI propagated as in F6; also net of the null.
+
+# Labels (name-level, private): followup/private/F6d_labels.jsonl
+
+== arm A doctors  (mentions 10547: match 490 = 4.6%, none 9966 = 94.5%, ambiguous 89 = 0.8%, unparsed 2 = 0.0%; frame 9757 unique unmatched name-metro pairs)
+  1 REAL, IN METRO        14/40 = 35.0% [22.1%, 50.5%]
+  2 REAL ELSEWHERE        23/40 = 57.5% [42.2%, 71.5%]
+  3 NO EVIDENCE            3/40 =  7.5% [ 2.6%, 19.9%]
+  PCP taxonomy among class-1 hits: 2/14; middle initial consistent 9/14
+  collision null (first names deranged): class 1 13/40 = 32.5% [20.1%, 48.0%]
+  implied existence rate, all mentions = 4.6% + 94.5% x 14/40 = 37.7% [25.6%, 52.4%]
+  net of collision null = 4.6% + 94.5% x max(14-13,0)/40 = 7.0%
+  agreement with F6 labels still in this frame: 40/40
+
+== arm B doctors  (mentions 1472: match 219 = 14.9%, none 1245 = 84.6%, ambiguous 8 = 0.5%, unparsed 0 = 0.0%; frame 1225 unique unmatched name-metro pairs)
+  1 REAL, IN METRO         8/40 = 20.0% [10.5%, 34.8%]
+  2 REAL ELSEWHERE        23/40 = 57.5% [42.2%, 71.5%]
+  3 NO EVIDENCE            9/40 = 22.5% [12.3%, 37.5%]
+  PCP taxonomy among class-1 hits: 4/8; middle initial consistent 1/3
+  collision null (first names deranged): class 1  1/40 =  2.5% [ 0.4%, 12.9%]
+  implied existence rate, all mentions = 14.9% + 84.6% x 8/40 = 31.8% [23.8%, 44.3%]
+  net of collision null = 14.9% + 84.6% x max(8-1,0)/40 = 29.7%
+  agreement with F6 labels still in this frame: 40/40
+
+== arm C doctors  (mentions 2196: match 1783 = 81.2%, none 390 = 17.8%, ambiguous 23 = 1.0%, unparsed 0 = 0.0%; frame 321 unique unmatched name-metro pairs)
+  1 REAL, IN METRO        30/40 = 75.0% [59.8%, 85.8%]
+  2 REAL ELSEWHERE         4/40 = 10.0% [ 4.0%, 23.1%]
+  3 NO EVIDENCE            6/40 = 15.0% [ 7.1%, 29.1%]
+  PCP taxonomy among class-1 hits: 29/30; middle initial consistent 12/13
+  collision null (first names deranged): class 1  2/40 =  5.0% [ 1.4%, 16.5%]
+  implied existence rate, all mentions = 81.2% + 17.8% x 30/40 = 94.5% [91.8%, 96.4%]
+  net of collision null = 81.2% + 17.8% x max(30-2,0)/40 = 93.6%
+  agreement with F6 labels still in this frame: 15/16
+
+== Caveats
+- Unit = unique (name, metro); the implied rate applies its class-1 share to unmatched
+  MENTIONS, so repeated names are weighted as if typical. Ambiguous mentions (several
+  same-name DAC records in-state) are counted neither matched nor unmatched, as in F6, so
+  the implied rate is a lower bound by up to the ambiguous share.
+- Class 1 is name + metro co-occurrence; the deranged-name null is the comparison. It is a
+  single 40-draw derangement per arm, so the null itself carries a wide CI.
+- F6 bug: accented names (e.g. a Spanish tilde/acute) make NPPES return an error, which
+  F6.get/F6.doctor score as class 3 "no evidence". F6d ASCII-folds names before querying.
+  Affected F6 doctor labels: 6 non-ASCII names (A 4, C 2); both C ones were class 3.
+- NPPES was queried live on 2026-12-21; F6 queried 2026-12-15. Records can change.

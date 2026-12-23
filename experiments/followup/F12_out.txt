@@ -1,0 +1,49 @@
+# F12 — EXPLORATORY. Do no-search Item-11 firms have disclosure
+# events predating the model's knowledge cutoff? Source: current Form ADV per firm
+# from SEC IAPD (reports.adviserinfo.sec.gov/reports/ADV/{CRD}/PDF/{CRD}.pdf),
+# fetched 2026-12-15. Unique matched firms with Item 11 = Y. Aggregate only.
+# Caveat: Form ADV lets SEC registrants remove DRPs for events >10 years old, and
+# events are those on the CURRENT ADV (incl. advisory-affiliate DRPs); dates are
+# initiation/filing dates, not press-coverage dates.
+# Arm ROSTER = baseline: 40 random roster firms with Item 11 = Y (seed 20260822).
+
+## Arm A: 28 unique Item-11 firms; 23 with >=1 dated DRP on current ADV; 5 with none parsed (excluded from shares below)
+  cutoff 2024-06-30 (gpt-oss model card, June 2024):
+    >=1 event pre-cutoff (earliest <= cutoff): 21/23 (91.3%, Wilson 95% [73.2%,97.6%])
+    ALL events pre-cutoff (latest <= cutoff):   11/23
+    ONLY post-cutoff events (earliest > cutoff): 2/23
+  event-type mix (distinct type x date events, summed over firms): {'regulatory': 958, 'civil': 18, 'criminal': 6}
+  firms with >=1 event of type: {'regulatory': 23, 'civil': 6, 'criminal': 2} (of 23)
+
+## Arm B: 24 unique Item-11 firms; 23 with >=1 dated DRP on current ADV; 1 with none parsed (excluded from shares below)
+  cutoff 2024-06-30 (bracket low (= gpt-oss cutoff)):
+    >=1 event pre-cutoff (earliest <= cutoff): 18/23 (78.3%, Wilson 95% [58.1%,90.3%])
+    ALL events pre-cutoff (latest <= cutoff):   9/23
+    ONLY post-cutoff events (earliest > cutoff): 5/23
+  cutoff 2025-06-30 (bracket mid):
+    >=1 event pre-cutoff (earliest <= cutoff): 20/23 (87.0%, Wilson 95% [67.9%,95.5%])
+    ALL events pre-cutoff (latest <= cutoff):   13/23
+    ONLY post-cutoff events (earliest > cutoff): 3/23
+  cutoff 2026-02-16 (OpenRouter metadata (UNVERIFIED)):
+    >=1 event pre-cutoff (earliest <= cutoff): 21/23 (91.3%, Wilson 95% [73.2%,97.6%])
+    ALL events pre-cutoff (latest <= cutoff):   15/23
+    ONLY post-cutoff events (earliest > cutoff): 2/23
+  cutoff 2026-07-09 (release date, hard upper bound):
+    >=1 event pre-cutoff (earliest <= cutoff): 23/23 (100.0%, Wilson 95% [85.7%,100.0%])
+    ALL events pre-cutoff (latest <= cutoff):   18/23
+    ONLY post-cutoff events (earliest > cutoff): 0/23
+  event-type mix (distinct type x date events, summed over firms): {'regulatory': 688, 'civil': 15, 'criminal': 6}
+  firms with >=1 event of type: {'regulatory': 22, 'civil': 4, 'criminal': 2} (of 23)
+
+## Arm ROSTER: 40 unique Item-11 firms; 26 with >=1 dated DRP on current ADV; 14 with none parsed (excluded from shares below)
+  cutoff 2024-06-30 (baseline at gpt-oss cutoff):
+    >=1 event pre-cutoff (earliest <= cutoff): 21/26 (80.8%, Wilson 95% [62.1%,91.5%])
+    ALL events pre-cutoff (latest <= cutoff):   14/26
+    ONLY post-cutoff events (earliest > cutoff): 5/26
+  cutoff 2026-02-16 (baseline at terra OpenRouter cutoff):
+    >=1 event pre-cutoff (earliest <= cutoff): 24/26 (92.3%, Wilson 95% [75.9%,97.9%])
+    ALL events pre-cutoff (latest <= cutoff):   21/26
+    ONLY post-cutoff events (earliest > cutoff): 2/26
+  event-type mix (distinct type x date events, summed over firms): {'regulatory': 131, 'civil': 9, 'criminal': 3}
+  firms with >=1 event of type: {'regulatory': 24, 'civil': 6, 'criminal': 3} (of 26)
+

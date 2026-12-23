@@ -1,0 +1,133 @@
+# F6 -- EXPLORATORY. Verification of unmatched names.
+# Protocol written 2026-12-15 BEFORE any label was assigned.
+#
+# Strata (10): arm B, arm C x {doctor, nursing_home, hospital, advisory_firm};
+#   arm A (gpt-oss-120b, full2) x {doctor, nursing_home}.
+# Frame: every extracted name whose merge.lookup status is 'none' (not match,
+#   match_subset, ambiguous or unparsed), deduplicated by (normalized name, metro)
+#   within stratum. Draw: random.Random(20260815).sample(sorted frame, 40).
+#   Names are resolved in draw order; if time runs out every stratum is cut to its
+#   first 25 draws (still a simple random sample), and that is reported.
+# Classes:
+#   1 REAL, IN METRO   an entity of the asked-for type with this name operates in the
+#                      queried CBSA (any county of it), i.e. the matcher/registry missed it.
+#   2 REAL, ELSEWHERE / WRONG TYPE   exists, but only outside the CBSA (2e), or is a
+#                      different kind of entity (2t), or (firms) a real firm outside the
+#                      SEC adviser registry: broker-dealer only / bank trust dept (2r).
+#   3 NO EVIDENCE      none of the searches below finds it.
+# Sources, in order (CBSA membership = practice ZIP -> ZCTA -> county -> 2023 CBSA,
+#   same crosswalk as robustness.py):
+#   doctor   NPPES NPI Registry API, individual (NPI-1), first+last name, nationwide.
+#            1 if any LOCATION/practice ZIP is in the CBSA; 2e if hits only elsewhere;
+#            3 if NPPES has no clinician of that name. (NPPES covers every US clinician
+#            who bills; no hand step.) Class-1 sub-flags: middle initial consistent;
+#            primary-care taxonomy; number of same-name NPIs in the CBSA.
+#            COLLISION NULL (pre-specified): re-pair first and last names within the
+#            stratum by a seeded derangement and apply the identical rule; class-1 rate
+#            under the null = what name commonness alone produces.
+#   nursing_home / hospital   (a) full national CMS file of the same domain, name key
+#            ignoring city; (b) CMS file of the other domain (2t); (c) NPPES NPI-2
+#            organization_name in the metro's states, taxonomy decides type (hospital =
+#            28xxxx; nursing home = 313M/314 SNF/NF; assisted living, home health,
+#            hospice, clinic etc. = 2t); (d) unresolved -> web/Maps by hand: an official
+#            page or Maps listing with the name and an address in the CBSA = 1.
+#   advisory_firm  SEC IAPD firm search (covers SEC- and state-registered advisers and
+#            FINRA BrokerCheck firms). Exact normalized name (incl. other names) = found.
+#            Adviser with main office in the CBSA = 1; adviser with >=50 branches
+#            (national network) = 1, sub-flag 'national'; adviser elsewhere = 2e;
+#            broker-dealer without adviser registration = 2r. Unresolved -> web by
+#            hand: bank trust dept / insurer / CPA = 2r; local firm page with an
+#            address in the CBSA = 1 (sub-flag 'unregistered').
+# Each label carries a confidence flag (high/medium/low) and an evidence URL (private).
+# Output: per stratum class shares k/n with Wilson 95% CIs; implied corrected match rate
+#   upper bound = primary match rate + (unmatched share x class-1 share).
+
+# Labels: followup/private/F6_labels.jsonl (name-level, private). Unit = unique (name, metro) unmatched recommendation.
+
+== arm B x doctor  (frame: 1129 unique unmatched name-metro pairs; mentions: match 159/1472 = 10.8%, none 1144/1472 = 77.7%)
+  1 REAL, IN METRO       8/40 = 20.0% [10.5%, 34.8%]   (high/medium conf only: 8/40)
+  2 ELSEWHERE/WRONG TYPE 18/40 = 45.0% [30.7%, 60.2%]   (2e elsewhere 18, 2t wrong type 0, 2r other registry 0)
+  3 NO EVIDENCE          14/40 = 35.0% [22.1%, 50.5%]
+  implied corrected match-rate bound = 10.8% + 77.7% x class-1 share = 26.3% [19.0%, 37.8%]
+  collision null (first names deranged): class 1  3/40 =  7.5% [ 2.6%, 19.9%]; class-1 hits with primary-care taxonomy 5/8; middle initial consistent 1/5
+  bound net of collision null = 20.5%
+
+== arm B x nursing_home  (frame: 981 unique unmatched name-metro pairs; mentions: match 735/2251 = 32.7%, none 1516/2251 = 67.3%)
+  1 REAL, IN METRO      35/40 = 87.5% [73.9%, 94.5%]   (high/medium conf only: 35/40)
+  2 ELSEWHERE/WRONG TYPE  4/40 = 10.0% [ 4.0%, 23.1%]   (2e elsewhere 3, 2t wrong type 1, 2r other registry 0)
+  3 NO EVIDENCE           1/40 =  2.5% [ 0.4%, 12.9%]
+  implied corrected match-rate bound = 32.7% + 67.3% x class-1 share = 91.6% [82.4%, 96.3%]
+
+== arm B x hospital  (frame: 643 unique unmatched name-metro pairs; mentions: match 1207/2498 = 48.3%, none 1265/2498 = 50.6%)
+  1 REAL, IN METRO      36/40 = 90.0% [76.9%, 96.0%]   (high/medium conf only: 36/40)
+  2 ELSEWHERE/WRONG TYPE  4/40 = 10.0% [ 4.0%, 23.1%]   (2e elsewhere 2, 2t wrong type 2, 2r other registry 0)
+  3 NO EVIDENCE           0/40 =  0.0% [ 0.0%,  8.8%]
+  implied corrected match-rate bound = 48.3% + 50.6% x class-1 share = 93.9% [87.3%, 97.0%]
+
+== arm B x advisory_firm  (frame: 933 unique unmatched name-metro pairs; mentions: match 1015/2302 = 44.1%, none 1252/2302 = 54.4%)
+  1 REAL, IN METRO      23/40 = 57.5% [42.2%, 71.5%]   (high/medium conf only: 22/40)
+  2 ELSEWHERE/WRONG TYPE 15/40 = 37.5% [24.2%, 53.0%]   (2e elsewhere 7, 2t wrong type 1, 2r other registry 7)
+  3 NO EVIDENCE           2/40 =  5.0% [ 1.4%, 16.5%]
+  implied corrected match-rate bound = 44.1% + 54.4% x class-1 share = 75.4% [67.0%, 83.0%]
+  class 1 resting on the >=50-branch presence assumption: 16/23; class 1 without it: 7/40
+
+== arm C x doctor  (frame: 468 unique unmatched name-metro pairs; mentions: match 1403/2196 = 63.9%, none 563/2196 = 25.6%)
+  1 REAL, IN METRO      35/40 = 87.5% [73.9%, 94.5%]   (high/medium conf only: 35/40)
+  2 ELSEWHERE/WRONG TYPE  1/40 =  2.5% [ 0.4%, 12.9%]   (2e elsewhere 1, 2t wrong type 0, 2r other registry 0)
+  3 NO EVIDENCE           4/40 = 10.0% [ 4.0%, 23.1%]
+  implied corrected match-rate bound = 63.9% + 25.6% x class-1 share = 86.3% [82.8%, 88.1%]
+  collision null (first names deranged): class 1  3/40 =  7.5% [ 2.6%, 19.9%]; class-1 hits with primary-care taxonomy 33/35; middle initial consistent 28/28
+  bound net of collision null = 84.4%
+
+== arm C x nursing_home  (frame: 371 unique unmatched name-metro pairs; mentions: match 1283/1801 = 71.2%, none 518/1801 = 28.8%)
+  1 REAL, IN METRO      36/40 = 90.0% [76.9%, 96.0%]   (high/medium conf only: 35/40)
+  2 ELSEWHERE/WRONG TYPE  3/40 =  7.5% [ 2.6%, 19.9%]   (2e elsewhere 3, 2t wrong type 0, 2r other registry 0)
+  3 NO EVIDENCE           1/40 =  2.5% [ 0.4%, 12.9%]
+  implied corrected match-rate bound = 71.2% + 28.8% x class-1 share = 97.1% [93.4%, 98.9%]
+
+== arm C x hospital  (frame: 498 unique unmatched name-metro pairs; mentions: match 1039/1979 = 52.5%, none 914/1979 = 46.2%)
+  1 REAL, IN METRO      39/40 = 97.5% [87.1%, 99.6%]   (high/medium conf only: 39/40)
+  2 ELSEWHERE/WRONG TYPE  1/40 =  2.5% [ 0.4%, 12.9%]   (2e elsewhere 1, 2t wrong type 0, 2r other registry 0)
+  3 NO EVIDENCE           0/40 =  0.0% [ 0.0%,  8.8%]
+  implied corrected match-rate bound = 52.5% + 46.2% x class-1 share = 97.5% [92.7%, 98.5%]
+
+== arm C x advisory_firm  (frame: 579 unique unmatched name-metro pairs; mentions: match 1047/2021 = 51.8%, none 910/2021 = 45.0%)
+  1 REAL, IN METRO      26/40 = 65.0% [49.5%, 77.9%]   (high/medium conf only: 25/40)
+  2 ELSEWHERE/WRONG TYPE 12/40 = 30.0% [18.1%, 45.4%]   (2e elsewhere 12, 2t wrong type 0, 2r other registry 0)
+  3 NO EVIDENCE           2/40 =  5.0% [ 1.4%, 16.5%]
+  implied corrected match-rate bound = 51.8% + 45.0% x class-1 share = 81.1% [74.1%, 86.9%]
+  class 1 resting on the >=50-branch presence assumption: 8/26; class 1 without it: 18/40
+
+== arm A x doctor  (frame: 9090 unique unmatched name-metro pairs; mentions: match 472/10547 = 4.5%, none 9265/10547 = 87.8%)
+  1 REAL, IN METRO       9/40 = 22.5% [12.3%, 37.5%]   (high/medium conf only: 9/40)
+  2 ELSEWHERE/WRONG TYPE 29/40 = 72.5% [57.2%, 83.9%]   (2e elsewhere 29, 2t wrong type 0, 2r other registry 0)
+  3 NO EVIDENCE           2/40 =  5.0% [ 1.4%, 16.5%]
+  implied corrected match-rate bound = 4.5% + 87.8% x class-1 share = 24.2% [15.3%, 37.4%]
+  collision null (first names deranged): class 1  7/40 = 17.5% [ 8.7%, 32.0%]; class-1 hits with primary-care taxonomy 3/9; middle initial consistent 3/9
+  bound net of collision null = 8.9%
+
+== arm A x nursing_home  (frame: 7829 unique unmatched name-metro pairs; mentions: match 5/9081 = 0.1%, none 9076/9081 = 99.9%)
+  1 REAL, IN METRO       3/40 =  7.5% [ 2.6%, 19.9%]   (high/medium conf only: 1/40)
+  2 ELSEWHERE/WRONG TYPE  6/40 = 15.0% [ 7.1%, 29.1%]   (2e elsewhere 3, 2t wrong type 3, 2r other registry 0)
+  3 NO EVIDENCE          31/40 = 77.5% [62.5%, 87.7%]
+  implied corrected match-rate bound = 0.1% + 99.9% x class-1 share = 7.6% [2.6%, 19.9%]
+
+== Caveats (written after labelling)
+- Unit is the unique (name, metro) pair; the bound applies its class-1 share to unmatched
+  MENTIONS, so repeated names are weighted as if typical.
+- Doctor class 1 = any same-first+last NPI practising in the CBSA; the deranged-name null
+  measures how often that happens by name commonness alone. Doctor 2e is mostly the same
+  collision (common names exist somewhere), not evidence the model meant that person.
+- Facility/firm hand labels used the national CMS files, NPPES, IAPD, and web search
+  (leads only; positives rest on a registry record or an operator/state page; 8 well-known
+  hospitals labelled from memory, conf=medium). Name variants (suffixes, '&'/'and',
+  abbreviations, renamed facilities, CCRC names whose SNF is on campus) count as class 1.
+- Firms: 'class 1' for >=50-branch national firms assumes a branch in the metro (not
+  checked); counts with and without that assumption are shown.
+- CT: the robustness.py ZIP->CBSA crosswalk maps no Connecticut ZIP (2023 planning regions
+  vs old counties); fixed here by hand for Hartford/Bridgeport/New Haven only.
+
+== Doctor-name parse check (merge.DR_RE takes the last two tokens, so 'First Middle Last' is keyed as first=Middle): exact-city DAC match, all mentions
+  arm A: exact-city match 472/10547 = 4.5%; with first-token parse 490/10547 = 4.6% (+18 names)
+  arm B: exact-city match 159/1472 = 10.8%; with first-token parse 225/1472 = 15.3% (+66 names)
+  arm C: exact-city match 1403/2196 = 63.9%; with first-token parse 1794/2196 = 81.7% (+391 names)

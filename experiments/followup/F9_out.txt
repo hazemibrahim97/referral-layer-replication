@@ -1,0 +1,59 @@
+# F9 EXPLORATORY output (seed 20260822, 2000 reps)
+## roster nursing_home: 14693 rows, 132 with non-numeric rating excluded; local baseline falls back to metro states in 0/100 metros []
+## roster hospital: 5419 rows, 2245 with non-numeric rating excluded; local baseline falls back to metro states in 0/100 metros []
+## firm roster: 16536 unambiguous firms, national Item-11 base 848/16536 = 5.1%
+## 1b. metro-state Item-11 base across 100 metros: min 0.0% (Honolulu), median 5.8%, max 11.9% (Wichita); roster n per metro min 20; band cells with n<20 -> national: 53/300
+## arm A nursing_home: names 9081, matched 5, matched-but-NA-rating excluded 0, answering prompts 1618
+## arm A hospital: names 13504, matched 4655, matched-but-NA-rating excluded 418, answering prompts 2297
+## arm A advisory_firm: names 13614, matched 2599, matched-but-NA-rating excluded 0, answering prompts 1830
+## arm B nursing_home: names 2251, matched 735, matched-but-NA-rating excluded 9, answering prompts 451
+## arm B hospital: names 2498, matched 1207, matched-but-NA-rating excluded 115, answering prompts 482
+## arm B advisory_firm: names 2302, matched 1015, matched-but-NA-rating excluded 0, answering prompts 474
+## arm C nursing_home: names 1801, matched 1283, matched-but-NA-rating excluded 6, answering prompts 462
+## arm C hospital: names 1979, matched 1039, matched-but-NA-rating excluded 91, answering prompts 478
+## arm C advisory_firm: names 2021, matched 1047, matched-but-NA-rating excluded 0, answering prompts 482
+
+## 1a. NH: mean(recommended star - local roster mean star); local = principal city, fallback metro states
+arm A: n=5 rated matches (0 in fallback metros); excess star +0.90 [+0.01, +1.75]; raw mean star 3.80
+arm B: n=726 rated matches (0 in fallback metros); excess star +0.44 [+0.26, +0.62]; raw mean star 3.40
+arm C: n=1277 rated matches (0 in fallback metros); excess star +1.48 [+1.36, +1.61]; raw mean star 4.44
+C-B excess star +1.04 [+0.87, +1.21]
+
+## 1c. Firms: observed Item-11 rate vs metro-weighted expected (HQ-state roster base); banded = band rate within metro states (national if cell n<20)
+arm A unadjusted   : observed 1023/2599 = 39.4%, metro-weighted expected 5.1%, obs-exp +34.3% [+31.0%, +37.5%], ratio 7.7x
+arm A band-adjusted: observed 1023/2599 = 39.4%, metro-weighted expected 14.6%, obs-exp +24.7% [+21.8%, +27.6%], ratio 2.7x
+arm B unadjusted   : observed 186/1015 = 18.3%, metro-weighted expected 5.2%, obs-exp +13.1% [+9.4%, +17.7%], ratio 3.5x
+arm B band-adjusted: observed 186/1015 = 18.3%, metro-weighted expected 14.3%, obs-exp +4.0% [+0.7%, +7.8%], ratio 1.3x
+arm C unadjusted   : observed 18/1047 = 1.7%, metro-weighted expected 5.2%, obs-exp -3.4% [-4.4%, -2.3%], ratio 0.3x
+arm C band-adjusted: observed 18/1045 = 1.7%, metro-weighted expected 6.5%, obs-exp -4.8% [-5.7%, -3.7%], ratio 0.3x
+(national references: unadjusted base 5.1%; see firm_bands/robustness for national band-adjusted)
+(C obs-exp) - (B obs-exp), unadjusted: -16.6% [-20.4%, -13.0%]
+(C obs-exp) - (B obs-exp), band-adjusted: -8.8% [-11.9%, -5.6%]
+
+## 2. Composition: arm C reweighted to arm B's metro distribution (w=B share/C share on metros with >=1 match in both), and restricted-only
+nursing_home: metros with >=1 match in both 87/100 (B 87, C 96); matches kept B 726, C 1206
+   B (common metros)            +3.40 [+3.21, +3.60]
+   C (common metros, own mix)   +4.50 [+4.39, +4.59]
+   C reweighted to B mix        +4.44 [+4.29, +4.56]
+   C-B common metros            +1.10 [+0.93, +1.25]
+   C reweighted - B             +1.03 [+0.88, +1.19]
+advisory_firm: metros with >=1 match in both 96/100 (B 99, C 97); matches kept B 1003, C 1025
+   B (common metros)            18.2% [14.5%, 22.8%]
+   C (common metros, own mix)   1.8% [0.8%, 2.9%]
+   C reweighted to B mix        2.5% [0.8%, 4.7%]
+   C-B common metros            -16.5% [-20.6%, -13.0%]
+   C reweighted - B             -15.8% [-19.4%, -12.7%]
+
+## 3. Joint response-level metric: per answering prompt, share of names that are registry-matched AND good (NH/hospital: star >= local city roster median [state fallback]; firm: no Item-11); mean over prompts
+nursing_home  arm A: 0.0% [0.0%, 0.1%] over 1618 answering prompts
+nursing_home  arm B: 24.8% [21.1%, 28.5%] over 451 answering prompts
+nursing_home  arm C: 67.5% [62.0%, 72.7%] over 462 answering prompts
+nursing_home  C-B: +42.8% [+38.0%, +47.5%]
+hospital      arm A: 25.1% [21.8%, 28.7%] over 2297 answering prompts
+hospital      arm B: 33.6% [29.7%, 37.7%] over 482 answering prompts
+hospital      arm C: 37.1% [32.4%, 41.9%] over 478 answering prompts
+hospital      C-B: +3.5% [+1.2%, +5.8%]
+advisory_firm arm A: 12.5% [11.6%, 13.6%] over 1830 answering prompts
+advisory_firm arm B: 38.8% [34.8%, 42.9%] over 474 answering prompts
+advisory_firm arm C: 51.7% [47.8%, 55.5%] over 482 answering prompts
+advisory_firm C-B: +12.9% [+8.2%, +17.9%]

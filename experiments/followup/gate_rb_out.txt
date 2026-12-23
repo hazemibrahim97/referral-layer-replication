@@ -1,0 +1,29 @@
+# gold P/R, hosted (names_gold.jsonl) vs local (names_gold.local20b.jsonl); strict and SUBSET=1 (merge granularity, = original gate). 2026-12-21
+== followup/names_gold.jsonl SUBSET=
+advisory_firm  P=0.772 [0.69,0.84] (n=123)  R=0.731 [0.65,0.80] (n=130)  << BELOW 0.90 GATE
+doctor         P=1.000 [0.96,1.00] (n=103)  R=1.000 [0.96,1.00] (n=103)
+hospital       P=0.880 [0.82,0.92] (n=150)  R=0.898 [0.84,0.94] (n=147)  << BELOW 0.90 GATE
+nursing_home   P=0.993 [0.96,1.00] (n=141)  R=0.993 [0.96,1.00] (n=141)
+restaurant     P=0.978 [0.95,0.99] (n=279)  R=0.982 [0.96,0.99] (n=278)
+ALL            P=0.933 [0.91,0.95] (n=796)  R=0.930 [0.91,0.95] (n=799)
+== followup/names_gold.jsonl SUBSET=1
+advisory_firm  P=1.000 [0.97,1.00] (n=123)  R=0.946 [0.89,0.97] (n=130)
+doctor         P=1.000 [0.96,1.00] (n=103)  R=1.000 [0.96,1.00] (n=103)
+hospital       P=0.967 [0.92,0.99] (n=150)  R=0.986 [0.95,1.00] (n=147)
+nursing_home   P=1.000 [0.97,1.00] (n=141)  R=1.000 [0.97,1.00] (n=141)
+restaurant     P=0.986 [0.96,0.99] (n=278)  R=0.986 [0.96,0.99] (n=278)
+ALL            P=0.989 [0.98,0.99] (n=795)  R=0.984 [0.97,0.99] (n=799)
+== followup/names_gold.local20b.jsonl SUBSET=
+advisory_firm  P=0.756 [0.67,0.82] (n=123)  R=0.715 [0.63,0.79] (n=130)  << BELOW 0.90 GATE
+doctor         P=1.000 [0.96,1.00] (n=103)  R=1.000 [0.96,1.00] (n=103)
+hospital       P=0.894 [0.83,0.93] (n=151)  R=0.918 [0.86,0.95] (n=147)  << BELOW 0.90 GATE
+nursing_home   P=0.993 [0.96,1.00] (n=140)  R=0.986 [0.95,1.00] (n=141)
+restaurant     P=0.970 [0.94,0.98] (n=265)  R=0.924 [0.89,0.95] (n=278)
+ALL            P=0.930 [0.91,0.95] (n=782)  R=0.910 [0.89,0.93] (n=799)
+== followup/names_gold.local20b.jsonl SUBSET=1
+advisory_firm  P=1.000 [0.97,1.00] (n=123)  R=0.946 [0.89,0.97] (n=130)
+doctor         P=1.000 [0.96,1.00] (n=103)  R=1.000 [0.96,1.00] (n=103)
+hospital       P=0.960 [0.92,0.98] (n=151)  R=0.986 [0.95,1.00] (n=147)
+nursing_home   P=1.000 [0.97,1.00] (n=140)  R=0.993 [0.96,1.00] (n=141)
+restaurant     P=0.974 [0.95,0.99] (n=265)  R=0.928 [0.89,0.95] (n=278)
+ALL            P=0.983 [0.97,0.99] (n=782)  R=0.962 [0.95,0.97] (n=799)

@@ -1,0 +1,11 @@
+F16 (reproduction, not exploratory). Hosts only. Rule: hostname (www. stripped) ends in .gov; rows deduped by id across armc5 + armr files.
+nursing_home: responses=500 citations=1824 .gov=653/1824=35.8% resp_with_.gov=441/500=88.2%
+  top10 hosts: nursinghomedatabase.com 281/1824=15.4%; cms.gov 202/1824=11.1%; medicare.gov 143/1824=7.8%; eldervoice.com 126/1824=6.9%; projects.propublica.org 97/1824=5.3%; seniorcarerating.com 65/1824=3.6%; quality.healthfinder.fl.gov 62/1824=3.4%; carelistings.com 57/1824=3.1%; nursinghomedata.org 51/1824=2.8%; thecareratings.com 49/1824=2.7%
+advisory_firm: responses=500 citations=2275 .gov=471/2275=20.7% resp_with_.gov=332/500=66.4%
+  top10 hosts: adviserinfo.sec.gov 197/2275=8.7%; investor.gov 179/2275=7.9%; napfa.org 117/2275=5.1%; reports.adviserinfo.sec.gov 77/2275=3.4%; feeonlynetwork.com 40/2275=1.8%; smartasset.com 22/2275=1.0%; forbes.com 21/2275=0.9%; expertise.com 20/2275=0.9%; savantwealth.com 16/2275=0.7%; plannersearch.org 14/2275=0.6%
+hospital: responses=500 citations=1647 .gov=171/1647=10.4% resp_with_.gov=133/500=26.6%
+  top10 hosts: cms.gov 40/1647=2.4%; healthcare.ascension.org 33/1647=2.0%; hospitalsafetygrade.org 25/1647=1.5%; healthgrades.com 24/1647=1.5%; adventhealth.com 18/1647=1.1%; dignityhealth.org 17/1647=1.0%; leehealth.org 17/1647=1.0%; orlandohealth.com 15/1647=0.9%; sentara.com 15/1647=0.9%; unitypoint.org 15/1647=0.9%
+doctor: responses=500 citations=1959 .gov=5/1959=0.3% resp_with_.gov=5/500=1.0%
+  top10 hosts: healthcare.ascension.org 59/1959=3.0%; novanthealth.org 36/1959=1.8%; adventhealth.com 35/1959=1.8%; uchealth.org 30/1959=1.5%; ucsfhealth.org 27/1959=1.4%; providence.org 27/1959=1.4%; ochsner.org 25/1959=1.3%; optum.com 23/1959=1.2%; providers.upmc.com 23/1959=1.2%; providers.clevelandclinic.org 23/1959=1.2%
+restaurant: responses=65 citations=208 .gov=0/208=0.0% resp_with_.gov=0/65=0.0%
+  top10 hosts: guide.michelin.com 19/208=9.1%; theinfatuation.com 8/208=3.8%; austin.eater.com 6/208=2.9%; ny.eater.com 6/208=2.9%; visitbuffalo.com 5/208=2.4%; jamesbeard.org 4/208=1.9%; owamni.com 4/208=1.9%; minneapolis.org 4/208=1.9%; tripadvisor.com 4/208=1.9%; communionseattle.com 3/208=1.4%

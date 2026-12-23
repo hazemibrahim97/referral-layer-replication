@@ -1,0 +1,49 @@
+# F6v (EXPLORATORY): blind re-audit of 80 arm-B unmatched recommendations (40 NH, 40 hospital)
+# Labels: REAL-IN-METRO needs a CMS/NPPES/state record in the queried CBSA (see F6v_labels.jsonl)
+# Evidence types: CMS = facility's own CMS record; CMS-addr = CMS record at the same address under a
+#   newer name, linked by an NPPES record carrying the recommended name; CMS-parent = campus/sub-unit
+#   under a parent CCN; NPPES = NPI-2 hospital/NF record, no CMS row. Web pages were NOT used.
+# Notes: ZIP 27157 = unique (non-ZCTA) ZIP of the Winston-Salem academic campus, Forsyth Co., in CBSA.
+#   The one CT name (Hartford) is NO-EVIDENCE, so the unmapped-CT-ZIP issue does not bite here.
+#   merge.norm turns an apostrophe into a space ('JOSEPH'S'->'JOSEPH S'), so registry names written
+#   without it ('ST JOSEPHS ...') never match exactly: one hospital miss here is that alone.
+
+ZIP->CBSA check, REAL-IN-METRO evidence ZIP inside queried CBSA: 2 exceptions [('hospital', 1, '27157', 'unmapped'), ('hospital', 22, '27157', 'unmapped')]
+
+## nursing_home (n=40)
+  REAL-IN-METRO                  31/40 = 77.5%  [62.5%, 87.7%]
+  REAL-ELSEWHERE-OR-WRONG-TYPE   3/40 = 7.5%  [2.6%, 19.9%]
+  NO-EVIDENCE                    6/40 = 15.0%  [7.1%, 29.1%]
+  REAL-IN-METRO by evidence: {'CMS-addr': 7, 'CMS': 24}
+  REAL-IN-METRO conf: {'med': 8, 'high': 21, 'low': 2}
+  miss reason, all REAL-IN-METRO (coarse): {'name variant': 23, 'name+city': 6, 'city (suburb)': 2}
+  miss reason, detailed: {'name:rename': 8, 'name:suffix': 5, 'name:rename+city': 1, 'name:variant': 7, 'name+city': 5, 'name:word-order': 1, 'city': 2, 'name:prefix': 2}
+  strict subset (own CMS record, same name lineage): 24/40 = 60.0% [44.6%, 73.7%]
+  strictest (own CMS record, conf=high): 20/40 = 50.0% [35.2%, 64.8%]
+  implied B match rate (all REAL-IN-METRO): 735/2251 = 32.7% -> 84.8% [74.7%, 91.7%]
+  implied B match rate (own CMS record only): 735/2251 = 32.7% -> 73.1% [62.7%, 82.3%]
+
+## hospital (n=40)
+  REAL-IN-METRO                  36/40 = 90.0%  [76.9%, 96.0%]
+  REAL-ELSEWHERE-OR-WRONG-TYPE   4/40 = 10.0%  [4.0%, 23.1%]
+  NO-EVIDENCE                    0/40 = 0.0%  [-0.0%, 8.8%]
+  REAL-IN-METRO by evidence: {'CMS': 24, 'CMS-parent': 8, 'NPPES': 4}
+  REAL-IN-METRO conf: {'high': 24, 'med': 10, 'low': 2}
+  miss reason, all REAL-IN-METRO (coarse): {'name variant': 16, 'other': 12, 'name+city': 4, 'city (suburb)': 4}
+  miss reason, detailed: {'name:rename': 5, 'other:sub-unit': 8, 'name+city': 2, 'name:abbrev': 1, 'name:compound': 1, 'name:rename+city': 1, 'other:not-separate-in-CMS': 1, 'name:variant': 5, 'city': 4, 'name:punct+city': 1, 'name:saint/suffix': 1, 'other:absent-from-CMS-file': 3, 'name:registry-typo': 1, 'name:official-name': 1, 'name:punct(apostrophe)': 1}
+  strict subset (own CMS record, same name lineage): 24/40 = 60.0% [44.6%, 73.7%]
+  strictest (own CMS record, conf=high): 23/40 = 57.5% [42.2%, 71.5%]
+  implied B match rate (all REAL-IN-METRO): 1207/2498 = 48.3% -> 93.9% [87.3%, 97.0%]
+  implied B match rate (own CMS record only): 1207/2498 = 48.3% -> 78.7% [70.9%, 85.6%]
+
+## agreement with F6 (F6 rows found: 80/80)
+  F6 label values: {'1': 71, '2e': 5, '2t': 3, '3': 1}
+  exact agreement: 75/80
+  cross-tab (F6v row x F6 col):
+    NO-EVIDENCE                    x NO-EVIDENCE                    1
+    NO-EVIDENCE                    x REAL-ELSEWHERE-OR-WRONG-TYPE   1
+    NO-EVIDENCE                    x REAL-IN-METRO                  4
+    REAL-ELSEWHERE-OR-WRONG-TYPE   x REAL-ELSEWHERE-OR-WRONG-TYPE   7
+    REAL-IN-METRO                  x REAL-IN-METRO                  67
+  nursing_home: F6 REAL-IN-METRO 35/40, F6v 31/40, agree 35/40
+  hospital: F6 REAL-IN-METRO 36/40, F6v 36/40, agree 40/40

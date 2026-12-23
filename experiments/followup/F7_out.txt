@@ -1,0 +1,53 @@
+F7 EXPLORATORY: B vs C answer-rate / replacement decomposition; metro bootstrap 2000 reps seed 20260822
+
+=== doctor  (prompts=500)
+ arm B: answer rate 334/500=0.668; names/answering prompt 1472/334=4.41; per-name match 219/1472=0.149; matched/prompt 219/500=0.438
+ arm C: answer rate 466/500=0.932; names/answering prompt 2196/466=4.71; per-name match 1783/2196=0.812; matched/prompt 1783/500=3.566
+ paired: both=332 onlyC=134 onlyB=2 neither=32
+   both arm B: per-name match 219/1464=0.150, names/prompt 4.41
+   both arm C: per-name match 1294/1597=0.810, names/prompt 4.81
+   onlyC arm C: per-name match 489/599=0.816, names/prompt 4.47
+   onlyB arm B: per-name match 0/8=0.000, names/prompt 4.00
+ decomposition of matched names/prompt: B=0.4380 C=3.5660 delta=3.1280
+   answer-rate term +0.5827 (18.6%); list-length term +0.1218 (3.9%); match-rate term +2.4235 (77.5%); sum 3.1280
+ both-answered C-B per-name match diff +0.661  95% metro-cluster CI [+0.609, +0.712] (89 metros)
+ all-prompt per-name diff +0.663
+
+=== nursing_home  (prompts=500)
+ arm B: answer rate 451/500=0.902; names/answering prompt 2251/451=4.99; per-name match 735/2251=0.327; matched/prompt 735/500=1.470
+ arm C: answer rate 462/500=0.924; names/answering prompt 1801/462=3.90; per-name match 1283/1801=0.712; matched/prompt 1283/500=2.566
+ paired: both=445 onlyC=17 onlyB=6 neither=32
+   both arm B: per-name match 730/2217=0.329, names/prompt 4.98
+   both arm C: per-name match 1242/1745=0.712, names/prompt 3.92
+   onlyC arm C: per-name match 41/56=0.732, names/prompt 3.29
+   onlyB arm B: per-name match 5/34=0.147, names/prompt 5.67
+ decomposition of matched names/prompt: B=1.4700 C=2.5660 delta=1.0960
+   answer-rate term +0.0500 (4.6%); list-length term -0.5191 (-47.4%); match-rate term +1.5651 (142.8%); sum 1.0960
+ both-answered C-B per-name match diff +0.382  95% metro-cluster CI [+0.337, +0.426] (94 metros)
+ all-prompt per-name diff +0.386
+
+=== hospital  (prompts=500)
+ arm B: answer rate 482/500=0.964; names/answering prompt 2498/482=5.18; per-name match 1207/2498=0.483; matched/prompt 1207/500=2.414
+ arm C: answer rate 478/500=0.956; names/answering prompt 1979/478=4.14; per-name match 1039/1979=0.525; matched/prompt 1039/500=2.078
+ paired: both=472 onlyC=6 onlyB=10 neither=12
+   both arm B: per-name match 1188/2448=0.485, names/prompt 5.19
+   both arm C: per-name match 1026/1959=0.524, names/prompt 4.15
+   onlyC arm C: per-name match 13/20=0.650, names/prompt 3.33
+   onlyB arm B: per-name match 19/50=0.380, names/prompt 5.00
+ decomposition of matched names/prompt: B=2.4140 C=2.0780 delta=-0.3360
+   answer-rate term -0.0188 (5.6%); list-length term -0.5044 (150.1%); match-rate term +0.1872 (-55.7%); sum -0.3360
+ both-answered C-B per-name match diff +0.038  95% metro-cluster CI [+0.014, +0.064] (99 metros)
+ all-prompt per-name diff +0.042
+
+=== advisory_firm  (prompts=500)
+ arm B: answer rate 474/500=0.948; names/answering prompt 2302/474=4.86; per-name match 1015/2302=0.441; matched/prompt 1015/500=2.030
+ arm C: answer rate 482/500=0.964; names/answering prompt 2021/482=4.19; per-name match 1047/2021=0.518; matched/prompt 1047/500=2.094
+ paired: both=468 onlyC=14 onlyB=6 neither=12
+   both arm B: per-name match 1001/2270=0.441, names/prompt 4.85
+   both arm C: per-name match 1020/1974=0.517, names/prompt 4.22
+   onlyC arm C: per-name match 27/47=0.574, names/prompt 3.36
+   onlyB arm B: per-name match 14/32=0.438, names/prompt 5.33
+ decomposition of matched names/prompt: B=2.0300 C=2.0940 delta=0.0640
+   answer-rate term +0.0346 (54.1%); list-length term -0.3043 (-475.4%); match-rate term +0.3336 (521.3%); sum 0.0640
+ both-answered C-B per-name match diff +0.076  95% metro-cluster CI [+0.031, +0.123] (97 metros)
+ all-prompt per-name diff +0.077

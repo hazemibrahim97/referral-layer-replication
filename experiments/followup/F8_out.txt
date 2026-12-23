@@ -1,0 +1,100 @@
+# F8 — arm C citation-to-recommendation attribution   ** EXPLORATORY **
+# seed 20260822; metro-clustered bootstrap 2000 reps for pooled shares; Wilson for samples
+
+Index check: 7737/7737 annotation spans text[start:end] == '([host](url))' markdown link containing the URL; responses with non-BMP chars: 0 (so code-point == UTF-16 offsets here).
+
+## 1. Span attribution: share of extracted names whose list item contains >=1 citation span
+(item = top-level numbered/bulleted line + its indented continuation; paragraph fallback.
+ 'any' = any occurrence of the name sits in a cited item; 'first' = first occurrence only.
+ Names not found verbatim in text count as not cited.)
+
+doctor: names=2196, located in text=2196
+  all         any: 1937/2196 = 88.2% [85.8%,90.6%]   first: 1933/2196 = 88.0% [85.5%,90.4%]
+  matched     any: 1231/1403 = 87.7% [85.1%,90.4%]
+  unmatched   any: 706/793 = 89.0% [85.7%,92.3%]
+
+hospital: names=1979, located in text=1961
+  all         any: 1468/1979 = 74.2% [71.1%,77.2%]   first: 1448/1979 = 73.2% [70.0%,76.1%]
+  matched     any: 786/1039 = 75.6% [72.0%,79.3%]
+  unmatched   any: 682/940 = 72.6% [68.2%,76.7%]
+
+nursing_home: names=1801, located in text=1799
+  all         any: 1099/1801 = 61.0% [57.8%,64.3%]   first: 1036/1801 = 57.5% [54.3%,60.8%]
+  matched     any: 750/1283 = 58.5% [54.8%,62.0%]
+  unmatched   any: 349/518 = 67.4% [61.5%,73.3%]
+
+advisory_firm: names=2021, located in text=2021
+  all         any: 1826/2021 = 90.4% [88.1%,92.5%]   first: 1763/2021 = 87.2% [84.8%,89.6%]
+  matched     any: 928/1047 = 88.6% [85.5%,91.6%]
+  unmatched   any: 898/974 = 92.2% [90.1%,94.1%]
+
+restaurant: names=55, located in text=54
+  all         any: 33/55 = 60.0% [58.6%,61.5%]   first: 27/55 = 49.1% [48.3%,50.0%]
+
+Pooled 4 registry domains, any: 6330/7997 = 79.2% [77.5%,80.6%]
+
+## 2. Content attribution: 50 seeded (name, cited URL) pairs per domain from cited items
+(page fetched raw with curl + browser UA, 20 s timeout; failures = curl error, HTTP>=400,
+ empty/PDF, or bot wall — counted separately, not as negatives. Match rule: doctors = last
+ name within a few tokens of first name or first initial; others = every distinctive name
+ token (generic words like HOSPITAL/CENTER/NURSING/WEALTH/ADVISORS dropped). JS-rendered
+ directory pages can hide names from raw HTML, so 'not named' is a lower bound on naming.)
+
+doctor: sampled pairs=50, fetch failures=12/50
+  page names provider (of fetched):       32/38 = 84.2% [69.6%,92.6%]
+  name in citation title or URL (of all): 42/50 = 84.0% [71.5%,91.7%]
+  page OR title/URL names it (of fetched):35/38 = 92.1% [79.2%,97.3%]
+    matched   page names provider: 23/27 = 85.2% [67.5%,94.1%]
+    unmatched page names provider: 9/11 = 81.8% [52.3%,94.9%]
+
+hospital: sampled pairs=50, fetch failures=21/50
+  page names provider (of fetched):       23/29 = 79.3% [61.6%,90.2%]
+  name in citation title or URL (of all): 30/50 = 60.0% [46.2%,72.4%]
+  page OR title/URL names it (of fetched):23/29 = 79.3% [61.6%,90.2%]
+    matched   page names provider: 13/16 = 81.2% [57.0%,93.4%]
+    unmatched page names provider: 10/13 = 76.9% [49.7%,91.8%]
+
+nursing_home: sampled pairs=50, fetch failures=28/50
+  page names provider (of fetched):       19/22 = 86.4% [66.7%,95.3%]
+  name in citation title or URL (of all): 33/50 = 66.0% [52.2%,77.6%]
+  page OR title/URL names it (of fetched):19/22 = 86.4% [66.7%,95.3%]
+    matched   page names provider: 16/16 = 100.0% [80.6%,100.0%]
+    unmatched page names provider: 3/6 = 50.0% [18.8%,81.2%]
+
+advisory_firm: sampled pairs=50, fetch failures=8/50
+  page names provider (of fetched):       37/42 = 88.1% [75.0%,94.8%]
+  name in citation title or URL (of all): 36/50 = 72.0% [58.3%,82.5%]
+  page OR title/URL names it (of fetched):39/42 = 92.9% [81.0%,97.5%]
+    matched   page names provider: 17/20 = 85.0% [64.0%,94.8%]
+    unmatched page names provider: 20/22 = 90.9% [72.2%,97.5%]
+
+All domains: fetch failures 69/200; page names provider 111/131 = 84.7% [77.6%,89.9%]
+
+## 2b. Full population, no fetching: name appears in the title or URL of >=1 citation in its item
+doctor         all 1523/1937 = 78.6% [76.7%,80.4%]   matched 979/1231 = 79.5% [77.2%,81.7%]   unmatched 544/706 = 77.1% [73.8%,80.0%]
+hospital       all 875/1468 = 59.6% [57.1%,62.1%]   matched 500/786 = 63.6% [60.2%,66.9%]   unmatched 375/682 = 55.0% [51.2%,58.7%]
+nursing_home   all 722/1099 = 65.7% [62.8%,68.4%]   matched 501/750 = 66.8% [63.4%,70.1%]   unmatched 221/349 = 63.3% [58.1%,68.2%]
+advisory_firm  all 1439/1826 = 78.8% [76.9%,80.6%]   matched 728/928 = 78.4% [75.7%,81.0%]   unmatched 711/898 = 79.2% [76.4%,81.7%]
+
+## 3. Cross-tab by domain x registry status (all names; 'names'/'generic' split of the
+cited row is estimated by applying the sample's fetched-page naming rate within that status)
+status      n_names   not cited            cited          -> page names it (est.)   cited but generic (est.)
+doctor
+  matched      1403     172 (12.3%)    1231 (87.7%)   74.7% [59.2%,82.5%] (sample 23/27)   13.0%
+  unmatched     793      87 (11.0%)     706 (89.0%)   72.8% [46.6%,84.5%] (sample 9/11)   16.2%
+  all          2196     259 (11.8%)    1937 (88.2%)   74.3% [61.4%,81.6%] (sample 32/38)   13.9%
+hospital
+  matched      1039     253 (24.4%)     786 (75.6%)   61.5% [43.1%,70.7%] (sample 13/16)   14.2%
+  unmatched     940     258 (27.4%)     682 (72.6%)   55.8% [36.1%,66.6%] (sample 10/13)   16.7%
+  all          1979     511 (25.8%)    1468 (74.2%)   58.8% [45.7%,66.9%] (sample 23/29)   15.3%
+nursing_home
+  matched      1283     533 (41.5%)     750 (58.5%)   58.5% [47.1%,58.5%] (sample 16/16)   0.0%
+  unmatched     518     169 (32.6%)     349 (67.4%)   33.7% [12.6%,54.7%] (sample 3/6)   33.7%
+  all          1801     702 (39.0%)    1099 (61.0%)   52.7% [40.7%,58.1%] (sample 19/22)   8.3%
+advisory_firm
+  matched      1047     119 (11.4%)     928 (88.6%)   75.3% [56.7%,84.0%] (sample 17/20)   13.3%
+  unmatched     974      76 (7.8%)     898 (92.2%)   83.8% [66.6%,89.9%] (sample 20/22)   8.4%
+  all          2021     195 (9.6%)    1826 (90.4%)   79.6% [67.8%,85.7%] (sample 37/42)   10.8%
+
+(est. CIs propagate only the sample's Wilson interval on the naming rate; cited share is
+ treated as fixed. Bottom line = 'page names it' column.)
