@@ -1,0 +1,4 @@
+hospital metros with rated 100 median rated 5.0 median n>=4 2.0 metros with 0 / >=1 / >=2 / >=3 rated 4+: 15 85 61 43 mean share 4+ 0.50 mean spread sd 0.79
+   possible gain if naming only the top 3: 0.46
+nursing_home metros with rated 100 median rated 17.0 median n>=4 5.0 metros with 0 / >=1 / >=2 / >=3 rated 4+: 2 98 90 79 mean share 4+ 0.37 mean spread sd 1.29
+   possible gain if naming only the top 3: 1.63

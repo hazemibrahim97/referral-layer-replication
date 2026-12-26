@@ -48,7 +48,10 @@ Maps values for restaurants. Model responses and extracted names do contain prov
 | F19 | government share of citations, by model |
 | F20 | nursing-home ratings under looser matching |
 | F21 | nursing-home ratings in answers that do and do not cite a government page |
-| F22 | doctor matches by metro size against shuffled names |
+| F22, F23 | doctor matches by metro size against shuffled names, open-weight model and gpt-5.6-terra |
+| F24 | rated hospitals and nursing homes per city |
+| F25 | doctor estimates net of chance matches |
+| F26 | nursing homes rated at or above the local median |
 
 F17 needs the open-weight model's raw responses, which are omitted for size. F5, F6, F6v, F6d, F8, F11, and F12 read or write name-level working files that are kept
 private, so their outputs are released but some steps cannot be rerun from this package.
