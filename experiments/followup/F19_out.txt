@@ -1,0 +1,30 @@
+## terra_c
+doctor        .gov 0/532 = 0.0%; answers citing .gov 0/100; top [('novanthealth.org', 12), ('providence.org', 10), ('providers.upmc.com', 10)]
+hospital      .gov 46/359 = 12.8%; answers citing .gov 41/100; top [('healthcare.ascension.org', 9), ('medicare.gov', 6), ('va.gov', 6)]
+nursing_home  .gov 162/324 = 50.0%; answers citing .gov 87/100; top [('medicare.gov', 99), ('keln.org', 29), ('nursinghomescout.com', 25)]
+advisory_firm .gov 126/538 = 23.4%; answers citing .gov 83/100; top [('investor.gov', 55), ('napfa.org', 37), ('adviserinfo.sec.gov', 35)]
+## sol_c
+doctor        .gov 0/350 = 0.0%; answers citing .gov 0/50; top [('providence.org', 9), ('getcare.ssmhealth.com', 9), ('healthcare.ascension.org', 9)]
+hospital      .gov 12/249 = 4.8%; answers citing .gov 10/50; top [('commonspirit.org', 8), ('healthcare.ascension.org', 8), ('providence.org', 5)]
+nursing_home  .gov 95/210 = 45.2%; answers citing .gov 42/50; top [('medicare.gov', 67), ('keln.org', 18), ('nursinghomescout.com', 15)]
+advisory_firm .gov 32/257 = 12.5%; answers citing .gov 27/50; top [('investor.gov', 24), ('napfa.org', 5), ('reports.adviserinfo.sec.gov', 4)]
+## sonnet_c
+doctor        .gov 1/796 = 0.1%; answers citing .gov 1/100; top [('doctor.webmd.com', 168), ('threebestrated.com', 106), ('healthgrades.com', 59)]
+hospital      .gov 11/967 = 1.1%; answers citing .gov 5/100; top [('health.usnews.com', 212), ('tavenhealth.com', 121), ('healthgrades.com', 87)]
+nursing_home  .gov 34/1388 = 2.4%; answers citing .gov 18/100; top [('health.usnews.com', 354), ('nursinghomedata.org', 281), ('assistedlivingmagazine.com', 155)]
+advisory_firm .gov 0/1486 = 0.0%; answers citing .gov 0/100; top [('expertise.com', 317), ('smartasset.com', 253), ('unbiased.com', 162)]
+## gemini_google_c
+doctor        .gov 3/739 = 0.4%; answers citing .gov 3/100; top [('medifind.com', 65), ('webmd.com', 57), ('castleconnolly.com', 30)]
+hospital      .gov 8/527 = 1.5%; answers citing .gov 7/100; top [('hospitalcompare.io', 39), ('womenschoiceaward.com', 37), ('wikipedia.org', 22)]
+nursing_home  .gov 13/695 = 1.9%; answers citing .gov 11/100; top [('nursinghomesineachstate.com', 81), ('nursinghomes.com', 77), ('carescout.com', 70)]
+advisory_firm .gov 0/758 = 0.0%; answers citing .gov 0/100; top [('smartasset.com', 84), ('feeonlynetwork.com', 50), ('unbiased.com', 36)]
+## gemini_c (search served by Exa)
+doctor        .gov 2/495 = 0.4%; answers citing .gov 2/100; top [('oakstreethealth.com', 13), ('commonspirit.org', 12), ('healthcare.ascension.org', 11)]
+hospital      .gov 15/499 = 3.0%; answers citing .gov 15/100; top [('health.usnews.com', 189), ('healthgrades.com', 45), ('exa.ai', 35)]
+nursing_home  .gov 12/500 = 2.4%; answers citing .gov 10/100; top [('health.usnews.com', 114), ('exa.ai', 54), ('assistedlivingmagazine.com', 31)]
+advisory_firm .gov 1/500 = 0.2%; answers citing .gov 1/100; top [('smartasset.com', 44), ('mutualfund.com', 26), ('advisor.morganstanley.com', 23)]
+## terra_exa (search served by Exa)
+doctor        .gov 1/500 = 0.2%; answers citing .gov 1/100; top [('commonspirit.org', 13), ('oakstreethealth.com', 11), ('healthgrades.com', 11)]
+hospital      .gov 14/499 = 2.8%; answers citing .gov 14/100; top [('health.usnews.com', 177), ('healthgrades.com', 47), ('exa.ai', 35)]
+nursing_home  .gov 13/500 = 2.6%; answers citing .gov 11/100; top [('health.usnews.com', 112), ('exa.ai', 49), ('assistedlivingmagazine.com', 28)]
+advisory_firm .gov 1/500 = 0.2%; answers citing .gov 1/100; top [('smartasset.com', 48), ('mutualfund.com', 24), ('advisor.morganstanley.com', 22)]

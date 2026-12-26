@@ -2,8 +2,8 @@
 
 Anonymized replication package. All data are public (government registries, model
 outputs, public Google Maps values). No table here pairs an individual provider with a
-disclosure or a rating beyond the public registry files themselves, per the paper's
-ethics statement. Model responses and extracted names do contain provider names.
+disclosure or a rating beyond the public registry files themselves and the public Google
+Maps values for restaurants. Model responses and extracted names do contain provider names.
 
 ## Layout
 
@@ -15,7 +15,7 @@ ethics statement. Model responses and extracted names do contain provider names.
   - `gmaps_*_raw.jsonl`, `gmaps_sets.tsv`: Google Maps resolutions for the restaurant analysis
   - `*_out.txt`: aggregate outputs, including every cell of the full-grid tests
 - `experiments/followup/`: December 2026 analyses and the generalization runs
-  - `raw/`: responses from the further models, the re-run, and fixed retrieval; page text returned with citations is removed, URLs are kept
+  - `raw/`: responses from the further models, the re-run, and fixed retrieval; page text returned with citations is removed, URLs are kept. `rb_gemini_google_c.jsonl` is Gemini with Google Search (December 26, 2026), the run used in the paper; `rb_gemini_c.jsonl` is Gemini with results from Exa
   - `names_rb_*.jsonl`: names extracted from those responses
   - `*_out.txt`: aggregate output of the script with the same name
 - `data/registries/`: registry snapshots small enough to ship
@@ -30,9 +30,6 @@ ethics statement. Model responses and extracted names do contain provider names.
 6. `gmaps_analysis.py`: restaurant visibility and quality.
 7. `figures.R`: all paper figures.
 
-`merge.py` was corrected in December 2026: doctor names with a full middle name or
-trailing credentials were previously misparsed. All outputs here use the corrected parser.
-
 ## Follow-up scripts (`python3 followup/<name>.py`)
 
 | Script | Content |
@@ -40,14 +37,17 @@ trailing credentials were previously misparsed. All outputs here use the correct
 | F1, F3 | size-adjusted firm disclosure ratios; ambiguous matches |
 | F2, F10 | paired metro-size gap change; registry entity counts |
 | F4, F5 | names existing anywhere in the registry; practice agreement |
-| F6, F6v, F6d | existence check of unmatched names; facility re-audit; doctors on the corrected parser (supersedes the doctor rows of F6) |
+| F6, F6v, F6d | existence check of unmatched names; facility re-audit; doctors under the matching rule used in the paper (use F6d for doctors, not F6) |
 | F7, F9 | answer-rate decomposition; own-city baselines and reweighting |
 | F8, F16 | citation-to-recommendation attribution; citation hosts |
 | F11, F12 | extraction validation for arms B and C; dates of disclosed events |
 | F13, F14, F15 | within-city restaurants; further CMS hospital measures; template exclusions |
-| P_models | generalization runs |
+| P_models | robustness runs on other models, over time, and with Exa |
+| F17 | wording that admits doubt in the open-weight model's doctor answers |
+| F18 | effect of the hospital name rule if applied to other domains |
+| F19 | government share of citations, by model |
 
-F5, F6, F6v, F6d, F8, F11, and F12 read or write name-level working files that are kept
+F17 needs the open-weight model's raw responses, which are omitted for size. F5, F6, F6v, F6d, F8, F11, and F12 read or write name-level working files that are kept
 private, so their outputs are released but some steps cannot be rerun from this package.
 
 ## Registry data not shipped (size)

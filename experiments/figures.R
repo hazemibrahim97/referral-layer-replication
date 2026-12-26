@@ -48,9 +48,7 @@ f1 <- ggplot(m, aes(pct, dom, colour = arm)) +
             vjust = -1.1, inherit.aes = FALSE) +
   geom_errorbarh(aes(xmin = lo, xmax = hi), height = 0, linewidth = .6) +
   geom_point(size = 2.2) +
-  geom_text(aes(label = ifelse(pct < 0.1, "0.06",
-                    ifelse(arm == ARMS[1] & dom != "Doctor", sprintf("%.0f", pct),
-                           sprintf("%.1f", pct))),
+  geom_text(aes(label = ifelse(pct < 0.1, "0.1", sprintf("%.1f", pct)),
                 hjust = ifelse(pct < 0.1, 0, 0.5)),
             size = 2.7, vjust = 1.9, show.legend = FALSE) +
   geom_errorbarh(data = aud, aes(xmin = lo, xmax = hi), height = 0, linewidth = .4,
@@ -154,7 +152,7 @@ f4 <- ggplot(s, aes(gov, dom)) +
            label = "88% of nursing-home responses\ncite a .gov source") +
   annotate("text", x = 3.2, y = 2, hjust = 0, size = 2.7, colour = GRAY,
            fontface = "italic",
-           label = "cited pages are health-system marketing and booking sites") +
+           label = "most cited websites belong to health systems") +
   scale_x_continuous(limits = c(0, 52), expand = c(0, 0)) +
   labs(x = "Share of arm-C search citations pointing to .gov hosts (%)",
        y = NULL) + th

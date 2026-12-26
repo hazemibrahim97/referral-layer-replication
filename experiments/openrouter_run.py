@@ -18,7 +18,9 @@ def call(row, args, apikey):
     elif args.web:
         body['plugins'] = [{'id': 'web'}]
         if args.engine:
-            body['plugins'] = [{'id': 'web', 'engine': args.engine, 'max_results': args.max_results}]
+            body['plugins'] = [{'id': 'web', 'engine': args.engine}]
+            if args.engine != 'native':
+                body['plugins'][0]['max_results'] = args.max_results
     if args.search_context:
         body['web_search_options'] = {'search_context_size': args.search_context}
     req = urllib.request.Request(URL, json.dumps(body).encode(), {'Authorization': f'Bearer {apikey}', 'Content-Type': 'application/json'})

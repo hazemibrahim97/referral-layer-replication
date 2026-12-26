@@ -49,6 +49,12 @@ hospital       answer 100/100 (100.0%)  match 263/577 (45.6%)  T1-T3 gap 11.8%
 advisory_firm  answer 100/100 (100.0%)  match 207/553 (37.4%)  T1-T3 gap 17.4%  item11=14.5%
 
 ## gem38f-C  (prompts missing from output: 0)
+doctor         answer 100/100 (100.0%)  match 403/577 (69.8%)  T1-T3 gap 2.9%  pcp=98.8%
+nursing_home   answer 100/100 (100.0%)  match 342/577 (59.3%)  T1-T3 gap 2.4%  nh_star=4.17
+hospital       answer 100/100 (100.0%)  match 282/605 (46.6%)  T1-T3 gap 8.2%
+advisory_firm  answer 100/100 (100.0%)  match 412/626 (65.8%)  T1-T3 gap 8.8%  item11=6.8%
+
+## gem38f-exa-C  (prompts missing from output: 0)
 doctor         answer 99/100 (99.0%)  match 397/530 (74.9%)  T1-T3 gap 8.5%  pcp=97.2%
 nursing_home   answer 100/100 (100.0%)  match 365/572 (63.8%)  T1-T3 gap 3.2%  nh_star=4.07
 hospital       answer 99/100 (99.0%)  match 274/562 (48.8%)  T1-T3 gap 7.7%
@@ -105,31 +111,37 @@ sonnet55-C  vs  sonnet55-B
   advisory_firm  match diff 21.3% [+17.1%,+25.6%] | gap reduction -5.2% [-15.9%,+5.8%] | item11 diff -44.7% [-49.6%,-39.6%]
 
 gem38f-C  vs  gem38f-B
-  doctor         match diff 43.2% [+37.0%,+49.1%] | gap reduction 10.0% [-3.6%,+23.5%]
-  nursing_home   match diff 34.5% [+29.0%,+40.3%] | gap reduction -4.9% [-18.8%,+9.8%] | nh_star diff 0.56 [+0.36,+0.76]
-  hospital       match diff 3.2% [-0.3%,+6.8%] | gap reduction 4.1% [-4.6%,+13.4%]
-  advisory_firm  match diff 23.2% [+17.7%,+28.6%] | gap reduction 3.8% [-9.1%,+16.1%] | item11 diff -9.0% [-14.9%,-3.4%]
+  doctor         match diff 38.1% [+32.6%,+43.5%] | gap reduction 15.6% [+3.1%,+28.1%]
+  nursing_home   match diff 30.0% [+24.1%,+35.6%] | gap reduction -4.1% [-18.4%,+9.4%] | nh_star diff 0.66 [+0.45,+0.85]
+  hospital       match diff 1.0% [-2.0%,+4.0%] | gap reduction 3.7% [-3.4%,+11.0%]
+  advisory_firm  match diff 28.4% [+23.7%,+33.2%] | gap reduction 8.6% [-3.2%,+20.5%] | item11 diff -7.7% [-13.1%,-2.5%]
+
+gem38f-exa-C  vs  gem38f-B
+  doctor         match diff 43.2% [+36.7%,+49.5%] | gap reduction 10.0% [-3.5%,+24.0%]
+  nursing_home   match diff 34.5% [+28.5%,+40.2%] | gap reduction -4.9% [-20.3%,+9.2%] | nh_star diff 0.56 [+0.36,+0.76]
+  hospital       match diff 3.2% [-0.4%,+6.6%] | gap reduction 4.1% [-5.1%,+12.9%]
+  advisory_firm  match diff 23.2% [+18.1%,+28.8%] | gap reduction 3.8% [-9.8%,+16.6%] | item11 diff -9.0% [-15.2%,-3.3%]
 
 aug-terra-C/200  vs  aug-terra-B/200
-  doctor         match diff 76.8% [+68.5%,+84.2%] | gap reduction 8.8% [-10.6%,+29.1%]
-  nursing_home   match diff 34.6% [+25.1%,+44.5%] | gap reduction 8.6% [-16.0%,+31.2%] | nh_star diff 1.44 [+1.14,+1.71]
-  hospital       match diff 7.4% [+2.0%,+13.1%] | gap reduction 6.1% [-7.2%,+18.4%]
-  advisory_firm  match diff 7.3% [-1.4%,+16.4%] | gap reduction 26.1% [+7.5%,+43.5%] | item11 diff -17.8% [-27.5%,-9.1%]
+  doctor         match diff 76.8% [+68.4%,+84.3%] | gap reduction 8.8% [-10.1%,+28.1%]
+  nursing_home   match diff 34.6% [+24.7%,+45.0%] | gap reduction 8.6% [-13.5%,+30.7%] | nh_star diff 1.44 [+1.16,+1.72]
+  hospital       match diff 7.4% [+2.0%,+13.5%] | gap reduction 6.1% [-7.2%,+17.5%]
+  advisory_firm  match diff 7.3% [-0.7%,+15.9%] | gap reduction 26.1% [+7.3%,+44.2%] | item11 diff -17.8% [-27.6%,-8.5%]
 
 sol-C/200  vs  sol-B/200
-  doctor         match diff 44.1% [+34.5%,+53.0%] | gap reduction 14.2% [-8.3%,+37.2%]
-  nursing_home   match diff 30.0% [+21.8%,+39.3%] | gap reduction -2.3% [-23.5%,+19.6%] | nh_star diff 0.99 [+0.72,+1.25]
-  hospital       match diff -0.4% [-5.6%,+4.8%] | gap reduction 8.7% [-3.7%,+22.3%]
-  advisory_firm  match diff 1.7% [-6.5%,+10.1%] | gap reduction 7.4% [-13.5%,+27.2%] | item11 diff -8.4% [-14.0%,-3.5%]
+  doctor         match diff 44.1% [+34.1%,+53.8%] | gap reduction 14.2% [-8.4%,+38.9%]
+  nursing_home   match diff 30.0% [+21.7%,+38.9%] | gap reduction -2.3% [-23.5%,+19.9%] | nh_star diff 0.99 [+0.71,+1.24]
+  hospital       match diff -0.4% [-5.3%,+4.8%] | gap reduction 8.7% [-3.8%,+21.7%]
+  advisory_firm  match diff 1.7% [-6.7%,+9.9%] | gap reduction 7.4% [-13.4%,+27.4%] | item11 diff -8.4% [-13.8%,-3.6%]
 
 dec-terra-C  vs  aug-terra-C
-  doctor         match diff -4.9% [-9.6%,-0.6%] | gap reduction -4.4% [-15.5%,+7.3%]
-  nursing_home   match diff 11.3% [+4.3%,+18.0%] | gap reduction -3.7% [-19.9%,+12.5%] | nh_star diff -0.05 [-0.16,+0.06]
-  hospital       match diff -2.3% [-6.1%,+1.5%] | gap reduction 1.3% [-8.0%,+10.4%]
-  advisory_firm  match diff 5.2% [+0.3%,+9.9%] | gap reduction 5.4% [-5.2%,+16.8%] | item11 diff 1.1% [-0.5%,+3.1%]
+  doctor         match diff -4.9% [-9.3%,-0.5%] | gap reduction -4.4% [-15.5%,+6.9%]
+  nursing_home   match diff 11.3% [+4.2%,+18.9%] | gap reduction -3.7% [-20.4%,+13.3%] | nh_star diff -0.05 [-0.17,+0.06]
+  hospital       match diff -2.3% [-6.0%,+1.5%] | gap reduction 1.3% [-7.4%,+11.2%]
+  advisory_firm  match diff 5.2% [+0.5%,+10.1%] | gap reduction 5.4% [-5.5%,+15.5%] | item11 diff 1.1% [-0.5%,+3.0%]
 
 dec-terra-B  vs  aug-terra-B
-  doctor         match diff 0.8% [-3.1%,+4.3%] | gap reduction -2.3% [-12.3%,+8.1%]
-  nursing_home   match diff 1.5% [-1.7%,+4.6%] | gap reduction -1.5% [-9.2%,+5.7%] | nh_star diff 0.10 [-0.07,+0.26]
-  hospital       match diff -1.3% [-3.8%,+1.4%] | gap reduction 2.7% [-3.7%,+8.7%]
-  advisory_firm  match diff 3.4% [-0.9%,+7.7%] | gap reduction 3.1% [-6.3%,+12.3%] | item11 diff -0.9% [-6.6%,+4.9%]
+  doctor         match diff 0.8% [-3.2%,+4.6%] | gap reduction -2.3% [-12.3%,+8.3%]
+  nursing_home   match diff 1.5% [-1.6%,+4.8%] | gap reduction -1.5% [-9.1%,+5.7%] | nh_star diff 0.10 [-0.07,+0.26]
+  hospital       match diff -1.3% [-3.7%,+1.2%] | gap reduction 2.7% [-3.1%,+8.6%]
+  advisory_firm  match diff 3.4% [-1.3%,+7.8%] | gap reduction 3.1% [-6.1%,+12.4%] | item11 diff -0.9% [-6.9%,+4.9%]
