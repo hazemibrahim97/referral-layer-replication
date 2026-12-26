@@ -1,0 +1,4 @@
+Counter({(True, 'names'): 1679, (True, 'm'): 1178, True: 441, (False, 'names'): 122, (False, 'm'): 99, False: 59})
+gov 4.45  nogov 4.36
+diff 0.08 [-0.14, 0.33]
+within-metro diff, metros with both 24 0.13

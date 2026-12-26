@@ -43,9 +43,12 @@ Maps values for restaurants. Model responses and extracted names do contain prov
 | F11, F12 | extraction validation for arms B and C; dates of disclosed events |
 | F13, F14, F15 | within-city restaurants; further CMS hospital measures; template exclusions |
 | P_models | robustness runs on other models, over time, and with Exa |
-| F17 | wording that admits doubt in the open-weight model's doctor answers |
+| F17 | wording that admits doubt in doctor answers |
 | F18 | effect of the hospital name rule if applied to other domains |
 | F19 | government share of citations, by model |
+| F20 | nursing-home ratings under looser matching |
+| F21 | nursing-home ratings in answers that do and do not cite a government page |
+| F22 | doctor matches by metro size against shuffled names |
 
 F17 needs the open-weight model's raw responses, which are omitted for size. F5, F6, F6v, F6d, F8, F11, and F12 read or write name-level working files that are kept
 private, so their outputs are released but some steps cannot be rerun from this package.

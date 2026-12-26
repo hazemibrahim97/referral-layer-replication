@@ -1,3 +1,5 @@
 answers naming a doctor: 1807
 advise checking a practical detail: 1708/1807 = 94.5%
 any cannot-verify / may-be-wrong wording: 12/1807 = 0.7%
+Terra arm B: any cannot-verify / may-be-wrong wording: 1/334 = 0.3%
+Terra arm C: any cannot-verify / may-be-wrong wording: 0/466 = 0.0%
